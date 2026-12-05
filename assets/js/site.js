@@ -459,9 +459,9 @@
         }).join("") + '<a href="' + BASE + 'guides/">Guides</a>';
         header.innerHTML =
           '<div class="container header-inner">' +
-            '<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">' +
+            '<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav">' +
             '<a class="logo" href="' + BASE + '" aria-label="Tools360Pro home">' + LOGO_SVG + '<span>Tools<span class="logo-num">360</span>Pro</span></a>' +
-            '<label class="nav-toggle-btn" for="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></label>' +
+            '<label class="nav-toggle-btn" for="nav-toggle" aria-label="Toggle navigation menu"><span></span><span></span><span></span></label>' +
             '<nav class="main-nav" id="main-nav" aria-label="Main navigation">' + nav + "</nav>" +
             '<div class="header-actions">' +
               '<button class="search-btn" id="hdr-search" type="button" aria-label="Search tools">' + searchSVG + '<span class="sb-label">Search tools…</span><span class="spacer"></span><span class="kbd">Ctrl K</span></button>' +
@@ -488,7 +488,7 @@
       var navToggle = document.getElementById("nav-toggle");
       var navBtn = header.querySelector(".nav-toggle-btn");
       if (navToggle && navBtn) {
-        var syncNav = function () { navBtn.setAttribute("aria-expanded", navToggle.checked ? "true" : "false"); };
+        var syncNav = function () { navToggle.setAttribute("aria-expanded", navToggle.checked ? "true" : "false"); };
         navToggle.addEventListener("change", syncNav);
         syncNav();
         var navLinks = header.querySelectorAll(".main-nav a");
@@ -514,26 +514,26 @@
               '<a class="logo" href="' + BASE + '">' + LOGO_SVG + '<span>Tools<span class="logo-num">360</span>Pro</span></a>' +
               "<p>Free online tools for PDFs, images, text, conversions and code. Everything runs locally in your browser — your files are never uploaded to a server.</p>" +
             "</div>" +
-            "<div><h4>Categories</h4><ul>" + catLinks + "</ul></div>" +
-            "<div><h4>Popular tools</h4><ul>" + POPULAR.slice(0, 7).map(function (s) {
+            "<div><h3>Categories</h3><ul>" + catLinks + "</ul></div>" +
+            "<div><h3>Popular tools</h3><ul>" + POPULAR.slice(0, 7).map(function (s) {
                 var t = bySlug[s]; return '<li><a data-cat="' + t.cat + '" href="' + toolUrl(s) + '">' + t.name + "</a></li>";
               }).join("") + "</ul></div>" +
-            "<div><h4>More tools</h4><ul>" + toolLinks(["text", "calculators", "developer", "generators"]) + "</ul></div>" +
+            "<div><h3>More tools</h3><ul>" + toolLinks(["text", "calculators", "developer", "generators"]) + "</ul></div>" +
           "</div>" +
           '<nav class="footer-links" aria-label="About Tools360Pro">' +
             '<a href="' + BASE + 'guides/">Guides</a>' +
             '<a href="' + BASE + 'new-tools.html">New Tools</a>' +
-            '<a data-cat="pdf" href="' + BASE + 'pdf-tools/">PDF Tools</a>' +
-            '<a data-cat="image" href="' + BASE + 'image-tools/">Image Tools</a>' +
-            '<a data-cat="ai" href="' + BASE + 'ai-tools/">AI Tools</a>' +
-            '<a data-cat="text" href="' + BASE + 'text-tools/">Text Tools</a>' +
-            '<a data-cat="converters" href="' + BASE + 'converters/">Converters</a>' +
-            '<a data-cat="calculators" href="' + BASE + 'calculators/">Calculators</a>' +
-            '<a data-cat="developer" href="' + BASE + 'developer-tools/">Developer Tools</a>' +
-            '<a data-cat="generators" href="' + BASE + 'generators/">Generators</a>' +
-            '<a data-cat="time-date" href="' + BASE + 'time-date-tools/">Time &amp; Date Tools</a>' +
-            '<a data-cat="audio" href="' + BASE + 'audio-tools/">Audio Tools</a>' +
-            '<a data-cat="video" href="' + BASE + 'video-tools/">Video Tools</a>' +
+            '<a data-cat="pdf" href="' + BASE + 'pdf-tools/" aria-label="PDF Tools hub">PDF Tools</a>' +
+            '<a data-cat="image" href="' + BASE + 'image-tools/" aria-label="Image Tools hub">Image Tools</a>' +
+            '<a data-cat="ai" href="' + BASE + 'ai-tools/" aria-label="AI Tools hub">AI Tools</a>' +
+            '<a data-cat="text" href="' + BASE + 'text-tools/" aria-label="Text Tools hub">Text Tools</a>' +
+            '<a data-cat="converters" href="' + BASE + 'converters/" aria-label="Converters hub">Converters</a>' +
+            '<a data-cat="calculators" href="' + BASE + 'calculators/" aria-label="Calculators hub">Calculators</a>' +
+            '<a data-cat="developer" href="' + BASE + 'developer-tools/" aria-label="Developer Tools hub">Developer Tools</a>' +
+            '<a data-cat="generators" href="' + BASE + 'generators/" aria-label="Generators hub">Generators</a>' +
+            '<a data-cat="time-date" href="' + BASE + 'time-date-tools/" aria-label="Time &amp; Date Tools hub">Time &amp; Date Tools</a>' +
+            '<a data-cat="audio" href="' + BASE + 'audio-tools/" aria-label="Audio Tools hub">Audio Tools</a>' +
+            '<a data-cat="video" href="' + BASE + 'video-tools/" aria-label="Video Tools hub">Video Tools</a>' +
             '<a href="' + BASE + 'about.html">About Us</a>' +
             '<a href="' + BASE + 'contact.html">Contact Us</a>' +
             '<a href="' + BASE + 'privacy-policy.html">Privacy Policy</a>' +

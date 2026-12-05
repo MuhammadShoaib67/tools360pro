@@ -655,7 +655,7 @@ input[type="checkbox"]{width:17px;height:17px;accent-color:var(--acc)}
 /* ---------- Footer ---------- */
 .site-footer{margin-top:64px;border-top:1px solid var(--border);background:linear-gradient(180deg,transparent,rgba(128,128,128,.05))}
 .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px;padding:42px 0 30px}
-.footer-grid h4{margin:0 0 13px;font-size:.92rem;letter-spacing:.01em}
+.footer-grid h3,.footer-grid h4{margin:0 0 13px;font-size:.92rem;letter-spacing:.01em}
 .footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .footer-grid ul a{color:var(--muted);font-size:.9rem}
 .footer-grid ul a:hover,.footer-links a:hover{color:var(--hov-converters)}
