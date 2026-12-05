@@ -193,7 +193,7 @@
       <div class="dz-title">Drop your image here</div>
       <div class="dz-sub">or click to browse · JPG, PNG, WebP or BMP · one image at a time</div>
     </div>
-    <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp,image/bmp" hidden>
+    <input type="file" id="file-input" aria-label="Choose a file to upload" accept="image/jpeg,image/png,image/webp,image/bmp" hidden>
     <p class="error-text hidden" id="err"></p>
 
     <div id="orig-wrap" class="hidden" style="margin-top:16px">
@@ -225,7 +225,7 @@
 
     <div class="result-panel hidden" id="result">
       <p style="margin:0 0 8px;font-weight:700">Extracted text</p>
-      <textarea id="out-text" class="textarea" rows="10" placeholder="The text from your image will appear here…"></textarea>
+      <textarea id="out-text" aria-label="Extracted text output" class="textarea" rows="10" placeholder="The text from your image will appear here…"></textarea>
       <p class="fc-meta" id="out-stats" style="margin:8px 0 0"></p>
       <div class="options-bar" style="margin-top:10px">
         <button class="btn btn-primary" id="copy-btn">Copy text</button>
