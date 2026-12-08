@@ -18,21 +18,21 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0A0A0A">
-<title>Meta Tag Generator Free Online | Tools360Pro</title>
-<meta name="description" content="Free meta tag generator online: title, description, Open Graph and Twitter Card tags with live Google and social previews. Free.">
+<title>Meta Tag Generator Free Online — Previews | Tools360Pro</title>
+<meta name="description" content="Free meta tag generator online: title, description, Open Graph and Twitter Card tags with live Google and social previews. No signup, in your browser.">
 <link rel="canonical" href="https://tools360pro.com/tools/meta-tag-generator.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tools360Pro">
-<meta property="og:title" content="Meta Tag Generator Free Online | Tools360Pro">
-<meta property="og:description" content="Free meta tag generator online: title, description, Open Graph and Twitter Card tags with live Google and social previews. Free.">
+<meta property="og:title" content="Meta Tag Generator Free Online — Previews | Tools360Pro">
+<meta property="og:description" content="Free meta tag generator online: title, description, Open Graph and Twitter Card tags with live Google and social previews. No signup, in your browser.">
 <meta property="og:url" content="https://tools360pro.com/tools/meta-tag-generator.html">
 <meta property="og:image" content="https://tools360pro.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Tools360Pro logo — free online tools">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Meta Tag Generator Free Online | Tools360Pro">
-<meta name="twitter:description" content="Free meta tag generator online: title, description, Open Graph and Twitter Card tags with live Google and social previews. Free.">
+<meta name="twitter:title" content="Meta Tag Generator Free Online — Previews | Tools360Pro">
+<meta name="twitter:description" content="Free meta tag generator online: title, description, Open Graph and Twitter Card tags with live Google and social previews. No signup, in your browser.">
 <meta name="twitter:image" content="https://tools360pro.com/og-image.png">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="192x192" href="../favicon-192.png">
@@ -56,6 +56,14 @@
 .social-domain{color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;margin-top:5px}
 .preview-label{font-size:.86rem;font-weight:700;color:var(--muted);margin:18px 0 8px}
 .preview-label:first-child{margin-top:0}
+.page-updated { font-size: .85rem; color: var(--muted); margin: 2px 0 0; }
+.compare-table { width: 100%; border-collapse: collapse; font-size: .92rem; margin: 12px 0; }
+.compare-table th, .compare-table td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+.compare-table th { background: var(--surface-2); }
+.demo-figure { margin: 16px 0; }
+.demo-figure img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); }
+.demo-figure figcaption { font-size: .85rem; color: var(--muted); margin-top: 6px; }
+.example-out { font-size: .85rem; }
 </style>
 
 <script type="application/ld+json">
@@ -64,11 +72,12 @@
  "@graph": [
   {
    "@type": "WebApplication",
-   "name": "Meta Tag Generator — Free Online",
+   "name": "Meta Tag Generator Free Online — Live Previews",
    "url": "https://tools360pro.com/tools/meta-tag-generator.html",
-   "description": "Free meta tag generator online: title, description, Open Graph and Twitter Card tags with live Google and social previews. Free.",
+   "description": "Free meta tag generator online: title, description, Open Graph and Twitter Card tags with live Google and social previews. No signup, in your browser.",
    "applicationCategory": "UtilitiesApplication",
    "operatingSystem": "Any",
+   "dateModified": "2026-12-08",
    "browserRequirements": "Requires a modern web browser with JavaScript enabled",
    "author": {"@id": "https://tools360pro.com/#author"},
    "offers": {
@@ -106,7 +115,7 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "Meta Tag Generator — Free Online",
+     "name": "Meta Tag Generator Free Online — Live Previews",
      "item": "https://tools360pro.com/tools/meta-tag-generator.html"
     }
    ]
@@ -116,50 +125,18 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "Where do I paste the generated tags?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Paste them inside the <head> section of your HTML page, ideally near the top. If your page already has a <title> element or charset/viewport meta tags, replace the old title rather than adding a second one."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Are 60 and 160 characters hard limits?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. They are widely used guidelines for how much text search results typically display before truncating. The counters on this page are guidance only — a slightly longer title or description will still work."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What is the difference between Open Graph and Twitter Card tags?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Open Graph tags (og:) control how your page looks when shared on platforms such as Facebook and LinkedIn. Twitter Card tags (twitter:) do the same for X/Twitter. This generator creates both from the same details."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Which fields can I leave empty?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Any of them. Empty fields are simply left out of the generated HTML, except for defaults like the robots setting and theme colour that you choose explicitly."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Is my data uploaded?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. The tags and previews are generated entirely in your browser. Nothing you type is sent to a server."
-     }
-    },
-    {
-     "@type": "Question",
      "name": "What are meta tags?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Meta tags are HTML elements in the head of a web page that describe the page to search engines, browsers and social platforms. They are invisible to visitors but control the search snippet and the social share preview. This generator creates them from a simple form — title, description, Open Graph and Twitter Card tags — ready to paste into your page head."
+      "text": "Meta tags are short lines of HTML in the head of a web page that describe the page to search engines, browsers and social platforms. Visitors never see them on the page itself, but Google reads them to build the search snippet, and Facebook, LinkedIn, WhatsApp and X read them to build the preview card when the link is shared. This generator writes them for you from a simple form."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which meta tags actually matter for SEO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only a handful. The title tag and meta description shape how your page appears in search results and affect whether people click. The canonical link tells Google which URL is the original when the same content is reachable at several addresses. The robots tag controls indexing, and the Open Graph and Twitter Card tags control share previews. Everything else is optional."
      }
     },
     {
@@ -167,7 +144,31 @@
      "name": "Do meta tags improve Google rankings?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Not directly. The title tag is a strong on-page signal, but the meta description and Open Graph tags do not change your position in search results. What they do change is how your page looks in results and shares — a clear title and description earn more clicks, and a good preview card earns more shares."
+      "text": "Not directly. The title tag is a strong on-page signal, but the meta description and Open Graph tags do not change your position in search results. What they do change is how your page looks in results and shares — a clear title and description earn more clicks, and a good preview card earns more shares. Good tags win the click, not the ranking."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long should a meta title and description be?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Aim for roughly 50–60 characters for the title and 150–160 for the description. Google cuts text by pixel width rather than character count, so these are guidelines, not hard limits — wide letters wrap sooner. The counters on this page show your length as you type, and the live Google preview shows where the text would be cut off."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What image size should I use for og:image?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use a picture 1200 by 630 pixels, the size Facebook recommends, which also works on LinkedIn and as the X large image card. Keep the file under about 5 MB and always use the full https address — a relative path like /share.jpg will not load on social platforms. Keep the important content centred, away from the top and bottom edges."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where do I paste the generated tags?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Paste the whole generated block inside the head element of your HTML document, before the closing head tag. If your page already has a title or description tag, replace it rather than adding a second one — duplicate title or canonical tags confuse crawlers. Then check the result in Google Search Console or a social debugger to confirm the networks see the new tags."
      }
     },
     {
@@ -175,7 +176,15 @@
      "name": "Do I still need the meta keywords tag?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Google has ignored the meta keywords tag for web search ranking for many years, and adding it can reveal your keyword strategy to competitors. This generator still offers a keywords field for the few systems that read it, but your title, description, canonical and Open Graph tags are the ones that matter."
+      "text": "No. Google has ignored the meta keywords tag for web search ranking since 2009, and the other major engines followed. Adding it does nothing for your ranking and only reveals your keyword strategy to competitors. This generator still offers a keywords field for the few systems that read it, but your title, description, canonical and Open Graph tags are the ones that matter."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is my data uploaded?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The tags and previews are generated entirely in your browser — nothing you type is sent to a server, logged or stored. The page loads the site’s usual analytics and advertising scripts, but your titles, descriptions and URLs never leave your device. You can even keep working if you go offline after the page has loaded."
      }
     }
    ]
@@ -212,14 +221,12 @@
   </div>
 </header>
 <main class="container tool-page">
-  <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../text-tools/">Text Tools</a> <span class="sep">›</span> <span aria-current="page">Meta Tag Generator — Free Online</span></nav>
-  <h1>Meta Tag Generator — Free Online</h1>
+  <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../text-tools/">Text Tools</a> <span class="sep">›</span> <span aria-current="page">Meta Tag Generator Free Online — Live Previews</span></nav>
+  <h1>Meta Tag Generator Free Online — Live Previews</h1>
   <p class="lede">This free meta tag generator builds SEO meta tags for your website — title, description, Open Graph and Twitter Card tags — with live Google and social previews. See exactly how your page will look in search results and shares before you publish. No sign-up, in your browser.</p>
-  <section class="tool-section">
-    <h2>What are meta tags?</h2>
-    <p>Meta tags are short lines of HTML in the <code>&lt;head&gt;</code> of a web page that describe the page to search engines, browsers and social platforms. Visitors never see them on the page itself, but Google reads them to build the search snippet, and Facebook, LinkedIn, WhatsApp and X read them to build the preview card when the link is shared.</p>
-  </section>
+  <p class="page-updated">Last updated: 8 December 2026</p>
   <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your text never leaves this device</p>
+
   <section class="workspace card">
     <div class="grid-2">
       <div class="field">
@@ -310,12 +317,17 @@
       <button type="button" id="clear-btn" class="btn btn-ghost">Clear all</button>
     </div>
   </section>
+
+  <section class="tool-section">
+    <h2>What are meta tags?</h2>
+    <p>Meta tags are short lines of HTML in the <code>&lt;head&gt;</code> of a web page that describe the page to search engines, browsers and social platforms. Visitors never see them on the page itself, but Google reads them to build the search snippet, and Facebook, LinkedIn, WhatsApp and X read them to build the preview card when the link is shared.</p>
+  </section>
   <section class="tool-section">
     <h2>Related tools</h2>
     <div id="related-tools" class="tool-grid"><a class="tool-card" href="lorem-ipsum.html" data-cat="text"><span class="tool-icon" data-icon="lorem-ipsum"></span><span class="tool-card-body"><span class="tool-name">Lorem Ipsum Generator</span><span class="tool-desc">Generate placeholder paragraphs, sentences or words.</span></span></a><a class="tool-card" href="text-cleaner.html" data-cat="text"><span class="tool-icon" data-icon="text-cleaner"></span><span class="tool-card-body"><span class="tool-name">Text Cleaner</span><span class="tool-desc">Clean up text: extra spaces, line breaks, duplicates and accents.</span></span></a><a class="tool-card" href="citation-generator.html" data-cat="text"><span class="tool-icon" data-icon="citation-generator"></span><span class="tool-card-body"><span class="tool-name">Citation Generator</span><span class="tool-desc">Format APA, MLA, Chicago, Harvard, IEEE, Vancouver &amp; Turabian references.</span></span></a><a class="tool-card" href="text-summarizer.html" data-cat="text"><span class="tool-icon" data-icon="text-summarizer"></span><span class="tool-card-body"><span class="tool-name">Text Summarizer</span><span class="tool-desc">Shorten any text to its key sentences — extractive, free, no word limit.</span></span></a></div>
   </section>
   <section class="tool-section">
-    <h2>How to use the Meta Tag Generator — Free Online</h2>
+    <h2>How to use the Meta Tag Generator Free Online — Live Previews</h2>
     <ol class="steps"><li>Enter your page title, URL and meta description — the counters show characters used as guidance (aim for ~60 for titles and ~160 for descriptions).</li><li>Add a social image URL, page type, Twitter card type and any optional author, keywords, theme colour and robots settings.</li><li>Check the Google and social previews to see how your page may appear when listed or shared.</li><li>Click Copy HTML and paste the generated tags into the &lt;head&gt; section of your page.</li></ol>
       <p>Want the full method — title and description rules that earn clicks, a worked example and the mistakes to avoid? Read our guide: <a href="../guides/how-to-write-meta-tags-that-get-clicks.html">How to Write Meta Tags That Get Clicks (Title + Description)</a>.</p>
       <p>Also worth knowing: <a href="keyword-density.html">Keyword Density Checker</a> shows how often each word or phrase appears in a text, while <a href="word-counter.html">Word Counter</a> counts words, characters and reading time in any text.</p>
@@ -326,16 +338,95 @@
     <p>The tags this free meta tag generator creates, and what each one does: the <strong>title tag</strong> is the clickable headline in search results — keep it around 50–60 characters with the main keyword early. The <strong>meta description</strong> is the 150–160 character summary under that headline; it is not a ranking factor, but it decides whether people click. The <strong>canonical URL</strong> tells Google which version of a page is the real one when duplicates exist. <strong>Robots directives</strong> such as index, follow or noindex tell search engines whether to list the page at all. Open Graph tags (<code>og:title</code>, <code>og:description</code>, <code>og:image</code>, <code>og:url</code>) shape the share preview on Facebook, LinkedIn and WhatsApp, and Twitter Card tags (<code>twitter:card</code>, <code>twitter:title</code>, <code>twitter:image</code>) do the same for X. A viewport tag also belongs in your page head for mobile display — this generator covers the SEO and social tags above, and the preview on this page shows how the result will look before you publish.</p>
     <p>Good meta tags do not guarantee rankings, but bad ones guarantee a wasted first impression. Use it as an SEO meta tags generator for any website — a blog post, a product page or a landing page — and the tags are ready to paste in seconds. Generate and copy the tags in your browser — no sign-up, nothing uploaded.</p>
   </section>
+  <section class="tool-section">
+    <h2>A worked example: a blog post's head block</h2>
+    <p>This is the exact output this tool produces for one page — a gardening blog post. The inputs were a 36-character title, a 129-character description, the page URL, a 1200×630 share image, type "article" and the large Twitter card. The tool wrote this block, in this order:</p>
+    <figure class="demo-figure">
+      <img src="../assets/img/meta-tag-generator-demo.webp" alt="The Meta Tag Generator tool with a blog post title, description and URL filled in, showing the live Google search preview and social share preview" loading="lazy" width="1120" height="1520">
+      <figcaption>The Meta Tag Generator with a real example filled in: the Google preview and the social card update as you type.</figcaption>
+    </figure>
+    <pre class="out-box example-out">&lt;title&gt;How to Prune Roses — GreenThumb Blog&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;Prune roses in late winter for bigger spring blooms: the right cut, the right tool, and the three mistakes that cost you flowers.&quot;&gt;
+&lt;meta name=&quot;robots&quot; content=&quot;index, follow&quot;&gt;
+&lt;link rel=&quot;canonical&quot; href=&quot;https://greenthumb.example.com/blog/how-to-prune-roses&quot;&gt;
+&lt;meta name=&quot;theme-color&quot; content=&quot;#7c3aed&quot;&gt;
+
+&lt;!-- Open Graph --&gt;
+&lt;meta property=&quot;og:type&quot; content=&quot;article&quot;&gt;
+&lt;meta property=&quot;og:title&quot; content=&quot;How to Prune Roses — GreenThumb Blog&quot;&gt;
+&lt;meta property=&quot;og:description&quot; content=&quot;Prune roses in late winter for bigger spring blooms: the right cut, the right tool, and the three mistakes that cost you flowers.&quot;&gt;
+&lt;meta property=&quot;og:url&quot; content=&quot;https://greenthumb.example.com/blog/how-to-prune-roses&quot;&gt;
+&lt;meta property=&quot;og:image&quot; content=&quot;https://greenthumb.example.com/images/rose-pruning-1200x630.jpg&quot;&gt;
+
+&lt;!-- Twitter Card --&gt;
+&lt;meta name=&quot;twitter:card&quot; content=&quot;summary_large_image&quot;&gt;
+&lt;meta name=&quot;twitter:site&quot; content=&quot;@greenthumb&quot;&gt;
+&lt;meta name=&quot;twitter:title&quot; content=&quot;How to Prune Roses — GreenThumb Blog&quot;&gt;
+&lt;meta name=&quot;twitter:description&quot; content=&quot;Prune roses in late winter for bigger spring blooms: the right cut, the right tool, and the three mistakes that cost you flowers.&quot;&gt;
+&lt;meta name=&quot;twitter:image&quot; content=&quot;https://greenthumb.example.com/images/rose-pruning-1200x630.jpg&quot;&gt;</pre>
+    <p>Paste the whole block into your page head and it is done. Want to check how the share card looks before publishing? Paste the image URL into the <a href="open-graph-preview-tool.html">Open Graph Preview Tool</a> and see the Facebook and X preview from your tags.</p>
+  </section>
+
+  <section class="tool-section">
+    <h2>Common mistakes that waste good meta tags</h2>
+    <ul>
+      <li><strong>Two title tags on one page.</strong> A template that adds its own title on top of yours leaves duplicates, and crawlers have to guess which one counts. Replace the old title — never add a second one.</li>
+      <li><strong>A canonical pointing at the wrong URL.</strong> Point it at the page's own full https address. A canonical aimed at the homepage, or at an http version, tells Google the wrong page is the original.</li>
+      <li><strong>og:image as a relative path.</strong> Social platforms fetch the image from their own servers, so <code>/share.jpg</code> fails. Always use the full https URL, 1200×630 pixels, under about 5 MB.</li>
+      <li><strong>A title past about 60 characters.</strong> Google cuts it in the middle — often right through the brand name. Put the distinctive words first and let the brand sit at the end.</li>
+      <li><strong>Keeping the meta keywords tag.</strong> Google has ignored it since 2009. It adds nothing to your ranking and only shows competitors the terms you target — leave it out.</li>
+    </ul>
+  </section>
+
+  <section class="tool-section">
+    <h2>Which card and type settings to choose</h2>
+    <p>Three dropdowns on this page cause the most hesitation. The rule is simple — match the setting to the page:</p>
+    <table class="compare-table">
+      <thead><tr><th>Situation</th><th>Setting to choose</th></tr></thead>
+      <tbody>
+        <tr><td>A blog post or news article</td><td>og:type "article"; Twitter card "summary_large_image" when you have a 1200×630 image</td></tr>
+        <tr><td>A homepage, landing page or tool page</td><td>og:type "website"; "summary_large_image" for the big card</td></tr>
+        <tr><td>No good share image</td><td>Twitter card "summary" — the small card, with no big empty image box</td></tr>
+        <tr><td>A staging copy, thank-you page or draft</td><td>Robots "noindex, follow" — keeps it out of search while its links still pass</td></tr>
+        <tr><td>A normal public page</td><td>Robots "index, follow"</td></tr>
+      </tbody>
+    </table>
+    <p>If you only need the title tag, use the <a href="meta-title-generator.html">Meta Title Generator</a>. Meta tags and schema are different layers — this tool writes the tags; the <a href="schema-markup-generator.html">Schema Markup Generator</a> writes the structured data that powers rich results.</p>
+  </section>
+
+  <section class="tool-section">
+    <h2>How this tool compares</h2>
+    <p>Every free meta tag generator in the top results does the same basic job. The differences are in the extras — measured against the three pages ranking above this one:</p>
+    <table class="compare-table">
+      <thead><tr><th>Feature</th><th>This tool</th><th>Static.app</th><th>Postfjord</th><th>FreeDigitalToolkit</th></tr></thead>
+      <tbody>
+        <tr><td>Live Google search preview</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+        <tr><td>Live social share preview</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No — Google preview only</td></tr>
+        <tr><td>Character counters</td><td>Yes</td><td>Yes</td><td>Pixel-width bars</td><td>Yes</td></tr>
+        <tr><td>Pixel-width measurement</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+        <tr><td>Import or check an existing head</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+        <tr><td>Download the tags as a file</td><td>No — copy only</td><td>Yes</td><td>Yes</td><td>No</td></tr>
+        <tr><td>Worked examples on the page</td><td>Yes</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+      </tbody>
+    </table>
+    <p>The honest gap: this tool counts characters where Postfjord measures pixels, and it copies where Static.app downloads. What it does match is the core — the full head block, live Google and social previews, in your browser, with nothing uploaded.</p>
+  </section>
+
+  <section class="tool-section">
+    <h2>Your details never leave your browser</h2>
+    <p>The tags and previews are generated entirely in your browser: you type a title and description, the page builds the HTML and shows the previews, and nothing is sent to a server. The page loads the site's usual analytics and advertising scripts, but your titles, descriptions and URLs are never uploaded, logged or stored. You can even keep working if you go offline after the page has loaded.</p>
+  </section>
+
   <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
-    <details><summary>Where do I paste the generated tags?</summary><p>Paste them inside the &lt;head&gt; section of your HTML page, ideally near the top. If your page already has a &lt;title&gt; element or charset/viewport meta tags, replace the old title rather than adding a second one.</p></details>
-    <details><summary>Are 60 and 160 characters hard limits?</summary><p>No. They are widely used guidelines for how much text search results typically display before truncating. The counters on this page are guidance only — a slightly longer title or description will still work.</p></details>
-    <details><summary>What is the difference between Open Graph and Twitter Card tags?</summary><p>Open Graph tags (og:) control how your page looks when shared on platforms such as Facebook and LinkedIn. Twitter Card tags (twitter:) do the same for X/Twitter. This generator creates both from the same details.</p></details>
-    <details><summary>Which fields can I leave empty?</summary><p>Any of them. Empty fields are simply left out of the generated HTML, except for defaults like the robots setting and theme colour that you choose explicitly.</p></details>
-    <details><summary>Is my data uploaded?</summary><p>No. The tags and previews are generated entirely in your browser. Nothing you type is sent to a server.</p></details>
-    <details><summary>What are meta tags?</summary><p>Meta tags are HTML elements in the head of a web page that describe the page to search engines, browsers and social platforms. They are invisible to visitors but control the search snippet and the social share preview. This generator creates them from a simple form — title, description, Open Graph and Twitter Card tags — ready to paste into your page head.</p></details>
-    <details><summary>Do meta tags improve Google rankings?</summary><p>Not directly. The title tag is a strong on-page signal, but the meta description and Open Graph tags do not change your position in search results. What they do change is how your page looks in results and shares — a clear title and description earn more clicks, and a good preview card earns more shares.</p></details>
-    <details><summary>Do I still need the meta keywords tag?</summary><p>No. Google has ignored the meta keywords tag for web search ranking for many years, and adding it can reveal your keyword strategy to competitors. This generator still offers a keywords field for the few systems that read it, but your title, description, canonical and Open Graph tags are the ones that matter.</p></details>
+    <details><summary>What are meta tags?</summary><p>Meta tags are short lines of HTML in the head of a web page that describe the page to search engines, browsers and social platforms. Visitors never see them on the page itself, but Google reads them to build the search snippet, and Facebook, LinkedIn, WhatsApp and X read them to build the preview card when the link is shared. This generator writes them for you from a simple form.</p></details>
+    <details><summary>Which meta tags actually matter for SEO?</summary><p>Only a handful. The title tag and meta description shape how your page appears in search results and affect whether people click. The canonical link tells Google which URL is the original when the same content is reachable at several addresses. The robots tag controls indexing, and the Open Graph and Twitter Card tags control share previews. Everything else is optional.</p></details>
+    <details><summary>Do meta tags improve Google rankings?</summary><p>Not directly. The title tag is a strong on-page signal, but the meta description and Open Graph tags do not change your position in search results. What they do change is how your page looks in results and shares — a clear title and description earn more clicks, and a good preview card earns more shares. Good tags win the click, not the ranking.</p></details>
+    <details><summary>How long should a meta title and description be?</summary><p>Aim for roughly 50–60 characters for the title and 150–160 for the description. Google cuts text by pixel width rather than character count, so these are guidelines, not hard limits — wide letters wrap sooner. The counters on this page show your length as you type, and the live Google preview shows where the text would be cut off.</p></details>
+    <details><summary>What image size should I use for og:image?</summary><p>Use a picture 1200 by 630 pixels, the size Facebook recommends, which also works on LinkedIn and as the X large image card. Keep the file under about 5 MB and always use the full https address — a relative path like /share.jpg will not load on social platforms. Keep the important content centred, away from the top and bottom edges.</p></details>
+    <details><summary>Where do I paste the generated tags?</summary><p>Paste the whole generated block inside the head element of your HTML document, before the closing head tag. If your page already has a title or description tag, replace it rather than adding a second one — duplicate title or canonical tags confuse crawlers. Then check the result in Google Search Console or a social debugger to confirm the networks see the new tags.</p></details>
+    <details><summary>Do I still need the meta keywords tag?</summary><p>No. Google has ignored the meta keywords tag for web search ranking since 2009, and the other major engines followed. Adding it does nothing for your ranking and only reveals your keyword strategy to competitors. This generator still offers a keywords field for the few systems that read it, but your title, description, canonical and Open Graph tags are the ones that matter.</p></details>
+    <details><summary>Is my data uploaded?</summary><p>No. The tags and previews are generated entirely in your browser — nothing you type is sent to a server, logged or stored. The page loads the site’s usual analytics and advertising scripts, but your titles, descriptions and URLs never leave your device. You can even keep working if you go offline after the page has loaded.</p></details>
   </section>
 </main>
 <footer id="site-footer"><nav class="footer-fallback" aria-label="About Tools360Pro"><a href="../guides/">Guides</a><a href="../pdf-tools/">PDF Tools</a><a href="../image-tools/">Image Tools</a><a href="../ai-tools/">AI Tools</a><a href="../text-tools/">Text Tools</a><a href="../converters/">Converters</a><a href="../calculators/">Calculators</a><a href="../developer-tools/">Developer Tools</a><a href="../generators/">Generators</a><a href="../time-date-tools/">Time &amp; Date Tools</a><a href="../audio-tools/">Audio Tools</a><a href="../video-tools/">Video Tools</a><a href="../about.html">About Us</a><a href="../contact.html">Contact Us</a><a href="../privacy-policy.html">Privacy Policy</a><a href="../terms.html">Terms of Use</a><a href="../disclaimer.html">Disclaimer</a></nav></footer>
