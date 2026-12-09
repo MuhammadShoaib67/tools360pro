@@ -52,6 +52,7 @@
    "description": "Remove duplicate lines free: paste a list and keep only the first copy, in the original order — ignore-case and trim-spaces options.",
    "applicationCategory": "UtilitiesApplication",
    "operatingSystem": "Any",
+   "dateModified": "2026-12-09",
    "browserRequirements": "Requires a modern web browser with JavaScript enabled",
    "author": {"@id": "https://tools360pro.com/#author"},
    "offers": {
@@ -198,7 +199,8 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../text-tools/">Text Tools</a> <span class="sep">›</span> <span aria-current="page">Remove Duplicate Lines</span></nav>
   <h1>Remove Duplicate Lines</h1>
   <p class="lede">Paste a messy list and get back a clean one: every repeated line removed, the first occurrence kept, and the original order untouched. See exactly how many duplicates were dropped.</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your code and data never leave this device</p>
+    <p class="page-updated">Last updated: 9 December 2026</p>
+<p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your code and data never leave this device</p>
   <section class="tool-section">
     <h2>How do I remove duplicate lines from a list?</h2>
     <p>Paste your list here: this free online tool removes duplicate lines and keeps only the first copy of each one, in the original order — the list is never sorted, reordered or renumbered. Options ignore case, trim spaces and remove empty lines too, and the counts show how many duplicates were dropped.</p>
@@ -264,6 +266,12 @@
     <p>Removing duplicates is usually one step in a longer clean-up. Sort the list first if you want the output in alphabetical order — a sorted list also makes remaining near-duplicates easier to spot, like the same name spelled two ways. Check for empty lines, which this tool can drop for you with the Remove empty lines option, and watch for invisible characters like non-breaking spaces that can make two identical-looking lines compare as different.</p>
     <p>For very large lists, work in chunks and check the counts each time: the Lines in, Lines out and Duplicates removed figures tell you exactly what changed, so a surprising number is easy to catch before the cleaned list goes anywhere. And keep the original until you have checked the result — this tool never stores your list, so once you close the page the input is gone.</p>
   </section>
+
+<section class="tool-section">
+  <h2>Other ways to remove duplicates</h2>
+  <p>Spreadsheets have a built-in remove-duplicates feature: in <a href="https://support.microsoft.com/en-us/office/filter-for-unique-values-or-remove-duplicate-values-ccf664b0-81d6-449b-bbe1-8daaec1e83c2" target="_blank" rel="noopener">Excel</a> and <a href="https://support.google.com/docs/answer/6325535" target="_blank" rel="noopener">Google Sheets</a> it sits in the Data menu, and it works well for lists that already live in a sheet. Text editors with regular-expression search can do it too, but the pattern is fiddly and easy to get wrong. Command-line tools like sort and uniq handle huge files, but they sort the list as a side effect.</p>
+  <p>The browser tool is the fastest option when your list is already copied or pasted as text, and it is the only one of these that guarantees the original order is preserved. Use a spreadsheet when the list lives in a sheet; use this tool for everything else.</p>
+</section>
   <section class="tool-section">
     <h2>First copy kept, order untouched: how dedupe works here</h2>
     <p>Remove duplicate lines keep order is the whole point of this tool: the first occurrence of each line stays exactly where it was, later copies are dropped, and the original order is untouched. That matters for lists where order means something — a ranked list, a mailing list in the order people signed up, or a log file where the sequence is the story.</p>
