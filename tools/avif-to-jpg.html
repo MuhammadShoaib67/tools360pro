@@ -19,12 +19,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0A0A0A">
 <title>AVIF to JPG Converter Online Free | Tools360Pro</title>
-<meta name="description" content="AVIF to JPG converter free: convert AVIF images to JPG in your browser — batch convert with a quality slider, ZIP download.">
+<meta name="description" content="AVIF to JPG converter online free: turn AVIF images into JPGs in your browser — batch convert, quality slider, ZIP download. No signup, no upload.">
 <link rel="canonical" href="https://tools360pro.com/tools/avif-to-jpg.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tools360Pro">
 <meta property="og:title" content="AVIF to JPG Converter Online Free | Tools360Pro">
-<meta property="og:description" content="AVIF to JPG converter free: convert AVIF images to JPG in your browser — batch convert with a quality slider, ZIP download.">
+<meta property="og:description" content="AVIF to JPG converter online free: turn AVIF images into JPGs in your browser — batch convert, quality slider, ZIP download. No signup, no upload.">
 <meta property="og:url" content="https://tools360pro.com/tools/avif-to-jpg.html">
 <meta property="og:image" content="https://tools360pro.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -32,7 +32,7 @@
 <meta property="og:image:alt" content="Tools360Pro logo — free online tools">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AVIF to JPG Converter Online Free | Tools360Pro">
-<meta name="twitter:description" content="AVIF to JPG converter free: convert AVIF images to JPG in your browser — batch convert with a quality slider, ZIP download.">
+<meta name="twitter:description" content="AVIF to JPG converter online free: turn AVIF images into JPGs in your browser — batch convert, quality slider, ZIP download. No signup, no upload.">
 <meta name="twitter:image" content="https://tools360pro.com/og-image.png">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="192x192" href="../favicon-192.png">
@@ -49,7 +49,8 @@
    "@type": "WebApplication",
    "name": "AVIF to JPG Converter",
    "url": "https://tools360pro.com/tools/avif-to-jpg.html",
-   "description": "AVIF to JPG converter free: convert AVIF images to JPG in your browser — batch convert with a quality slider, ZIP download.",
+   "description": "AVIF to JPG converter online free: turn AVIF images into JPGs in your browser — batch convert, quality slider, ZIP download. No signup, no upload.",
+   "dateModified": "2026-12-09",
    "applicationCategory": "UtilitiesApplication",
    "operatingSystem": "Any",
    "browserRequirements": "Requires a modern web browser with JavaScript enabled",
@@ -102,7 +103,7 @@
      "name": "Are my images uploaded to a server?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Conversion runs on a canvas in your browser. Your images never leave your device, which is why this tool is safe for private photos."
+      "text": "No. The conversion runs on a canvas in your browser, so your images never leave your device — there is no upload step, no server queue and no copy anywhere but your machine. The page loads the usual analytics and ad scripts, but those never receive your images. That is also why this tool is safe for private photos: the file you convert is the file only you ever see."
      }
     },
     {
@@ -110,7 +111,7 @@
      "name": "Which browsers can convert AVIF?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Chrome, Edge, Firefox and Safari 16 or newer can decode AVIF. Older browsers cannot read AVIF at all, so a file may fail to convert there even though the file itself is fine."
+      "text": "Chrome, Edge, Firefox and Safari 16 or newer can decode AVIF, and this tool uses your browser's own AVIF support — so if your browser can show an AVIF, it can convert it. Older browsers cannot read AVIF at all, so a file may fail there even though the file itself is fine. Update the browser or try a newer one, and the same file will convert normally."
      }
     },
     {
@@ -118,7 +119,7 @@
      "name": "Will converting to JPG reduce quality?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "JPG is lossy, so some data is discarded \u2014 but at the default 92% quality the difference is not visible in normal viewing. Only very fine detail may soften slightly."
+      "text": "JPG is lossy, so some data is discarded — but at the default 92% quality the difference is not visible in normal viewing, and only very fine detail may soften slightly. The bigger risk is converting at a low setting, or converting a JPG a second time: both throw away detail you cannot get back. If a result looks soft, convert again from the AVIF at a higher quality instead."
      }
     },
     {
@@ -126,7 +127,7 @@
      "name": "Why is the JPG bigger than the AVIF?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "AVIF compresses more efficiently than JPG \u2014 the same picture in a smaller file. The larger JPG is the price of a format that every device and app can open."
+      "text": "AVIF compresses more efficiently than JPG — the same picture in a smaller file, often around half the size. The larger JPG is the price of a format that every device and app can open. A 640 × 480 AVIF of 2.71 KB became a 19.7 KB JPG at 92% in our own test run — about seven times larger, at the same pixels. Keep the AVIF as your archive; the JPG is for sharing."
      }
     },
     {
@@ -134,23 +135,23 @@
      "name": "Can I convert many AVIF files at once?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Add as many AVIF files as you like, convert them together, and download the results one by one or all together in a single ZIP file."
+      "text": "Yes. Add as many AVIF files as you like, convert them together, and download the results one by one or all together in a single ZIP file. Each file keeps its original name, with .avif swapped for .jpg. One stubborn file never blocks the others: if a file fails — usually because the browser cannot decode it — the rest still convert normally."
      }
     },
     {
      "@type": "Question",
-     "name": "Will the JPG keep the same dimensions?",
+     "name": "What happens to transparency in the JPG?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Converting changes the format, not the size of the picture. A 4000-pixel-wide AVIF becomes a 4000-pixel-wide JPG. To change the dimensions, use the Resize Image tool."
+      "text": "It becomes white. JPG has no alpha channel, so see-through areas in an AVIF have nowhere to go, and this tool fills them with white when it draws the JPG. That is fine for photos, which rarely have transparency, but not for logos or graphics that need a clear background. If transparency matters, convert to PNG instead — AVIF to PNG keeps it, at the cost of a much larger file."
      }
     },
     {
      "@type": "Question",
-     "name": "What quality should I choose for the JPG?",
+     "name": "Is AVIF better than JPG?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The 92% default is a good balance for most photos — small files with no visible loss. Go higher (95% or above) for photos you plan to print or edit further, and lower (70–80%) for web thumbnails where file size matters more than fine detail."
+      "text": "On size, yes — AVIF files are often around half the size of an equivalent JPG, and they can also hold transparency, animation and HDR colour. On compatibility, no — JPG works everywhere and AVIF does not yet. AVIF is the better archive format and JPG is the better sharing format, for now. Convert the AVIF when something needs to open it; keep the AVIF for yourself."
      }
     },
     {
@@ -158,15 +159,7 @@
      "name": "Why won't my AVIF file convert?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Almost always the browser: AVIF conversion uses your browser's own AVIF support, so it needs Chrome, Edge, Firefox or Safari 16 or newer. On an older browser the file may fail to convert even though the file itself is fine — update the browser or try a newer one and the same file will convert normally."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do I need to install anything to convert AVIF to JPG?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. This is a browser tool: open the page, drop your AVIF files, and download the JPGs. Nothing is installed, nothing is uploaded, and there is no sign-up."
+      "text": "Almost always the browser: AVIF conversion uses your browser's own AVIF support, so it needs Chrome, Edge, Firefox or Safari 16 or newer. On an older browser the file may fail even though the file itself is fine — update the browser or try a newer one and the same file will convert normally. If it keeps failing everywhere, the file is most likely damaged: try GIMP, which decodes AVIF itself, to check."
      }
     }
    ]
@@ -204,13 +197,10 @@
 </header>
 <main class="container tool-page">
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../image-tools/">Image Tools</a> <span class="sep">›</span> <span aria-current="page">AVIF to JPG Converter</span></nav>
-  <h1>AVIF to JPG Converter</h1>
-  <p class="lede">Turn AVIF images into JPG files that open on every device and website. Convert one image or a whole batch, pick the quality, then download the results individually or as a single ZIP — free, private, and without installing any software.</p>
+  <h1>AVIF to JPG Converter Online Free</h1>
+  <p class="lede">This AVIF to JPG converter online free turns AVIF images into JPG files that open on every device and website. Convert one image or a whole batch, pick the quality, then download the results individually or as a single ZIP — no sign-up, no upload, nothing to install.</p>
+  <p class="page-updated">Last updated: 9 December 2026</p>
   <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your files never leave this device</p>
-  <section class="tool-section">
-    <h2>How do I convert AVIF to JPG for free?</h2>
-    <p>Drop your AVIF files here: this free online AVIF to JPG converter turns them into JPG files in your browser, one at a time or as a batch, with a quality slider (92% by default) and individual or ZIP download. Nothing is uploaded — the conversion runs on your device, using your browser's own AVIF support.</p>
-  </section>
 
   <section class="workspace card">
     <div class="dropzone" id="dz" role="button" tabindex="0" aria-label="Add AVIF files">
@@ -240,9 +230,18 @@
     </div>
   </section>
 
+
+
+
+
   <section class="tool-section">
     <h2>Related tools</h2>
     <div id="related-tools" class="tool-grid"><a class="tool-card" href="avif-to-png.html" data-cat="image"><span class="tool-icon" data-icon="avif-to-png"></span><span class="tool-card-body"><span class="tool-name">AVIF to PNG Converter</span><span class="tool-desc">Convert AVIF images to PNG — lossless files that open in any editor.</span></span></a><a class="tool-card" href="convert-image.html" data-cat="image"><span class="tool-icon" data-icon="convert-image"></span><span class="tool-card-body"><span class="tool-name">Convert Image</span><span class="tool-desc">Convert images between JPG, PNG and WebP formats.</span></span></a><a class="tool-card" href="heic-to-jpg.html" data-cat="image"><span class="tool-icon" data-icon="heic-to-jpg"></span><span class="tool-card-body"><span class="tool-name">HEIC to JPG Converter</span><span class="tool-desc">Convert iPhone HEIC photos to JPG or PNG, no uploads.</span></span></a><a class="tool-card" href="compress-image.html" data-cat="image"><span class="tool-icon" data-icon="compress-image"></span><span class="tool-card-body"><span class="tool-name">Compress Image</span><span class="tool-desc">Reduce JPG, PNG and WebP file size with a quality slider.</span></span></a></div>
+  </section>
+
+  <section class="tool-section">
+    <h2>How do I convert AVIF to JPG for free?</h2>
+    <p>Drop your AVIF files here: this free online AVIF to JPG converter turns them into JPG files in your browser, one at a time or as a batch, with a quality slider (92% by default) and individual or ZIP download. Nothing is uploaded — the conversion runs on your device, using your browser's own AVIF support.</p>
   </section>
 
   <section class="tool-section">
@@ -253,8 +252,52 @@
       <li>Press <b>Convert to JPG</b>. Each converted file appears below with its new size.</li>
       <li>Download each JPG, or grab them all at once with <b>Download all as ZIP</b>.</li>
     </ol>
-      <p>For the full picture — where AVIF files come from, and the browser-support catch — read our guide: <a href="../guides/how-to-convert-avif-to-jpg.html">How to Convert AVIF to JPG</a>.</p>
   </section>
+  <section class="tool-section">
+    <h2>Where AVIF files come from</h2>
+    <p>AVIF comes from the same technology as modern video streaming: <a href="https://en.wikipedia.org/wiki/AVIF" target="_blank" rel="noopener">it is a still image encoded with the AV1 codec</a>, the royalty-free video format backed by Google, Netflix, Amazon and others. Newer Android phones can save photos as AVIF, some cameras offer it, and a growing number of websites serve AVIF images to browsers that support them. The files are strikingly small — often half the size of an equivalent JPG — which is why the format exists at all.</p>
+    <p>Most people meet AVIF without choosing it: a website sends AVIF because it saves bandwidth, and when you choose Save image as, the browser stores exactly what it received — so the file ends up as .avif even if the original was a JPG. That is how a picture from a website becomes a file nothing on your computer will open, and why converting it to JPG is the practical answer.</p>
+  </section>
+
+  <section class="tool-section">
+    <h2>Three conversions, start to finish</h2>
+    <p>Three runs through the tool, with the sizes it actually produced — not estimates. The JPG is bigger every time: that is the normal price of a format everything can open.</p>
+    <figure class="demo-figure">
+      <img src="../assets/img/avif-to-jpg-demo.webp" alt="The AVIF to JPG Converter tool with three AVIF files converted, showing each file's size before and after and the Download all as ZIP button" loading="lazy" width="1080" height="989">
+      <figcaption>A real batch run: three AVIF files in, three JPGs out — 2.71 KB → 19.7 KB, 1.53 KB → 7.87 KB, 3.36 KB → 26.5 KB — with one ZIP for all of them.</figcaption>
+    </figure>
+    <h3>One photo, saved from a website</h3>
+    <p><strong>Input:</strong> a 640 × 480 AVIF, 2.71 KB, saved from a website. <strong>Setting:</strong> quality 92%, the default. <strong>Output:</strong> <code>avif-test-photo.jpg</code>, 19.7 KB — about seven times the AVIF, at the same 640 × 480 pixels. The size jump is normal: AVIF packs the same picture into far fewer bytes, and JPG cannot match that. What you get for it is a file every editor, form and phone opens.</p>
+    <h3>A batch of three, downloaded as one ZIP</h3>
+    <p><strong>Input:</strong> three AVIFs — 2.71 KB, 1.53 KB and 3.36 KB. <strong>Setting:</strong> quality 92%. <strong>Output:</strong> three JPGs — 19.7 KB, 7.87 KB and 26.5 KB — each keeping its original name, plus a Download all as ZIP button. One stubborn file never blocks the others: if a file fails, the rest still convert.</p>
+    <h3>A graphic with see-through parts</h3>
+    <p><strong>Input:</strong> a 400 × 300 AVIF with transparent areas, 1.15 KB. <strong>Setting:</strong> quality 92%. <strong>Output:</strong> a 6.52 KB JPG — and the transparent areas came out white, because JPG has no alpha channel and this tool fills them white. If the transparency matters, convert to PNG instead: <a href="avif-to-png.html">AVIF to PNG</a> keeps it.</p>
+  </section>
+
+  <section class="tool-section">
+    <h2>What the JPG keeps — and what it drops</h2>
+    <p>Converting is a translation, and the two formats do not carry the same things. Here is exactly what moves from AVIF into JPG, and what does not.</p>
+    <table class="compare-table">
+      <thead><tr><th>What</th><th>What happens</th></tr></thead>
+      <tbody>
+        <tr><td>The picture itself</td><td>Kept, re-encoded at the quality you pick — 92% by default.</td></tr>
+        <tr><td>Pixel dimensions</td><td>Kept exactly. A 4000-pixel-wide AVIF becomes a 4000-pixel-wide JPG.</td></tr>
+        <tr><td>Transparency</td><td>Dropped. JPG has no alpha channel, so see-through areas come out white.</td></tr>
+        <tr><td>File size</td><td>Usually larger. The same picture in JPG takes more bytes than in AVIF.</td></tr>
+        <tr><td>Photo details (EXIF, GPS)</td><td>Dropped. The JPG is drawn fresh on a canvas, so camera and location data do not carry over — a privacy win if you are publishing the photo.</td></tr>
+        <tr><td>Animation</td><td>First frame only. The tool draws the still image your browser shows, so an animated AVIF comes out as a single JPG.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="tool-section">
+    <h2>The mistakes that waste a conversion</h2>
+    <p><strong>Converting at a very low quality to save space.</strong> Below 80% you start paying with visible softness, especially in hair, foliage and fabric — and the saving is small next to what AVIF already saved you. Stay at 92% unless the file is only for a thumbnail.</p>
+    <p><strong>Converting the JPG a second time.</strong> If the first JPG looks soft, convert again from the AVIF at a higher quality. Converting the JPG re-compresses an already compressed file and only makes it worse.</p>
+    <p><strong>Deleting the AVIF once you have the JPG.</strong> The AVIF is the smaller, higher-quality archive, and support for it grows every year. Keep it; the JPG is for compatibility, not for keeping.</p>
+    <p><strong>Expecting the JPG to stay as small as the AVIF.</strong> It will not be. A JPG at 92% is several times the AVIF's size — that is the trade, and it is worth it only because the JPG opens everywhere.</p>
+  </section>
+
   <section class="tool-section">
     <h2>Why convert AVIF to JPG?</h2>
     <p>AVIF is the newest mainstream image format, and it compresses photos even better than WebP — the same picture in a smaller file. The trouble is that the rest of the world has not caught up: many photo editors, application forms, older phones and office tools cannot open AVIF files at all. An AVIF downloaded from a website or received from a newer phone may simply refuse to open, which is exactly when converting to JPG saves the day.</p>
@@ -264,6 +307,7 @@
     <h2>Browser support for AVIF — an honest note</h2>
     <p>This converter decodes AVIF using your browser's own image support, which means it works in Chrome, Edge, Firefox and Safari 16 or newer. If you are on an older browser, an AVIF file may fail to convert — not because the file is broken, but because the browser itself cannot read AVIF yet. In that case, update the browser or try a newer one, and the same file will convert normally.</p>
     <p>A small number of AVIF files use features or colour profiles that a particular browser cannot decode, and a damaged file fails too. The rest of your batch still converts normally, so one stubborn file never blocks the others. If a file keeps failing in every browser, it is most likely damaged.</p>
+    <p>If your browser cannot decode the file, use GIMP instead: the free editor has opened AVIF since version 2.10.22 on Windows, Mac and Linux. Either way, keep the AVIF original. It is the smallest version of the picture, and as support spreads it will only become more useful.</p>
   </section>
   <section class="tool-section">
     <h2>Quality and batch tips</h2>
@@ -271,21 +315,36 @@
     <p>Converting changes the format, not the dimensions: a 4000-pixel-wide AVIF becomes a 4000-pixel-wide JPG. Your originals are never changed, so keep them — AVIF is the smaller, higher-quality archive. For a whole folder of AVIF images, drop them all in at once and download everything as a ZIP.</p>
   </section>
   <section class="tool-section">
-    <h2>Batch conversion and quality: getting the JPGs you want</h2>
-    <p>Convert AVIF to JPG free one image at a time, or drop a whole batch and download the results individually or as a single ZIP — handy when a camera or phone has filled a folder with AVIF files. The quality slider sets the JPG quality for the whole batch: 92% is the default, a good balance of small files and visible detail, and higher keeps more detail at the cost of bigger files.</p>
-    <p>The reason to convert is compatibility: JPG opens on every device, website and app, while AVIF still needs a modern browser — Chrome, Edge, Firefox or Safari 16 or newer — to open at all. Because this is an AVIF to JPG converter with no upload, your photos never leave your device: the conversion happens in your browser, so there is no waiting for a server and no copy of your images anywhere else.</p>
+    <h2>Your files stay on your device</h2>
+    <p>Your browser decodes the AVIF and draws the JPG on a canvas, right in this tab — no file is sent to a server, no queue, no copy anywhere but your machine. Because the JPG is drawn fresh, the photo details never carry over either: no camera model, no GPS coordinates, no capture date in the new file, which is a privacy win if you are publishing the photo and a loss if you were relying on the metadata. The page also loads the same analytics and ad scripts as every other page on this site, but those scripts never receive your images. The ZIP for a batch is built in your browser too, from a library file this site hosts itself — nothing about your photos leaves the tab.</p>
   </section>
+
+  <section class="tool-section">
+    <h2>This converter against the three ranking ones</h2>
+    <p>The three converters ranking for this keyword all run in the browser, so the choice comes down to batch handling, file caps and what each one does with the details. Here they are, from their own pages.</p>
+    <table class="compare-table">
+      <thead><tr><th></th><th>This tool</th><th>NoHEIC</th><th>DIEG DevTools</th><th>Innerscene</th></tr></thead>
+      <tbody>
+        <tr><td>Where it converts</td><td>In your browser</td><td>In your browser — works with Airplane Mode on</td><td>In your browser</td><td>In your browser (viewer + worker)</td></tr>
+        <tr><td>How many at once</td><td>As many as you like, one ZIP</td><td>Many at a time, or a whole folder</td><td>As many as you like, one ZIP</td><td>One at a time</td></tr>
+        <tr><td>Biggest file</td><td>No stated cap — your browser's memory decides</td><td>No set limit</td><td>50 MB, 50 megapixels each</td><td>Up to 200 MB</td></tr>
+        <tr><td>Output formats</td><td>JPG only</td><td>JPG and PNG</td><td>JPG, PNG or PDF</td><td>JPG, others via the Export menu</td></tr>
+        <tr><td>Transparent areas</td><td>Filled white</td><td>Not stated on the page</td><td>Background colour you pick</td><td>Composited onto a background</td></tr>
+        <tr><td>The catch</td><td>JPG only — no PNG, PDF, folder pick or fit-under-size option</td><td>Adds its site tag to file names (photo_NoHeic.com.jpg)</td><td>No whole-folder pick</td><td>One file at a time, viewer-based</td></tr>
+      </tbody>
+    </table>
+  </section>
+
   <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
-    <details><summary>Are my images uploaded to a server?</summary><p>No. Conversion runs on a canvas in your browser. Your images never leave your device, which is why this tool is safe for private photos.</p></details>
-    <details><summary>Which browsers can convert AVIF?</summary><p>Chrome, Edge, Firefox and Safari 16 or newer can decode AVIF. Older browsers cannot read AVIF at all, so a file may fail to convert there even though the file itself is fine.</p></details>
-    <details><summary>Will converting to JPG reduce quality?</summary><p>JPG is lossy, so some data is discarded — but at the default 92% quality the difference is not visible in normal viewing. Only very fine detail may soften slightly.</p></details>
-    <details><summary>Why is the JPG bigger than the AVIF?</summary><p>AVIF compresses more efficiently than JPG — the same picture in a smaller file. The larger JPG is the price of a format that every device and app can open.</p></details>
-    <details><summary>Can I convert many AVIF files at once?</summary><p>Yes. Add as many AVIF files as you like, convert them together, and download the results one by one or all together in a single ZIP file.</p></details>
-    <details><summary>Will the JPG keep the same dimensions?</summary><p>Yes. Converting changes the format, not the size of the picture. A 4000-pixel-wide AVIF becomes a 4000-pixel-wide JPG. To change the dimensions, use the Resize Image tool.</p></details>
-    <details><summary>What quality should I choose for the JPG?</summary><p>The 92% default is a good balance for most photos — small files with no visible loss. Go higher (95% or above) for photos you plan to print or edit further, and lower (70–80%) for web thumbnails where file size matters more than fine detail.</p></details>
-    <details><summary>Why won't my AVIF file convert?</summary><p>Almost always the browser: AVIF conversion uses your browser's own AVIF support, so it needs Chrome, Edge, Firefox or Safari 16 or newer. On an older browser the file may fail to convert even though the file itself is fine — update the browser or try a newer one and the same file will convert normally.</p></details>
-    <details><summary>Do I need to install anything to convert AVIF to JPG?</summary><p>No. This is a browser tool: open the page, drop your AVIF files, and download the JPGs. Nothing is installed, nothing is uploaded, and there is no sign-up.</p></details>
+    <details><summary>Are my images uploaded to a server?</summary><p>No. The conversion runs on a canvas in your browser, so your images never leave your device — there is no upload step, no server queue and no copy anywhere but your machine. The page loads the usual analytics and ad scripts, but those never receive your images. That is also why this tool is safe for private photos: the file you convert is the file only you ever see.</p></details>
+    <details><summary>Which browsers can convert AVIF?</summary><p>Chrome, Edge, Firefox and Safari 16 or newer can decode AVIF, and this tool uses your browser's own AVIF support — so if your browser can show an AVIF, it can convert it. Older browsers cannot read AVIF at all, so a file may fail there even though the file itself is fine. Update the browser or try a newer one, and the same file will convert normally.</p></details>
+    <details><summary>Will converting to JPG reduce quality?</summary><p>JPG is lossy, so some data is discarded — but at the default 92% quality the difference is not visible in normal viewing, and only very fine detail may soften slightly. The bigger risk is converting at a low setting, or converting a JPG a second time: both throw away detail you cannot get back. If a result looks soft, convert again from the AVIF at a higher quality instead.</p></details>
+    <details><summary>Why is the JPG bigger than the AVIF?</summary><p>AVIF compresses more efficiently than JPG — the same picture in a smaller file, often around half the size. The larger JPG is the price of a format that every device and app can open. A 640 × 480 AVIF of 2.71 KB became a 19.7 KB JPG at 92% in our own test run — about seven times larger, at the same pixels. Keep the AVIF as your archive; the JPG is for sharing.</p></details>
+    <details><summary>Can I convert many AVIF files at once?</summary><p>Yes. Add as many AVIF files as you like, convert them together, and download the results one by one or all together in a single ZIP file. Each file keeps its original name, with .avif swapped for .jpg. One stubborn file never blocks the others: if a file fails — usually because the browser cannot decode it — the rest still convert normally.</p></details>
+    <details><summary>What happens to transparency in the JPG?</summary><p>It becomes white. JPG has no alpha channel, so see-through areas in an AVIF have nowhere to go, and this tool fills them with white when it draws the JPG. That is fine for photos, which rarely have transparency, but not for logos or graphics that need a clear background. If transparency matters, convert to PNG instead — AVIF to PNG keeps it, at the cost of a much larger file.</p></details>
+    <details><summary>Is AVIF better than JPG?</summary><p>On size, yes — AVIF files are often around half the size of an equivalent JPG, and they can also hold transparency, animation and HDR colour. On compatibility, no — JPG works everywhere and AVIF does not yet. AVIF is the better archive format and JPG is the better sharing format, for now. Convert the AVIF when something needs to open it; keep the AVIF for yourself.</p></details>
+    <details><summary>Why won't my AVIF file convert?</summary><p>Almost always the browser: AVIF conversion uses your browser's own AVIF support, so it needs Chrome, Edge, Firefox or Safari 16 or newer. On an older browser the file may fail even though the file itself is fine — update the browser or try a newer one and the same file will convert normally. If it keeps failing everywhere, the file is most likely damaged: try GIMP, which decodes AVIF itself, to check.</p></details>
   </section>
 </main>
 <footer id="site-footer"><nav class="footer-fallback" aria-label="About Tools360Pro"><a href="../guides/">Guides</a><a href="../pdf-tools/">PDF Tools</a><a href="../image-tools/">Image Tools</a><a href="../ai-tools/">AI Tools</a><a href="../text-tools/">Text Tools</a><a href="../converters/">Converters</a><a href="../calculators/">Calculators</a><a href="../developer-tools/">Developer Tools</a><a href="../generators/">Generators</a><a href="../time-date-tools/">Time &amp; Date Tools</a><a href="../audio-tools/">Audio Tools</a><a href="../video-tools/">Video Tools</a><a href="../about.html">About Us</a><a href="../contact.html">Contact Us</a><a href="../privacy-policy.html">Privacy Policy</a><a href="../terms.html">Terms of Use</a><a href="../disclaimer.html">Disclaimer</a></nav></footer>
