@@ -1,8 +1,8 @@
 # Tools360Pro
 
-> Free online tools that run 100% in your browser — no sign-up, no uploads, no watermarks. 156 tools for PDF, images, AI, text, converters, calculators, developers, generators, time and date, audio and video, plus step-by-step guides.
+> Free online tools — no sign-up, no watermarks. Files you add are processed in your browser and never uploaded. 156 tools for PDF, images, AI, text, converters, calculators, developers, generators, time and date, audio and video, plus step-by-step guides.
 
-Tools360Pro is a free toolbox at https://tools360pro.com/. Every tool processes files locally in the visitor's browser, so documents, photos and text never leave their device. There are no accounts and no usage limits — the tools run locally, so nothing is counted or capped.
+Tools360Pro is a free toolbox at https://tools360pro.com/. Files you add are processed locally in the visitor's browser and never uploaded. Exceptions: the currency converter fetches live exchange rates, AI tools may download a model from a CDN, and the site uses analytics and advertising. There are no accounts and no usage limits.
 
 - [New Tools](https://tools360pro.com/new-tools.html): The newest tools added to Tools360Pro, newest first.
 
@@ -341,4 +341,4 @@ Compress videos in your browser. Category page: https://tools360pro.com/video-to
 
 - [About Tools360Pro](https://tools360pro.com/about.html): What Tools360Pro is and how the tools work.
 - [Contact Us](https://tools360pro.com/contact.html): Contact page (email hello@tools360pro.com).
-- [Privacy Policy](https://tools360pro.com/privacy-policy.html): Tools run in the browser; files are not uploaded.
+- [Privacy Policy](https://tools360pro.com/privacy-policy.html): Files you add are processed in your browser and never uploaded; exceptions listed in the policy.
