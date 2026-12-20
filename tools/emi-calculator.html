@@ -53,6 +53,7 @@
    "description": "EMI calculator free online: work out your monthly EMI, total interest and total payment from the loan amount, rate and tenure",
    "applicationCategory": "UtilitiesApplication",
    "operatingSystem": "Any",
+   "dateModified": "2026-12-20",
    "browserRequirements": "Requires a modern web browser with JavaScript enabled",
    "author": {"@id": "https://tools360pro.com/#author"},
    "offers": {
@@ -199,6 +200,7 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../calculators/">Calculators</a> <span class="sep">›</span> <span aria-current="page">EMI Calculator</span></nav>
   <h1>EMI Calculator</h1>
   <p class="lede">Know your monthly payment before you borrow. Enter the loan amount, the annual interest rate and the tenure, and this calculator shows your monthly EMI, the total interest you will pay, and a full month-by-month amortisation schedule.</p>
+  <p class="page-updated">Last updated: 20 December 2026</p>
   <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your inputs never leave this device</p>
   <section class="tool-section">
     <h2>How do I calculate my monthly EMI?</h2>
@@ -267,7 +269,8 @@
     <h2>The EMI formula</h2>
     <p>EMI stands for Equated Monthly Instalment: the fixed amount you pay every month towards a loan. The standard formula is EMI equals P times r times one plus r to the power of n, divided by one plus r to the power of n minus one — where P is the loan amount, r is the monthly interest rate, and n is the number of monthly payments.</p>
     <p>The rate needs converting first: an annual rate of 10% becomes a monthly rate of 10 divided by 12 divided by 100, which is 0.00833. The formula then spreads the loan and its interest evenly across the tenure, so every monthly payment is the same size even though the split between interest and principal changes each month.</p>
-  </section>
+    <p>The tenure needs converting too: 5 years is 60 monthly payments. With the rate and tenure both converted, the formula gives the monthly EMI directly.</p>
+</section>
   <section class="tool-section">
     <h2>Why early payments are mostly interest</h2>
     <p>Interest is charged on the outstanding balance, which is highest at the start of the loan. On a 100,000 loan at 10% for one year, the first month's interest is 100,000 times 0.00833, which is 833 — so of the first EMI of about 8,792, only 7,958 repays the loan itself. By the final month, the balance is small, the interest is a few dozen, and almost the whole EMI goes to principal.</p>
@@ -284,7 +287,21 @@
     <p>A monthly EMI calculator answers three questions at once: what you pay each month, how much of the total is interest, and what the loan costs overall. The schedule underneath shows every month of the loan, with each payment split into principal and interest — early payments are mostly interest, because the outstanding balance is highest at the start, and the interest part shrinks as the balance falls.</p>
     <p>The schedule is the part worth studying before you sign: it shows exactly when the balance starts falling fast, and the final month is adjusted so the balance ends at exactly zero, even with rounding. Change the tenure and watch both numbers move — a longer tenure lowers the monthly EMI but raises the total interest, so the cheapest loan is usually the shortest one you can afford.</p>
   </section>
-  <section class="tool-section faq">
+  <section class="tool-section">
+  <h2>A worked example</h2>
+  <p>Take a loan of 100,000 at 10% per year for one year. The monthly rate is 0.00833 and the number of payments is 12. Plugging those into the formula gives a monthly EMI of about 8,792. Over twelve months you pay about 105,499 in total, of which about 5,499 is interest and 100,000 is the loan itself.</p>
+  <p>You can check this with the calculator: enter 100,000, 10% and 1 year, and the EMI, total interest and total payment appear at once, with the full month-by-month schedule below. The schedule is where the formula comes alive — it shows <a href="https://en.wikipedia.org/wiki/Amortization_schedule" target="_blank" rel="noopener">the interest part shrinking and the principal part growing</a> with every payment.</p>
+</section>
+<section class="tool-section">
+  <h2>Calculate EMI in four steps</h2>
+  <ol class="steps">
+    <li><strong>Note the loan amount.</strong> This is the sum you want to borrow — the principal. It is the P in the formula.</li>
+    <li><strong>Convert the interest rate to a monthly rate.</strong> Divide the annual rate by 12 and then by 100. An annual rate of 10% becomes a monthly rate of 0.00833.</li>
+    <li><strong>Convert the tenure to months.</strong> Multiply years by 12 and add any extra months. Five years is 60 payments; 18 months is 18 payments. Then open the <a href="emi-calculator.html">EMI Calculator</a> and enter the three numbers.</li>
+    <li><strong>Read the EMI and the schedule.</strong> The calculator shows the monthly EMI, the total interest and the total payment, plus a full amortisation schedule showing how each payment splits between principal and interest.</li>
+  </ol>
+</section>
+<section class="tool-section faq">
     <h2>Frequently asked questions</h2>
     <details><summary>What does EMI stand for?</summary><p>Equated Monthly Instalment: the fixed amount you pay every month towards a loan, covering both interest and principal.</p></details>
     <details><summary>How is EMI different from a loan payment?</summary><p>It is the same thing under a different name. EMI is the term used most often in India, Pakistan and other South Asian countries for the fixed monthly payment on a home, car or personal loan.</p></details>

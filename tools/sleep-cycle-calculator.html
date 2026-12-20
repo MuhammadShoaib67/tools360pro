@@ -53,6 +53,7 @@
    "description": "Sleep cycle calculator free online: find the best times to wake up or go to bed using 90-minute sleep cycles — wake between cycles.",
    "applicationCategory": "UtilitiesApplication",
    "operatingSystem": "Any",
+   "dateModified": "2026-12-20",
    "browserRequirements": "Requires a modern web browser with JavaScript enabled",
    "author": {"@id": "https://tools360pro.com/#author"},
    "offers": {
@@ -199,6 +200,7 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../calculators/">Calculators</a> <span class="sep">›</span> <span aria-current="page">Sleep Cycle Calculator</span></nav>
   <h1>Sleep Cycle Calculator</h1>
   <p class="lede">Waking up mid-cycle leaves you groggy; waking between cycles feels far easier. Enter the time you want to wake up to get the best bedtimes, or enter your bedtime to get the best times to wake — based on 90-minute sleep cycles with a 15-minute allowance for falling asleep.</p>
+  <p class="page-updated">Last updated: 20 December 2026</p>
   <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your inputs never leave this device</p>
   <section class="tool-section">
     <h2>What is the best time to wake up?</h2>
@@ -265,7 +267,21 @@
     <p>A best bedtime calculator works backwards from the time you must wake: enter your wake-up time and the calculator steps back in 90-minute cycles to show the bedtimes that let you wake between cycles. Five cycles is 7.5 hours and six is 9 hours, and both are marked Recommended here — most adults feel best on one of those two. A best time to wake up calculator is the same tool run forwards: enter your bedtime and it shows the wake-up times that fall between cycles.</p>
     <p>Two honest notes. Ninety minutes is an average, not a rule — real cycles vary a little from person to person and from night to night — and the 15-minute falling-asleep allowance is fixed, so if you usually take longer to drift off, go to bed a little earlier than the calculator suggests. This is a timing guide, not medical advice: if poor sleep is a regular problem, a doctor is the right next step.</p>
   </section>
-  <section class="tool-section faq">
+  <section class="tool-section">
+  <h2>Counting in 90-minute cycles</h2>
+  <p>The maths is simple. Take the time you need to wake up, subtract 15 minutes for falling asleep, then subtract whole 90-minute cycles. To wake at 07:00, five cycles back is 07:00 minus 15 minutes minus 7.5 hours, which is 23:15. Six cycles back is 21:45. Those are the two bedtimes that give you a full number of cycles.</p>
+  <p>Going the other way works the same: take your bedtime, add 15 minutes, then add whole cycles. Going to bed at 23:00, five cycles forward is 06:45 and six cycles is 08:15. The calculator does both directions and lists all four options, with the five- and six-cycle times marked as recommended.</p>
+</section>
+<section class="tool-section">
+  <h2>Calculate your sleep cycle in four steps</h2>
+  <ol class="steps">
+    <li><strong>Decide which time is fixed.</strong> If you must wake at a set time, start from the wake-up time. If your bedtime is fixed, start from the bedtime. One of the two is always the anchor.</li>
+    <li><strong>Allow 15 minutes to fall asleep.</strong> Most people take around 15 minutes to drift off, so the cycles start 15 minutes after the bedtime you enter.</li>
+    <li><strong>Count in 90-minute cycles.</strong> Open the <a href="sleep-cycle-calculator.html">Sleep Cycle Calculator</a>, choose the direction, enter the time, and read the list of bedtimes or wake times for 3, 4, 5 and 6 cycles.</li>
+    <li><strong>Pick the 5- or 6-cycle option.</strong> That is <a href="https://www.sleepfoundation.org/how-sleep-works/how-much-sleep-do-we-really-need" target="_blank" rel="noopener">7.5 to 9 hours of sleep</a>, the range most adults need. Four cycles is a workable minimum for a night or two; three is an emergency, not a plan.</li>
+  </ol>
+</section>
+<section class="tool-section faq">
     <h2>Frequently asked questions</h2>
     <details><summary>How long is a sleep cycle?</summary><p>About 90 minutes on average, though cycles vary between people and across the night. The calculator uses 90 minutes as a working average.</p></details>
     <details><summary>Why does the calculator add 15 minutes?</summary><p>Most people take around 15 minutes to fall asleep, so the cycles start 15 minutes after the bedtime you enter. If you fall asleep faster or slower, shift the times by a few minutes.</p></details>

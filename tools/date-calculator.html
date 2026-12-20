@@ -57,6 +57,7 @@
    "description": "Days between dates calculator: count days between two dates, or add and subtract days from a date. Calendar maths, leap years.",
    "applicationCategory": "UtilitiesApplication",
    "operatingSystem": "Any",
+   "dateModified": "2026-12-20",
    "browserRequirements": "Requires a modern web browser with JavaScript enabled",
    "author": {"@id": "https://tools360pro.com/#author"},
    "offers": { "@type": "Offer", "price": 0, "priceCurrency": "USD", "availability": "InStock" }
@@ -126,6 +127,7 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../time-date-tools/">Time &amp; Date Tools</a> <span class="sep">›</span> <span aria-current="page">Date Calculator</span></nav>
   <h1>Date Calculator</h1>
   <p class="lede">Days between two dates — or the date that is N days from now.</p>
+  <p class="page-updated">Last updated: 20 December 2026</p>
   <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your files and text never leave this device</p>
   <section class="tool-section">
     <h2>How many days are between two dates?</h2>
@@ -191,13 +193,47 @@
     <h2>Three ways to read the same answer</h2>
     <p>The calculator gives every result three ways because different people need different shapes of answer. The raw total of days is what contracts and countdowns run on: ninety days from entry, or forty-five days left. Weeks and leftover days suit planners, who think in working weeks and weekends. And the years-months-days breakdown is how people state an age or a length of service — the form the answer takes when someone asks how old something is.</p>
     <p>The add-and-subtract mode answers the mirror question: not how long between two dates, but which date falls a given number of days away. That is the mode for deadlines — enter a start date, add the notice period, and read off the resulting date and its weekday. Knowing the weekday matters, because a deadline that falls on a Saturday or a Sunday may need to move, and spotting that before you commit to a date is much easier than fixing it afterwards.</p>
-  </section>
+    <p>For example, 28 February 2024 to 1 March 2026 is 732 days — or 104 weeks and 4 days, or 2 years and 1 day. All three are the same span; the breakdown always adds back up to the exact total, so whichever form you use, the number is the same.</p>
+</section>
   <section class="tool-section">
     <h2>Turning a day count into a date you can act on</h2>
     <p>Most date maths is really deadline maths. A visa that expires 90 days after entry, a notice period, a project milestone, a warranty end date — each one is the same question: what date is 90 days from today, or 30 days from a start date? Use the Add / subtract mode for that: pick the start date, enter the number of days, and the calculator shows the resulting date and its weekday, so you can see at once whether a deadline lands on a weekend.</p>
     <p>When you add days to a date with this calculator, the leap-year rules are handled for you — 29 February counts when it falls inside the span, and century rules apply (1900 was not a leap year, 2000 was). The years, months and days breakdown reads the way people actually say spans — two years, three months and five days — which is handy for service lengths, contract terms and ages. And if you need the count the other way round, the same page answers how many days are between two dates just as quickly.</p>
   </section>
-  <section class="tool-section faq">
+  <section class="tool-section">
+  <h2>What &ldquo;days between dates&rdquo; actually means</h2>
+  <p>The count is the difference between two dates: how many days you have to move forward from the first date to reach the second. From 1 January to 2 January is 1 day, not 2, and from 1 January to 1 February is 31 days. This is how contracts, ages and countdowns are normally counted — the gap between the dates, not the dates themselves.</p>
+  <p>Sometimes you want both endpoints counted instead. A holiday from Monday to Friday is five days of holiday, even though the difference between Monday and Friday is four days. That is inclusive counting, and the rule is simple: take the exact difference and add one. The Date Calculator gives you the exact difference; add one yourself when the situation calls for both ends.</p>
+</section>
+<section class="tool-section">
+  <h2>Why counting by hand goes wrong</h2>
+  <h3>The calendar is uneven</h3>
+  <p>The calendar is uneven. February has 28 days, or 29 in a leap year. April, June, September and November have 30; the rest have 31. A span that crosses February in a leap year picks up an extra day, and a span that crosses a year boundary has to count December and January correctly. None of this is hard on its own, but together it is easy to lose a day — and a day matters when the count decides a deadline, a visa window or a notice period.</p>
+  <h3>The leap-year trap</h3>
+  <p>Leap years have their own trap. <a href="https://en.wikipedia.org/wiki/Leap_year" target="_blank" rel="noopener">A year is a leap year if it divides by four</a> — except century years, which must divide by 400. So 2024 is a leap year and 2023 is not, but 1900 was not a leap year even though it divides by four, while 2000 was. A span covering 29 February 2024 counts that extra day; a span covering February 1900 does not. The calculator applies these rules automatically, so you never have to remember them.</p>
+</section>
+<section class="tool-section">
+  <h2>Calculate days between dates in three steps</h2>
+  <ol class="steps">
+    <li><strong>Pick the start date.</strong> Open the <a href="date-calculator.html">Date Calculator</a> and choose the date you are counting from — a start date, a birth date, the day a contract began.</li>
+    <li><strong>Pick the end date.</strong> The result appears instantly: the total days, the same span in weeks, and a years, months and days breakdown.</li>
+    <li><strong>Read the answer the way you need it.</strong> Total days suit a countdown or a deadline; weeks suit a plan; the breakdown suits an age or a duration, the way people say &ldquo;two years and three months&rdquo;.</li>
+  </ol>
+</section>
+<section class="tool-section">
+  <h2>Add or subtract days from a date</h2>
+  <h3>The deadline version of the same question</h3>
+  <p>The other half of the tool works the other way round: start with a date and a number of days, and it gives you the resulting date and its weekday. This is the deadline version of the same question — &ldquo;30 days from today&rdquo;, &ldquo;90 days from the arrival date&rdquo;, &ldquo;14 days from the delivery date&rdquo; — and it is where the calendar traps bite hardest, because the answer lands in a different month and you have to know how long this month is. A 90-day stay that starts on 5 January ends on 5 April, and working that out by hand means counting through three months of different lengths.</p>
+  <p>It suits notice periods, trial ends, return windows, visa stays and project milestones. A subscription that renews 30 days after it starts, a warranty that runs 365 days from purchase, a course that ends 12 weeks after it begins — all of these are the same calculation: a date, plus a number of days, equals the date that matters.</p>
+  <h3>Calendar days, not working days</h3>
+  <p>One thing to know: the tool adds calendar days, not working days. Weekends and public holidays count like any other day. If your deadline is &ldquo;10 working days&rdquo;, count the working days separately — the tool will not skip weekends for you.</p>
+</section>
+<section class="tool-section">
+  <h2>The honest limits</h2>
+  <p>A date calculator has limits worth knowing. It counts calendar days only — there is no business-days mode, so weekends and holidays are included in every count. It works with dates, not times of day: the answer is the gap between two calendar dates, not between two moments. And it uses <a href="https://en.wikipedia.org/wiki/Gregorian_calendar" target="_blank" rel="noopener">the Gregorian calendar</a>, the one in everyday use around the world.</p>
+  <p>The count is exact for the dates you enter, so a wrong date in means a wrong answer out. Double-check the year especially — a span that starts in 2025 instead of 2026 is a year off, and no calculator can catch a typo. Enter the dates carefully, and the maths takes care of itself.</p>
+</section>
+<section class="tool-section faq">
     <h2>Frequently asked questions</h2>
     <details><summary>Does the count include both the first and last day?</summary><p>The result is the exact difference: from 1 January to 2 January is 1 day. This matches how contracts, ages and countdowns are normally counted. If you need inclusive counting (both endpoints), simply add one day.</p></details>
     <details><summary>Are leap years handled?</summary><p>Yes. The calculation uses the real calendar, so a span covering 29 February counts that extra day, and century rules (1900 not a leap year, 2000 a leap year) are applied correctly.</p></details>

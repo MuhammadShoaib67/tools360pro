@@ -61,6 +61,7 @@
    "description": "Free time zone converter: convert a date and time between world time zones, see UTC offsets and time differences, live clocks.",
    "applicationCategory": "UtilitiesApplication",
    "operatingSystem": "Any",
+   "dateModified": "2026-12-20",
    "browserRequirements": "Requires a modern web browser with JavaScript enabled",
    "author": {"@id": "https://tools360pro.com/#author"},
    "offers": {
@@ -207,6 +208,7 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../time-date-tools/">Time &amp; Date Tools</a> <span class="sep">›</span> <span aria-current="page">Time Zone Converter</span></nav>
   <h1>Time Zone Converter</h1>
   <p class="lede">Convert a date and time from one time zone to another, compare UTC offsets, and see the current time in major cities around the world.</p>
+  <p class="page-updated">Last updated: 20 December 2026</p>
   <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — nothing is uploaded</p>
   <section class="tool-section">
     <h2>How do I convert time between time zones?</h2>
@@ -275,7 +277,44 @@
     <p>A time difference calculator is built into every conversion: alongside the converted time you see how many hours apart the two zones are on that date — because the gap between two cities can change when one of them starts or ends daylight saving. The converter checks each date against the real rules for that zone, so a meeting booked three months away converts with the offset that will actually apply then.</p>
     <p>If you just want to know what time it is in London — or New York, Tokyo or any other major city — the live clocks at the bottom of the page show the current local time, updating every second. Use the converter when the date matters, and the live clocks for a quick glance: both run entirely in your browser, and nothing you enter is sent anywhere.</p>
   </section>
-  <section class="tool-section faq">
+  <section class="tool-section">
+  <h2>What a time zone conversion actually does</h2>
+  <p>Every time is a moment, and a time zone is a label for how that moment is written on a local clock. Converting a time means taking one moment and writing it the way a different city's clocks would show it. The moment does not change; only the label does. That is why a conversion always needs a date as well as a time — the label a zone uses depends on the date, because of daylight saving.</p>
+  <p>The tool shows the converted time together with both zones' UTC offsets and the difference between them. <a href="https://www.timeanddate.com/time/aboututc.html" target="_blank" rel="noopener">A UTC offset is the gap between a zone's local time and Coordinated Universal Time</a>: Karachi is always UTC+05:00, five hours ahead of UTC, while London is UTC+00:00 in winter and UTC+01:00 in summer. Seeing both offsets makes the answer checkable at a glance — if the offsets differ by five hours, the times differ by five hours.</p>
+</section>
+<section class="tool-section">
+  <h2>Why the gap between two cities changes</h2>
+  <h3>Daylight saving moves the clocks</h3>
+  <p>Daylight saving is the reason. Many zones move their clocks forward by an hour in spring and back in autumn, but they do it on different dates. <a href="https://en.wikipedia.org/wiki/Daylight_saving_time" target="_blank" rel="noopener">The United States changes on the second Sunday in March and the first Sunday in November</a>; the United Kingdom and most of Europe change on the last Sunday in March and the last Sunday in October. Between those dates the gap between the two is one hour smaller than usual.</p>
+  <p>New York and London show it clearly. In winter they are 5 hours apart: noon in New York is 5pm in London. For the three weeks in March after the United States has changed its clocks but the United Kingdom has not, they are only 4 hours apart: noon in New York is 4pm in London. Once London changes too, the gap is 5 hours again. The same pair of cities, three different gaps in one month — which is why a fixed &ldquo;London is five hours ahead&rdquo; rule fails.</p>
+  <h3>The southern hemisphere is reversed</h3>
+  <p>The southern hemisphere is reversed. Sydney's summer is December to February, so its clocks go forward around October and back around April — the opposite half of the year from London and New York. And many zones never change at all: Karachi, Dubai, Tokyo, Singapore and Mumbai keep the same offset all year, so a conversion involving them is the same in every season.</p>
+</section>
+<section class="tool-section">
+  <h2>Convert a time between zones in three steps</h2>
+  <ol class="steps">
+    <li><strong>Choose the starting zone.</strong> Open the <a href="time-zone-converter.html">Time Zone Converter</a> and pick the zone your starting time is in from the &ldquo;From&rdquo; dropdown — or leave Local time, which uses your own zone.</li>
+    <li><strong>Pick the date and time.</strong> Enter the date and time you want to convert. It is read as wall-clock time in the starting zone, so a meeting at 3pm London time goes in as 3pm with London selected.</li>
+    <li><strong>Choose the target zone and read the result.</strong> The converted time appears with both UTC offsets and the difference between the zones.</li>
+  </ol>
+</section>
+<section class="tool-section">
+  <h2>Scheduling across zones without mistakes</h2>
+  <h3>Always state the zone with the time</h3>
+  <p>Always state the zone with the time. &ldquo;3pm&rdquo; on its own is a guess; &ldquo;3pm London time&rdquo; is a fact. When you send a meeting time to someone in another zone, give them the time in their zone too — a one-line conversion in the message saves a missed meeting. Calendar invites do this automatically: the invite carries the zone, and each person's calendar shows the time in their own zone.</p>
+  <h3>Check the date, not just the time</h3>
+  <p>Check the date, not just the time. A conversion can land on a different day: a 10pm meeting in Tokyo is 6am the same day in Los Angeles in summer (5am in winter, when Los Angeles is on standard time), and an evening call from Sydney can be morning the same day in London. The tool shows the full date in both zones, so a day change is visible rather than assumed. And when a meeting falls near a daylight-saving change, convert it for the exact date it happens on — a gap you memorised last month may already be wrong.</p>
+</section>
+<section class="tool-section">
+  <h2>Half-hour zones</h2>
+  <p>Not every zone is a whole number of hours from UTC. Mumbai is UTC+05:30, half an hour ahead of Karachi at UTC+05:00 — so noon in Karachi is 12:30pm in Mumbai, not 1pm. These half-hour gaps are the easiest to get wrong by hand, because a rounded guess is always off by thirty minutes, and a thirty-minute error is exactly the size that makes someone miss the start of a call. The converter handles them the same way as every other zone: the offset is part of the calculation, not an adjustment added afterwards.</p>
+</section>
+<section class="tool-section">
+  <h2>The honest limits</h2>
+  <p>The tool uses your browser's built-in time-zone database — the same database your device uses to show the time. It is kept current by your browser and operating system, and it carries the daylight-saving rules for each zone, including past and future changes. Governments occasionally change the rules, for example by abolishing daylight saving, and an out-of-date browser may miss a very recent change — so for a meeting that truly cannot move, a second check the day before is cheap insurance.</p>
+  <p>The converter works with the 30 zones in its list, covering the cities most people need — London, New York, Los Angeles, Dubai, Karachi, Mumbai, Singapore, Tokyo, Sydney and the rest. If a zone you need is not listed, convert via UTC: convert your time to UTC first, then from UTC to the zone you want. And the tool converts one time at a time — it is a converter, not a meeting scheduler, so it will not find a slot that suits everyone.</p>
+</section>
+<section class="tool-section faq">
     <h2>Frequently asked questions</h2>
     <details><summary>How are daylight saving changes handled?</summary><p>The converter uses your browser’s built-in time zone database (the same IANA data used by operating systems), so daylight saving time is applied automatically for the exact date you enter. A city can be an hour further ahead or behind in summer than in winter.</p></details>
     <details><summary>What does a UTC offset mean?</summary><p>A UTC offset tells you how far a zone is from Coordinated Universal Time. UTC+05:00 means the local time is five hours ahead of UTC, while UTC−04:00 means it is four hours behind.</p></details>

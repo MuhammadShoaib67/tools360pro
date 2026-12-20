@@ -53,6 +53,7 @@
    "description": "Aspect ratio calculator free: find the ratio from width and height (16:9, 4:3, 1:1), compute a missing dimension or detect it.",
    "applicationCategory": "UtilitiesApplication",
    "operatingSystem": "Any",
+   "dateModified": "2026-12-20",
    "browserRequirements": "Requires a modern web browser with JavaScript enabled",
    "author": {"@id": "https://tools360pro.com/#author"},
    "offers": {
@@ -207,6 +208,7 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../image-tools/">Image Tools</a> <span class="sep">›</span> <span aria-current="page">Aspect Ratio Calculator</span></nav>
   <h1>Aspect Ratio Calculator</h1>
   <p class="lede">Find any aspect ratio in seconds: type a width and height to get the ratio, or pick a ratio and a known side to find the missing dimension. Drop an image to detect its ratio automatically.</p>
+  <p class="page-updated">Last updated: 20 December 2026</p>
   <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your files never leave this device</p>
   <section class="tool-section">
     <h2>How do I calculate an aspect ratio?</h2>
@@ -283,7 +285,9 @@
     <h2>What an aspect ratio is</h2>
     <p>An aspect ratio is the shape of a rectangle, written as two numbers: width to height. 16:9 means 16 units wide for every 9 tall; 1:1 means as wide as it is tall. The numbers are reduced to their smallest whole form, so 1920 × 1080 and 1280 × 720 are both 16:9 — the same shape at different sizes.</p>
     <p>The ratio is independent of size, which is what makes it useful. A phone screen, a cinema screen and a presentation slide can all be 16:9 while differing enormously in inches. When two things share a ratio, one fits the other exactly with no cropping and no empty space; when they differ, something has to give — a crop, a stretch, or padding.</p>
-  </section>
+    <h3>The ratio decides whether things fit</h3>
+  <p>The ratio is what decides whether two things fit. A 16:9 video in a 16:9 frame fills it exactly; the same video in a 1:1 frame loses its left and right edges. When two things share a ratio, one fits the other with no cropping and no empty space; when they differ, something has to give — a crop, a stretch, or padding.</p>
+</section>
   <section class="tool-section">
     <h2>The ratios you meet every day</h2>
     <p>1:1 is the square: profile pictures, Instagram posts, product thumbnails. 4:3 is the classic photo and old television shape — still the default of many cameras and projectors. 3:2 is the shape of most camera sensors and printed photos. 16:9 is widescreen: modern TVs, monitors, slides and video. 21:9 is ultrawide: cinema screens and wide monitors. 9:16 is 16:9 turned on its side — vertical video, stories and reels.</p>
@@ -299,7 +303,26 @@
     <p>The presets cover the ratios that show up in real life: 16:9 for video, monitors and slides, 4:3 for classic screens and photos, 1:1 for square social posts, 9:16 for vertical phone video, plus 3:2, 16:10, 21:9, 2:3 and 5:4. Pick a preset and the calculator fills in the ratio; pick a ratio and a known side and it works out the missing dimension — for example, a 16:9 image that is 800 pixels wide is 450 pixels tall.</p>
     <p>To find the aspect ratio of an image, drop the file on the page: the calculator reads its dimensions and shows the ratio at once, with no typing and no upload. That is the quickest way to check a photo before you post it — a 16:9 video frame, a square profile picture, or a print that needs to fit a frame — because the ratio tells you the shape, and the shape tells you whether it fits.</p>
   </section>
-  <section class="tool-section faq">
+  <section class="tool-section">
+  <h2>The maths, done by hand</h2>
+  <p>To find a ratio from dimensions, <a href="https://en.wikipedia.org/wiki/Greatest_common_divisor" target="_blank" rel="noopener">divide both numbers by their greatest common divisor (GCD)</a>. For 1920 × 1080, the GCD is 120: 1920 ÷ 120 is 16, 1080 ÷ 120 is 9, so the ratio is 16:9. The GCD is the largest number that divides both evenly, and finding it is the only hard part — for large numbers, a calculator or a spreadsheet does it instantly.</p>
+  <p>To find a missing dimension, use the ratio as a fraction. A 16:9 image that is 1920 wide must be 1920 × 9 ÷ 16 = 1080 tall. A 4:3 print that is 8 inches wide must be 8 × 3 ÷ 4 = 6 tall. One multiplication and one division — or the calculator below, which does it instantly, including for ratios you type in yourself.</p>
+</section>
+<section class="tool-section">
+  <h2>How to calculate aspect ratio</h2>
+  <ol class="steps">
+    <li><strong>With the calculator — fastest.</strong> Use the <a href="aspect-ratio.html">Aspect Ratio Calculator</a>: type a width and height to get the ratio, or pick a ratio and a known side to find the missing dimension.</li>
+    <li><strong>By hand.</strong> Find the greatest common divisor of the width and height, and divide both by it. For 1920 × 1080, the GCD is 120, giving 16:9. For awkward numbers, use the Euclidean method: divide the larger by the smaller, take the remainder, and repeat until the remainder is zero.</li>
+    <li><strong>From an image file.</strong> Find the image's dimensions first — the <a href="image-dimension-checker.html">Image Dimension Checker</a> shows them — then calculate the ratio from those numbers. The calculator above accepts a dropped image and does both steps at once.</li>
+    <li><strong>In a spreadsheet.</strong> In Excel or Google Sheets, with width in A1 and height in B1, use <code>=A1/GCD(A1,B1)&":"&B1/GCD(A1,B1)</code>. The GCD function does the hard part, and the formula returns the ratio as text.</li>
+  </ol>
+</section>
+<section class="tool-section">
+  <h2>Matching ratio to destination</h2>
+  <p>The point of knowing a ratio is knowing what to do next. If the ratio matches the destination — 16:9 for a slide, 1:1 for a post — resize to the destination's size and you are done. If it does not, you have three choices: crop to the ratio with the <a href="crop-image.html">Crop Image</a> tool, pad to it with the <a href="square-image-maker.html">Square Image Maker</a>, or stretch — and stretching distorts, so it is almost never the right choice.</p>
+  <p>When you resize, always compute the matching dimension first. Typing both dimensions by hand risks a stretched image if the numbers do not share the original ratio. The calculator gives you the pair that keeps the shape; the <a href="resize-image.html">Resize Image</a> tool's aspect lock does the same arithmetic as you type.</p>
+</section>
+<section class="tool-section faq">
     <h2>Frequently asked questions</h2>
     <details><summary>How do I find the aspect ratio of an image?</summary><p>Divide the width by the height and reduce to whole numbers: 1920 × 1080 becomes 16:9. Or drop the image on this page — the calculator detects its dimensions and ratio automatically.</p></details>
     <details><summary>What is the aspect ratio of 1920 × 1080?</summary><p>16:9 — widescreen. It is the ratio of Full HD video, most monitors, and presentation slides.</p></details>
