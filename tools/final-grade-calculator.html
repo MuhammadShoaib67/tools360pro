@@ -69,6 +69,7 @@
    "description": "Final grade calculator: work out what score you need on your final exam to reach your target grade — percentages, points or weighted.",
    "applicationCategory": "UtilitiesApplication",
    "operatingSystem": "Any",
+   "dateModified": "2026-12-20",
    "browserRequirements": "Requires a modern web browser with JavaScript enabled",
    "author": {"@id": "https://tools360pro.com/#author"},
    "offers": { "@type": "Offer", "price": 0, "priceCurrency": "USD", "availability": "InStock" }
@@ -139,6 +140,7 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../calculators/">Calculators</a> <span class="sep">›</span> <span aria-current="page">Final Grade Calculator</span></nav>
   <h1>Final Grade Calculator</h1>
   <p class="lede">Your final exam is worth part of your grade — this calculator works out exactly what score you need on it to reach the grade you want. Enter your current grade, your target and the final's weight, and the answer updates live as you type.</p>
+  <p class="page-updated">Last updated: 20 December 2026</p>
   <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your files and text never leave this device</p>
   <section class="tool-section">
     <h2>What do I need on my final exam?</h2>
@@ -230,6 +232,16 @@
     <h2>Percentages, points or weighted categories — pick your mode</h2>
     <p>The percentages mode is the quickest: current grade, target grade and the final's weight, and the answer appears as you type. The points mode works the same way with points earned and points possible, plus the points the final is worth. The weighted categories mode is for courses graded by parts — enter your homework, quizzes and midterm with their weights and the calculator works out your current grade first, then the final score you need.</p>
     <p>Under the answer, a letter-grade table shows the final score each grade needs, so you can see at a glance what an A, a B or a pass takes. The scale is the common one — A 90, B 80, C 70, D 60, Pass 50 — though your syllabus is the one that counts if your school differs. Two edge cases are handled honestly: “Not reachable” means even 100% on the final cannot lift you to your target, and “Already secured” means your current grade is high enough that you would reach your target even with 0% on the final.</p>
+  </section>
+  <section class="tool-section">
+    <h2>Two worked examples: reachable, and weighted</h2>
+    <p>Say your current grade is 88%, you want to finish on 90%, and the final exam is worth 25% of the course. Three quarters of your grade is already settled at 88, which contributes 66 of the 90 points you want. The final has to supply the other 24 points out of its 25, so you need 24 ÷ 0.25 = <strong>96% on the final</strong>. Demanding, but a real target — and knowing it is 96 rather than guessing "about an A" tells you exactly how much revision the grade is worth.</p>
+    <p>Weighted categories work the same way, one layer deeper. Suppose homework counts 20% and you scored 90, quizzes count 10% and you scored 85, and the midterm counts 30% and you scored 80, with the final worth the remaining 40%. Those parts contribute 18 + 8.5 + 24 = 50.5 points so far. To finish on 88, the final must add 37.5 points out of its 40, so you need 37.5 ÷ 0.4 = <strong>93.75% on the final</strong>. Enter those same categories in the weighted mode above and the calculator returns that number — and if your syllabus weights differ, change the weights, because the syllabus numbers are the ones your school will use.</p>
+    <p>One honest limit: the calculator cannot know about dropped lowest scores, curves, extra credit or a final that replaces a weaker midterm. If your syllabus has any of those, the real score you need may be lower than the number shown. Treat the result as the plain weighted answer, then check it against your course rules.</p>
+  </section>
+  <section class="tool-section">
+    <h2>Your grades stay in this tab</h2>
+    <p>The grades and weights you type are calculated locally in your browser; the calculator itself does not send them to a server. Like the rest of Tools360Pro, this page uses analytics and advertising, which may collect usage data as described in our <a href="../privacy-policy.html">privacy policy</a> — but your course numbers are not part of that. There is no account and nothing to sign up for.</p>
   </section>
   <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
