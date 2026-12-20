@@ -426,6 +426,9 @@
   function renderRelated() {
     var mount = document.getElementById("related-tools");
     if (!mount) return;
+    /* Static related cards are baked into every tool page so crawlers and
+       visitors see the same links; only render when the mount is empty. */
+    if (mount.querySelector(".tool-card")) { syncFavButtons(); return; }
     var cur = document.body.getAttribute("data-tool");
     var cat = document.body.getAttribute("data-category");
     var same = TOOLS.filter(function (t) { return !t.soon && t.cat === cat && t.slug !== cur; });
