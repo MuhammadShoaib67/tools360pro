@@ -1,8 +1,8 @@
 # Tools360Pro
 
-> Free online tools — no sign-up, no watermarks. Files you add are processed in your browser and never uploaded. 156 tools for PDF, images, AI, text, converters, calculators, developers, generators, time and date, audio and video, plus step-by-step guides.
+> Free online tools — no sign-up, no watermarks. Files you add are processed locally in your browser. 156 tools for PDF, images, AI, text, converters, calculators, developers, generators, time and date, audio and video, plus step-by-step guides.
 
-Tools360Pro is a free toolbox at https://tools360pro.com/. Files you add are processed locally in the visitor's browser and never uploaded. Exceptions: the currency converter fetches live exchange rates, AI tools may download a model from a CDN, and the site uses analytics and advertising. There are no accounts and no usage limits.
+Tools360Pro is a free toolbox at https://tools360pro.com/. Files you add are processed locally in the visitor's browser. Exceptions: the currency converter fetches live exchange rates, AI tools may download a model from a CDN, and the site uses analytics and advertising. There are no accounts and no usage limits.
 
 - [New Tools](https://tools360pro.com/new-tools.html): The newest tools added to Tools360Pro, newest first.
 
@@ -17,7 +17,7 @@ Merge, split and build PDFs. Category page: https://tools360pro.com/pdf-tools/
 - [PDF to Image](https://tools360pro.com/tools/pdf-to-image.html): Render PDF pages as JPG or PNG images.
 - [Rotate & Organize PDF](https://tools360pro.com/tools/rotate-pdf.html): Rotate, reorder and delete PDF pages.
 - [Compress PDF](https://tools360pro.com/tools/compress-pdf.html): Shrink a PDF by re-encoding its images.
-- [Sign PDF](https://tools360pro.com/tools/sign-pdf.html): Draw or type your signature and place it on any PDF page — no upload.
+- [Sign PDF](https://tools360pro.com/tools/sign-pdf.html): Draw or type your signature and place it on any PDF page, in your browser.
 - [Edit PDF](https://tools360pro.com/tools/edit-pdf.html): Add text to any PDF page, delete pages and rotate pages 90° — free, in your browser.
 - [PDF to Word Converter](https://tools360pro.com/tools/pdf-to-word.html): Turn a text-based PDF into an editable Word document.
 - [PDF to Excel Converter](https://tools360pro.com/tools/pdf-to-excel.html): Extract tables from a PDF into an Excel (.xlsx) file — preview and fix cells first.
@@ -321,4 +321,4 @@ Compress videos in your browser. Category page: https://tools360pro.com/video-to
 
 - [About Tools360Pro](https://tools360pro.com/about.html): What Tools360Pro is and how the tools work.
 - [Contact Us](https://tools360pro.com/contact.html): Contact page (email hello@tools360pro.com).
-- [Privacy Policy](https://tools360pro.com/privacy-policy.html): Files you add are processed in your browser and never uploaded; exceptions listed in the policy.
+- [Privacy Policy](https://tools360pro.com/privacy-policy.html): Files you add are processed locally in your browser; exceptions listed in the policy.
