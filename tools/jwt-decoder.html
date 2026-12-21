@@ -120,7 +120,7 @@
      "name": "Is my token uploaded to a server?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. The token is decoded entirely in your browser using JavaScript. It is never uploaded, stored, or sent anywhere. Even so, avoid pasting production tokens into any tool on a shared machine."
+      "text": "No. The token is decoded entirely in your browser using JavaScript. It is processed locally in your browser. Even so, avoid pasting production tokens into any tool on a shared machine."
      }
     },
     {
@@ -168,7 +168,7 @@
      "name": "Why doesn't this tool verify the signature?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Verification needs the issuer's secret or public key, and this tool is deliberately decode-only: it never asks for your secret, and your token never leaves your browser. Decoding shows what a token claims; verification is a separate step your server does with the real key."
+      "text": "Verification needs the issuer's secret or public key, and this tool is deliberately decode-only: it never asks for your secret, and your token is processed locally in your browser. Decoding shows what a token claims; verification is a separate step your server does with the real key."
      }
     }
    ]
@@ -207,8 +207,8 @@
 <main class="container tool-page">
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../developer-tools/">Developer Tools</a> <span class="sep">›</span> <span aria-current="page">JWT Decoder</span></nav>
   <h1>JWT Decoder</h1>
-  <p class="lede">Decode and inspect JSON Web Tokens online for free — view the header, payload, claims and expiry of a JWT in seconds. Decoding only, never verification, and the token never leaves your browser.</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — nothing is uploaded</p>
+  <p class="lede">Decode and inspect JSON Web Tokens online for free — view the header, payload, claims and expiry of a JWT in seconds. Decoding only, never verification, and the token is processed locally in your browser.</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
   <section class="tool-section">
     <h2>What is a JWT decoder?</h2>
     <p>A JWT decoder reads a JSON Web Token and shows you its header, payload and claims — who issued it, who it is for, and when it expires — without needing the signing key. This free online JWT decoder does exactly that: paste a token and see its header, payload, claims and expiry in seconds. Decoding is not verifying: this tool deliberately does not verify signatures, so it shows what a token says, not whether it is genuine.</p>
@@ -270,7 +270,7 @@
   <section class="tool-section">
     <h2>Read a token without trusting it blindly</h2>
     <p>A JWT decoder splits a JSON Web Token into its header, payload and signature, and shows the claims inside — who issued it, who it is for, and when it expires. That is the fastest way to debug an authentication problem: most token issues turn out to be an expired token or the wrong audience.</p>
-    <p>Decoding is not verification — this tool reads the token, it does not check the signature, so never treat a decoded token as proof of anything. Decoding happens in your browser with no sign-up, and the token is never uploaded.</p>
+    <p>Decoding is not verification — this tool reads the token, it does not check the signature, so never treat a decoded token as proof of anything. Decoding happens in your browser with no sign-up, and the token is processed locally.</p>
   </section>
   <section class="tool-section">
     <h2>The claims that matter most</h2>
@@ -291,13 +291,13 @@
   <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
     <details><summary>Does decoding a JWT verify it?</summary><p>No. Decoding is not verifying. Anyone can create or change the header and payload of a token and it will still decode perfectly here. Verification means checking the cryptographic signature with the issuer's key, which this tool does not do — never trust a token just because it decodes.</p></details>
-    <details><summary>Is my token uploaded to a server?</summary><p>No. The token is decoded entirely in your browser using JavaScript. It is never uploaded, stored, or sent anywhere. Even so, avoid pasting production tokens into any tool on a shared machine.</p></details>
+    <details><summary>Is my token uploaded to a server?</summary><p>No. The token is decoded entirely in your browser using JavaScript. It is processed locally in your browser. Even so, avoid pasting production tokens into any tool on a shared machine.</p></details>
     <details><summary>What are the three parts of a JWT?</summary><p>A JWT has three Base64URL-encoded segments separated by dots: the header (algorithm and token type), the payload (the claims), and the signature. This tool decodes the first two as JSON and shows the third segment as-is.</p></details>
     <details><summary>What do exp, iat, and nbf mean?</summary><p>exp is the expiry time, iat is the time the token was issued, and nbf is the time before which the token must not be accepted. All three are Unix timestamps in seconds, and this tool also shows them as human-readable UTC and local dates.</p></details>
     <details><summary>Why does my token fail to decode?</summary><p>Common causes are a token that does not have exactly three dot-separated segments, a segment that is not valid Base64URL, or a decoded segment that is not valid JSON — for example, a token that was truncated when copied.</p></details>
     <details><summary>What does a JWT decoder show me?</summary><p>The token's header (algorithm and type), its payload claims — issuer, subject, audience, expiry (exp), issued-at (iat) and not-before (nbf) — and a readable date for the expiry. It reads the token only; it does not check the signature, so it cannot tell you whether the token is genuine.</p></details>
     <details><summary>Can I check whether my JWT has expired?</summary><p>Yes. Paste the token and the decoder shows the exp claim translated into a readable date and time, so you can see at a glance whether the token is still valid or has already expired. If exp is missing, the token has no expiry claim at all.</p></details>
-    <details><summary>Why doesn't this tool verify the signature?</summary><p>Verification needs the issuer's secret or public key, and this tool is deliberately decode-only: it never asks for your secret, and your token never leaves your browser. Decoding shows what a token claims; verification is a separate step your server does with the real key.</p></details>
+    <details><summary>Why doesn't this tool verify the signature?</summary><p>Verification needs the issuer's secret or public key, and this tool is deliberately decode-only: it never asks for your secret, and your token is processed locally in your browser. Decoding shows what a token claims; verification is a separate step your server does with the real key.</p></details>
   </section>
 </main>
 <footer id="site-footer"><nav class="footer-fallback" aria-label="About Tools360Pro"><a href="../guides/">Guides</a><a href="../pdf-tools/">PDF Tools</a><a href="../image-tools/">Image Tools</a><a href="../ai-tools/">AI Tools</a><a href="../text-tools/">Text Tools</a><a href="../converters/">Converters</a><a href="../calculators/">Calculators</a><a href="../developer-tools/">Developer Tools</a><a href="../generators/">Generators</a><a href="../time-date-tools/">Time &amp; Date Tools</a><a href="../audio-tools/">Audio Tools</a><a href="../video-tools/">Video Tools</a><a href="../about.html">About Us</a><a href="../contact.html">Contact Us</a><a href="../privacy-policy.html">Privacy Policy</a><a href="../terms.html">Terms of Use</a><a href="../disclaimer.html">Disclaimer</a></nav></footer>

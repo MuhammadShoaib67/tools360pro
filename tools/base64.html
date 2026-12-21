@@ -105,7 +105,7 @@
      "name": "Is my data uploaded to a server?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Encoding, decoding, and file conversion all run locally in your browser. Your text and files are never uploaded, stored, or sent anywhere."
+      "text": "No. Encoding, decoding, and file conversion all run locally in your browser. Your text and files are processed locally in your browser."
      }
     },
     {
@@ -153,7 +153,7 @@
      "name": "Can I encode a file to Base64?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Choose a file and the tool reads it in your browser and returns its Base64 string — useful for embedding small files in code or config where only text is allowed. The file never leaves your device."
+      "text": "Yes. Choose a file and the tool reads it in your browser and returns its Base64 string — useful for embedding small files in code or config where only text is allowed. The file is processed locally in your browser."
      }
     },
     {
@@ -201,7 +201,7 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../developer-tools/">Developer Tools</a> <span class="sep">›</span> <span aria-current="page">Base64 Encoder &amp; Decoder</span></nav>
   <h1>Base64 Encoder &amp; Decoder</h1>
   <p class="lede">Encode and decode Base64 online with full UTF-8 support — convert text and files to Base64 and back, instantly and privately in your browser. Nothing you paste is uploaded, so tokens, keys and personal text stay on your device.</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your code and data never leave this device</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
   <section class="tool-section">
     <h2>What is Base64 encoding?</h2>
     <p>Base64 encoding turns binary data into plain text made of letters, digits, + and / — so files and bytes can travel safely through systems that only handle text. This free online Base64 encoder and decoder converts text and files both ways, with full UTF-8 support, entirely in your browser.</p>
@@ -294,13 +294,13 @@
   </section>
   <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
-    <details><summary>Is my data uploaded to a server?</summary><p>No. Encoding, decoding, and file conversion all run locally in your browser. Your text and files are never uploaded, stored, or sent anywhere.</p></details>
+    <details><summary>Is my data uploaded to a server?</summary><p>No. Encoding, decoding, and file conversion all run locally in your browser. Your text and files are processed locally in your browser.</p></details>
     <details><summary>Does this tool handle Unicode and emojis?</summary><p>Yes. Encoding uses TextEncoder to convert your text to UTF-8 bytes before applying Base64, so accented characters, non-Latin scripts, and emojis encode and decode correctly.</p></details>
     <details><summary>Why did decoding fail with “not valid UTF-8”?</summary><p>Base64 can represent any bytes, not just text. If the decoded bytes are not valid UTF-8 text (for example, a binary file encoded as Base64), the tool reports that instead of showing garbled text. Use the file workflow for binary data.</p></details>
     <details><summary>What is a Data URL?</summary><p>A Data URL looks like <code>data:image/png;base64,iVBOR…</code> — it contains the file type plus the Base64 data, so a file can be embedded directly in HTML, CSS, or JSON without a separate file.</p></details>
     <details><summary>Is Base64 encryption?</summary><p>No. Base64 is an encoding, not encryption. Anyone can decode it. Do not use it to protect passwords or secrets.</p></details>
     <details><summary>How do I encode text to Base64?</summary><p>Paste the text into the encoder and the Base64 output appears instantly. The tool uses full UTF-8, so accented characters, non-Latin scripts and emojis encode correctly — copy the result or download it as a file.</p></details>
-    <details><summary>Can I encode a file to Base64?</summary><p>Yes. Choose a file and the tool reads it in your browser and returns its Base64 string — useful for embedding small files in code or config where only text is allowed. The file never leaves your device.</p></details>
+    <details><summary>Can I encode a file to Base64?</summary><p>Yes. Choose a file and the tool reads it in your browser and returns its Base64 string — useful for embedding small files in code or config where only text is allowed. The file is processed locally in your browser.</p></details>
     <details><summary>Does Base64 make my data bigger?</summary><p>Yes, by about a third — every 3 bytes of data become 4 characters of text, so a 3 KB file becomes roughly 4 KB of Base64. That is the price of text-safe transport, and one reason large files are better sent as files than as Base64.</p></details>
   </section>
 </main>

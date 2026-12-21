@@ -164,7 +164,7 @@
   "name": "Is my video uploaded anywhere?",
   "acceptedAnswer": {
    "@type": "Answer",
-   "text": "No. Your file is decoded, re-encoded and downloaded entirely in your browser. It never leaves your device, and nothing about it is stored or sent anywhere."
+   "text": "No. Your file is decoded, re-encoded and downloaded entirely in your browser. It is processed locally in your browser, and nothing about it is stored or sent anywhere."
   }
  },
  {
@@ -219,8 +219,8 @@
 <main class="container tool-page">
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../video-tools/">Video Tools</a> <span class="sep">›</span> <span aria-current="page">Video Compressor</span></nav>
   <h1>Video Compressor</h1>
-  <p class="lede">Shrink a video so it is easier to share, upload or store — without installing an app or sending your file to a server. Drop in an MP4, WebM or MOV file, slide the compression level to whatever you want — or pick a quality preset, or set a target size — and download a smaller video. The compressed file downloads as a WebM video (.webm), because browsers record WebM, not MP4. Everything happens in your browser, so your video never leaves your device.</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your files never leave this device</p>
+  <p class="lede">Shrink a video so it is easier to share, upload or store — without installing an app or sending your file to a server. Drop in an MP4, WebM or MOV file, slide the compression level to whatever you want — or pick a quality preset, or set a target size — and download a smaller video. The compressed file downloads as a WebM video (.webm), because browsers record WebM, not MP4. Everything happens in your browser, so your video is processed locally in your browser.</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
   <section class="workspace card">
     <p class="error-text hidden" id="unsupported"></p>
     <div class="dropzone" id="dz" role="button" tabindex="0" aria-label="Add a video file">
@@ -292,7 +292,7 @@
   </section>
   <section class="tool-section">
     <h2>How do I compress a video online?</h2>
-    <p>Drop your video file here, slide the compression level to whatever you want — or pick a quality preset (Best quality, High, Medium or Low) or set a target size in MB — then press Compress: this free online video compressor re-encodes your video in your browser and downloads a smaller WebM file, with the sound carried over. No sign-up, no upload, and the original and compressed sizes are shown side by side before you download.</p>
+    <p>Drop your video file here, slide the compression level to whatever you want — or pick a quality preset (Best quality, High, Medium or Low) or set a target size in MB — then press Compress: this free online video compressor re-encodes your video in your browser and downloads a smaller WebM file, with the sound carried over. No sign-up, runs in your browser, and the original and compressed sizes are shown side by side before you download.</p>
   </section>
 
   <section class="tool-section">
@@ -303,7 +303,7 @@
   <section class="tool-section">
     <h2>How to use the Video Compressor</h2>
     <ol class="steps">
-      <li><strong>Drop in your video file.</strong> Drag an MP4, WebM or MOV file onto the dropzone, or click it to browse. The file is decoded in your browser — it is never uploaded.</li>
+      <li><strong>Drop in your video file.</strong> Drag an MP4, WebM or MOV file onto the dropzone, or click it to browse. The file is decoded in your browser — it is processed locally.</li>
       <li><strong>Choose how much to compress.</strong> The Compression slider is the free control: drag it to any level from 10% to 100% of the original bitrate and watch the estimated size. Or pick a quality preset — Medium at the original resolution is the everyday choice — or switch to Target size mode and type the size in MB. Pick 720p or 480p when the video is only going to be watched on a phone or in a chat, and Low when the smallest file matters more than the detail.</li>
       <li><strong>Press Compress Video and wait.</strong> The tool plays your video once through and records it again at the lower bitrate, so compression takes about as long as the video itself. The progress bar shows exactly where it is. The video plays silently while it compresses.</li>
       <li><strong>Check the sizes, then download.</strong> The tool shows the original size, the compressed size and the percentage saved. Preview the compressed video, and if it looks right, click Download Compressed WebM.</li>
@@ -320,7 +320,7 @@
 
   <section class="tool-section">
     <h2>Why the download is a WebM file</h2>
-    <p>Browsers can decode many video formats, but the recorder built into the browser writes WebM — there is no MP4 recorder in Chrome, Edge or Firefox, and Safari only gained WebM recording in version 18.4. A compressor that promised an MP4 file would have to ship a large encoder library or send your file to a server to be encoded there, and neither fits a tool that promises your files never leave your device. So the compressor downloads WebM: the format the browser can honestly produce.</p>
+    <p>Browsers can decode many video formats, but the recorder built into the browser writes WebM — there is no MP4 recorder in Chrome, Edge or Firefox, and Safari only gained WebM recording in version 18.4. A compressor that promised an MP4 file would have to ship a large encoder library or send your file to a server to be encoded there, and neither fits a tool that promises your files are processed locally in your browser. So the compressor downloads WebM: the format the browser can honestly produce.</p>
     <p>WebM plays in Chrome, Edge, Firefox and VLC, and in most modern video players and editors. If the place you are sending the video to only accepts MP4, convert the WebM afterwards in any video app — open it, export or save as MP4, and the compressed video is ready to share anywhere. The size saving survives the conversion, because the video is already compressed by then.</p>
   </section>
 
@@ -339,7 +339,7 @@
     <details><summary>Does compression reduce the quality?</summary><p>Yes — re-encoding at a lower bitrate loses some detail, and a smaller resolution loses more. Best quality keeps the most, High is close behind, Medium is the balance most people want, and Low gives the smallest file. Picking a smaller resolution also caps the frame rate at up to 30 frames per second.</p></details>
     <details><summary>Can I compress a video without losing quality?</summary><p>Not bit-for-bit — any re-encode changes some pixels. But for typical phone and camera footage the result can look identical to the eye: those videos are usually recorded at a much higher bitrate than the screen can show, and the VP9 codec this tool records with typically needs 30–50% fewer bits than H.264 for the same picture. Use the Best quality preset, or Target size mode with a target near the original size, and preview the result before downloading. A video that is already efficiently encoded will lose a little visible detail when it shrinks — there is nothing left to spare.</p></details>
     <details><summary>How long does compression take?</summary><p>About as long as the video itself, plus a few seconds. The tool re-encodes your video in real time, so a two-minute video takes about two minutes. The progress bar shows exactly where it is.</p></details>
-    <details><summary>Is my video uploaded anywhere?</summary><p>No. Your file is decoded, re-encoded and downloaded entirely in your browser. It never leaves your device, and nothing about it is stored or sent anywhere.</p></details>
+    <details><summary>Is my video uploaded anywhere?</summary><p>No. Your file is decoded, re-encoded and downloaded entirely in your browser. It is processed locally in your browser, and nothing about it is stored or sent anywhere.</p></details>
     <details><summary>Which browsers does the compressor work in?</summary><p>Chrome, Edge, Firefox and Safari 18.4 or newer — any browser whose recorder can write WebM. Older Safari versions cannot record WebM, so the tool shows a message there instead of a broken download.</p></details>
     <details><summary>Does the compressed video keep its sound?</summary><p>Yes — if the original has an audio track, it is carried over into the compressed file (Opus audio at 128 kbps). A video with no audio track stays silent.</p></details>
   </section>

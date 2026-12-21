@@ -177,7 +177,7 @@
 <section class="tool-section">
   <h2>What our converter does — and its honest limits</h2>
   <h3>Rasterized at its own size</h3>
-  <p>The <a href="../tools/svg-to-png.html">SVG to PNG Converter</a> rasterizes your SVG at its own size — the width and height written in the file, or its viewBox if no size is given — up to a 4096-pixel cap. Transparency is preserved: a logo on a transparent background stays transparent in the PNG. The conversion runs in your browser, so the file never leaves your device.</p>
+  <p>The <a href="../tools/svg-to-png.html">SVG to PNG Converter</a> rasterizes your SVG at its own size — the width and height written in the file, or its viewBox if no size is given — up to a 4096-pixel cap. Transparency is preserved: a logo on a transparent background stays transparent in the PNG. The conversion runs in your browser, so the file is processed locally in your browser.</p>
   <h3>External fonts and images will not load</h3>
   <p>One limit is worth knowing before you convert. Browsers refuse to load external resources from a local SVG file — images and fonts the SVG references by web address — for security reasons. So an SVG that depends on an external font will render with a fallback font, and an SVG that embeds a linked image will show a gap where the image should be. Most SVGs are self-contained and convert exactly; if yours depends on outside files, Inkscape below handles them properly.</p>
 </section>

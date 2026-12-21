@@ -130,7 +130,7 @@
   "name": "Is my video uploaded when I compress it online?",
   "acceptedAnswer": {
    "@type": "Answer",
-   "text": "Not with this compressor. Your file is decoded, re-encoded and downloaded entirely in your browser — it never leaves your device, and nothing about it is stored or sent anywhere."
+   "text": "Not with this compressor. Your file is decoded, re-encoded and downloaded entirely in your browser — it is processed locally in your browser, and nothing about it is stored or sent anywhere."
   }
  }
 ]
@@ -171,7 +171,7 @@
   <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">Home</a> <span aria-hidden="true">/</span> <a href="../guides/">Guides</a></nav>
   <h1>How to Compress a Video</h1>
   <p class="byline">By <a href="../about.html">Muhammad Shoaib</a> · Published <time datetime="2026-11-20">20 November 2026</time> · Updated <time datetime="2026-11-26">26 November 2026</time></p>
-  <p class="lede">Compressing a video means making the same video take up less space: the same length, the same picture, a smaller file. This guide shows you how to do it free in your browser with the <a href="../tools/video-compressor.html">Video Compressor</a> — no sign-up, no app to install, and your file never leaves your device.</p>
+  <p class="lede">Compressing a video means making the same video take up less space: the same length, the same picture, a smaller file. This guide shows you how to do it free in your browser with the <a href="../tools/video-compressor.html">Video Compressor</a> — no sign-up, no app to install, and your file is processed locally in your browser.</p>
 </section>
 
 <section class="tool-section">
@@ -185,7 +185,7 @@
 <section class="tool-section">
   <h2>How to compress a video in four steps</h2>
   <ol class="steps">
-    <li><strong>Open the Video Compressor and drop in your file.</strong> Open the <a href="../tools/video-compressor.html">Video Compressor</a> and drag an MP4, WebM or MOV file onto the dropzone, or click it to browse. The file is decoded in your browser — it is never uploaded anywhere.</li>
+    <li><strong>Open the Video Compressor and drop in your file.</strong> Open the <a href="../tools/video-compressor.html">Video Compressor</a> and drag an MP4, WebM or MOV file onto the dropzone, or click it to browse. The file is decoded in your browser — it is processed locally in your browser.</li>
     <li><strong>Choose how much to compress.</strong> The Compression slider is the free control: drag it to any level from 10% to 100% of the original bitrate and watch the estimated size. Or pick a quality preset — Best quality is about 12 Mbps at 1080p, High about 5 Mbps, Medium about 2.5 Mbps and Low about 1 Mbps, with the bitrate scaled down for smaller resolutions. Medium is the everyday choice; Best quality keeps the most detail, Low gives the smallest file. If you have a size limit, switch to Target size mode and type the size in MB instead — the tool works out the bitrate for you.</li>
     <li><strong>Pick a resolution, then press Compress Video.</strong> Keep the original resolution when the video will be watched on a big screen; pick 720p or 480p when it will only be watched on a phone or in a chat. Compression takes about as long as the video itself, because the video is re-encoded in real time, and the progress bar shows exactly where it is.</li>
     <li><strong>Check the sizes, then download.</strong> The tool shows the original size, the compressed size and the percentage saved. Preview the compressed video, and if it looks right, click Download Compressed WebM — the file downloads with &ldquo;-compressed&rdquo; added to its name.</li>
@@ -215,7 +215,7 @@
 
 <section class="tool-section">
   <h2>Why the download is a WebM file</h2>
-  <p>Browsers can decode many video formats, but the recorder built into the browser writes WebM — there is no MP4 recorder in Chrome, Edge or Firefox, and Safari only gained WebM recording in version 18.4. A compressor that promised an MP4 file would have to ship a large encoder library or send your file to a server to be encoded there, and neither fits a tool that promises your files never leave your device. So the compressor downloads WebM: the format the browser can honestly produce.</p>
+  <p>Browsers can decode many video formats, but the recorder built into the browser writes WebM — there is no MP4 recorder in Chrome, Edge or Firefox, and Safari only gained WebM recording in version 18.4. A compressor that promised an MP4 file would have to ship a large encoder library or send your file to a server to be encoded there, and neither fits a tool that promises your files are processed locally in your browser. So the compressor downloads WebM: the format the browser can honestly produce.</p>
   <p>WebM plays in Chrome, Edge, Firefox and VLC, and in most modern video players and editors. If the place you are sending the video to only accepts MP4, convert the WebM afterwards in any video app: open it, export or save as MP4, and the compressed video is ready to share anywhere. The size saving survives the conversion, because the video is already compressed by then.</p>
 </section>
 
@@ -237,7 +237,7 @@
       <li><a href="compress-image-to-exact-size.html">How to Compress an Image to Exactly 20KB, 200KB or 1MB</a> — shrink an image to a precise target size.</li>
       <li><a href="how-to-compress-an-image-without-losing-quality.html">How to Compress Images Without Losing Quality</a> — the same size-versus-quality trade for photos.</li>
       <li><a href="how-to-resize-images-for-social-media.html">How to Resize Images for Social Media</a> — the right pixel sizes for every platform.</li>
-      <li><a href="why-browser-based-tools-are-safer-for-personal-documents.html">Why Browser-Based Tools Are Safer for Personal Documents</a> — why files that never leave your device stay private.</li>
+      <li><a href="why-browser-based-tools-are-safer-for-personal-documents.html">Why Browser-Based Tools Are Safer for Personal Documents</a> — why files that are processed locally in your browser stay private.</li>
     </ul>
   </section>
 
@@ -246,7 +246,7 @@
     <details><summary>What video formats can I compress online?</summary><p>Any format your browser can play and decode: MP4 (H.264), WebM and MOV in most browsers. If a file will not load, the browser cannot decode that format or codec — try an MP4 file, or open the tool in another browser.</p></details>
     <details><summary>Why does the compressor download a WebM file?</summary><p>Browsers record WebM, not MP4 — there is no MP4 recorder in Chrome, Edge or Firefox. The compressor downloads a WebM file, which plays in Chrome, Edge, Firefox and VLC. If you need an MP4, convert the WebM afterwards in any video app.</p></details>
     <details><summary>How much smaller will my video get?</summary><p>It depends on the original: a phone recording at a high bitrate shrinks a lot, while a video that is already heavily compressed shrinks little and can even grow slightly at the Best quality or High preset. The compressor shows the original and compressed sizes before you download, so you see the exact saving.</p></details>
-    <details><summary>Is my video uploaded when I compress it online?</summary><p>Not with this compressor. Your file is decoded, re-encoded and downloaded entirely in your browser — it never leaves your device, and nothing about it is stored or sent anywhere.</p></details>
+    <details><summary>Is my video uploaded when I compress it online?</summary><p>Not with this compressor. Your file is decoded, re-encoded and downloaded entirely in your browser — it is processed locally in your browser, and nothing about it is stored or sent anywhere.</p></details>
 </section>
 
 </main>

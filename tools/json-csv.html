@@ -138,7 +138,7 @@
   "name": "Is my data uploaded anywhere?",
   "acceptedAnswer": {
    "@type": "Answer",
-   "text": "No. This tool runs entirely in your browser using JavaScript. Your data is never uploaded, stored or sent anywhere — everything stays on this device."
+   "text": "No. This tool runs entirely in your browser using JavaScript. Your data is processed locally in your browser — everything stays on this device."
   }
  },
  {
@@ -203,10 +203,10 @@
   <h1>JSON to CSV Converter</h1>
   <p class="lede">Paste a JSON array of objects and get a CSV file back — headers from the object keys, one row per object, fields quoted properly. Open the result in Excel or Google Sheets, or import it anywhere CSV is accepted.</p>
   <p class="page-updated">Last updated: 21 December 2026</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your code and data never leave this device</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
   <section class="tool-section">
     <h2>How do I convert JSON to CSV for free?</h2>
-    <p>Paste your JSON here: this free online JSON to CSV converter turns an array of objects into a spreadsheet-ready CSV file. The headers come from every key across all the objects, missing values become empty cells, and the result downloads as a CSV. Nothing is uploaded.</p>
+    <p>Paste your JSON here: this free online JSON to CSV converter turns an array of objects into a spreadsheet-ready CSV file. The headers come from every key across all the objects, missing values become empty cells, and the result downloads as a CSV. Processing happens locally in your browser.</p>
   </section>
   <section class="workspace card">
     <div class="options-bar">
@@ -316,7 +316,7 @@
     <details><summary>What happens to nested objects and arrays?</summary><p>They are flattened to JSON strings inside their cells, not expanded into columns. A tags array becomes its JSON text in one cell, preserving the data in readable form.</p></details>
     <details><summary>Can I convert a single object, not an array?</summary><p>Yes. A single object is treated as a one-row table, with its keys as the header row and its values as the single data row.</p></details>
     <details><summary>Why are some fields wrapped in quotes?</summary><p>Fields containing a comma, a quote or a line break must be quoted, or a spreadsheet would split them. Quotes inside a field are doubled, following the standard CSV rules.</p></details>
-    <details><summary>Is my data uploaded anywhere?</summary><p>No. This tool runs entirely in your browser using JavaScript. Your data is never uploaded, stored or sent anywhere — everything stays on this device.</p></details>
+    <details><summary>Is my data uploaded anywhere?</summary><p>No. This tool runs entirely in your browser using JavaScript. Your data is processed locally in your browser — everything stays on this device.</p></details>
     <details><summary>Can I open the CSV in Excel or Google Sheets?</summary><p>Yes — the downloaded CSV is spreadsheet-ready, with quoted fields and doubled quotes exactly as spreadsheets expect. Open it in Excel, Google Sheets or any spreadsheet app and the columns line up.</p></details>
     <details><summary>How do I download the CSV file?</summary><p>Paste your JSON and the converted CSV appears below, with a download button. The file downloads as a .csv, ready to open in a spreadsheet or import into another tool.</p></details>
     <details><summary>Can I convert the CSV back to JSON here?</summary><p>No — this tool converts one way, from JSON to a spreadsheet file. For the reverse direction there is a separate converter on this site that turns a spreadsheet export back into JSON.</p></details>

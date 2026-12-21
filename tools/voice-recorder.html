@@ -92,7 +92,7 @@
     { "@type": "Question", "name": "Why does the browser ask for microphone permission?", "acceptedAnswer": { "@type": "Answer", "text": "Every website must ask before using your microphone — that prompt is your protection, and this tool cannot hear anything until you allow it. You can revoke the permission any time in your browser's site settings." } },
     { "@type": "Question", "name": "How long can I record?", "acceptedAnswer": { "@type": "Answer", "text": "There is no built-in limit, but the audio is held in the tab's memory. Sessions of a few minutes to about an hour are comfortable on most devices; for longer material, record in parts and download each one." } },
     { "@type": "Question", "name": "Can I use this voice recorder on a Chromebook?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — it runs entirely in the browser, so it works on a Chromebook with nothing to install. Open the page in Chrome, allow microphone permission, and record. The same applies to any computer with a modern browser." } },
-    { "@type": "Question", "name": "Do I need to create an account to record?", "acceptedAnswer": { "@type": "Answer", "text": "No. There is no signup and no app to install — press Record, allow the microphone, and download when you are done. Your recording never leaves your browser until you download it." } },
+    { "@type": "Question", "name": "Do I need to create an account to record?", "acceptedAnswer": { "@type": "Answer", "text": "No. There is no signup and no app to install — press Record, allow the microphone, and download when you are done. Your recording is processed locally in your browser until you download it." } },
     { "@type": "Question", "name": "What microphone should I use?", "acceptedAnswer": { "@type": "Answer", "text": "Any microphone your browser can see — a laptop's built-in mic works for voice notes and practice, while a USB mic or headset gives cleaner results for anything you plan to share. Keep a steady distance from the mic and record in a quiet room." } }
    ]
   }
@@ -131,10 +131,10 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../generators/">Generators</a> <span class="sep">›</span> <span aria-current="page">Voice Recorder</span></nav>
   <h1>Voice Recorder</h1>
   <p class="lede">Tap record, speak, download — a voice recorder that lives in your browser.</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your files and text never leave this device</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
   <section class="tool-section">
     <h2>How do I record my voice online for free?</h2>
-    <p>Press Record, allow microphone permission, speak, then press Stop and download the recording — no app, no account and no upload. This free online voice recorder runs entirely in your browser: the audio is captured in your tab's memory, and a WAV download is also offered for editing and sharing.</p>
+    <p>Press Record, allow microphone permission, speak, then press Stop and download the recording — no app, no account and runs in your browser. This free online voice recorder runs entirely in your browser: the audio is captured in your tab's memory, and a WAV download is also offered for editing and sharing.</p>
   </section>
 
   <section class="workspace card">
@@ -145,7 +145,7 @@
     </div>
     <div class="level-wrap hidden" id="level-wrap"><div class="level-bar" id="level"></div></div>
     <p class="error-text hidden" id="err"></p>
-    <p id="status" style="margin:10px 0 0;color:var(--muted)">Your browser will ask for microphone permission when you start. Nothing is uploaded — the sound stays in this tab until you download it.</p>
+    <p id="status" style="margin:10px 0 0;color:var(--muted)">Your browser will ask for microphone permission when you start. Processing happens locally in your browser — the sound stays in this tab until you download it.</p>
     <div class="result-panel hidden" id="result">
       <p style="margin:0 0 6px;font-weight:700">Your recording</p>
       <audio class="rec-audio" id="preview" controls></audio>
@@ -201,7 +201,7 @@
     <details><summary>Why does the browser ask for microphone permission?</summary><p>Every website must ask before using your microphone — that prompt is your protection, and this tool cannot hear anything until you allow it. You can revoke the permission any time in your browser's site settings.</p></details>
     <details><summary>How long can I record?</summary><p>There is no built-in limit, but the audio is held in the tab's memory. Sessions of a few minutes to about an hour are comfortable on most devices; for longer material, record in parts and download each one.</p></details>
     <details><summary>Can I use this voice recorder on a Chromebook?</summary><p>Yes — it runs entirely in the browser, so it works on a Chromebook with nothing to install. Open the page in Chrome, allow microphone permission, and record. The same applies to any computer with a modern browser.</p></details>
-    <details><summary>Do I need to create an account to record?</summary><p>No. There is no signup and no app to install — press Record, allow the microphone, and download when you are done. Your recording never leaves your browser until you download it.</p></details>
+    <details><summary>Do I need to create an account to record?</summary><p>No. There is no signup and no app to install — press Record, allow the microphone, and download when you are done. Your recording is processed locally in your browser until you download it.</p></details>
     <details><summary>What microphone should I use?</summary><p>Any microphone your browser can see — a laptop's built-in mic works for voice notes and practice, while a USB mic or headset gives cleaner results for anything you plan to share. Keep a steady distance from the mic and record in a quiet room.</p></details>
   </section>
 </main>

@@ -105,7 +105,7 @@
   "name": "Are my images uploaded to a server?",
   "acceptedAnswer": {
    "@type": "Answer",
-   "text": "No. Every image is resized on a canvas in your browser, and the ZIP is built on your device. Nothing is uploaded."
+   "text": "No. Every image is resized on a canvas in your browser, and the ZIP is built on your device. Processing happens locally in your browser."
   }
  },
  {
@@ -208,8 +208,8 @@
 <main class="container tool-page">
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../image-tools/">Image Tools</a> <span class="sep">›</span> <span aria-current="page">Bulk Image Resizer</span></nav>
   <h1>Bulk Image Resizer</h1>
-  <p class="lede">Resize ten images or a hundred in one go. Drop them all in, pick one setting — a percentage or a target width — and download every resized image together as a ZIP. No installing, no uploading, no doing them one by one.</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your files never leave this device</p>
+  <p class="lede">Resize ten images or a hundred in one go. Drop them all in, pick one setting — a percentage or a target width — and download every resized image together as a ZIP. No installing, runs in your browsering, no doing them one by one.</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
   <section class="tool-section">
     <h2>How do I resize multiple images at once?</h2>
     <p>Drop your images here and pick one setting — a percentage or a target width — and this free online bulk image resizer resizes them all the same way, with the height always following the aspect ratio so nothing is ever stretched. Download the results one by one or all together as a ZIP, with nothing uploaded.</p>
@@ -303,7 +303,7 @@
   </section>
   <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
-    <details><summary>Are my images uploaded to a server?</summary><p>No. Every image is resized on a canvas in your browser, and the ZIP is built on your device. Nothing is uploaded.</p></details>
+    <details><summary>Are my images uploaded to a server?</summary><p>No. Every image is resized on a canvas in your browser, and the ZIP is built on your device. Processing happens locally in your browser.</p></details>
     <details><summary>How many images can I resize at once?</summary><p>There is no fixed limit, but very large batches use a lot of memory — each image is held in the browser while it is processed. For hundreds of very large photos, work in batches of 30–50 for the smoothest result.</p></details>
     <details><summary>Will my images be stretched?</summary><p>No. Height always follows the aspect ratio — a percentage scales both sides equally, and a target width computes the height from the image's own shape. Images are never stretched or squashed.</p></details>
     <details><summary>What if one image cannot be read?</summary><p>It is marked “could not be read” in the list and skipped in the ZIP. The rest are processed normally. The usual cause is a damaged file, or an AVIF or BMP image in a browser without support for it.</p></details>

@@ -126,7 +126,7 @@
      "name": "Is anything uploaded or stored?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Almost nothing. Citations are formatted by JavaScript in your browser. The only exceptions are the DOI, ISBN and title lookups, which send just that identifier to Crossref or OpenLibrary to fetch the details, and your reference list, which is saved in this browser's localStorage so it survives a refresh — it is never sent to any server."
+      "text": "Almost nothing. Citations are formatted by JavaScript in your browser. The only exceptions are the DOI, ISBN and title lookups, which send just that identifier to Crossref or OpenLibrary to fetch the details, and your reference list, which is saved in this browser's localStorage so it survives a refresh — it is processed locally in your browser."
      }
     },
     {
@@ -231,7 +231,7 @@
   <h1>Citation Generator</h1>
   <p class="lede">Pick one of seven styles — APA, MLA, Chicago, Harvard, IEEE, Vancouver or Turabian — type the details once, and get a perfectly formatted reference with its in-text citation, ready to copy.</p>
   <p class="page-updated">Last updated: 20 December 2026</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your files and text never leave this device</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
 
   <section class="tool-section">
     <h2>What is a citation generator?</h2>
@@ -316,7 +316,7 @@
         <button class="btn btn-ghost" id="download-docx" type="button">Download .docx</button>
         <button class="btn btn-ghost" id="clear-list" type="button">Clear list</button>
       </div>
-      <p style="margin:8px 0 0;color:var(--muted)">Saved in this browser only — it stays after a refresh and is never sent anywhere.</p>
+      <p style="margin:8px 0 0;color:var(--muted)">Saved in this browser only — it stays after a refresh and is processed locally in your browser.</p>
     </div>
   </section>
 
@@ -371,7 +371,7 @@
   <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
     <details><summary>Which citation styles are supported?</summary><p>Seven: APA (7th edition), MLA (9th edition), Chicago (17th edition), Harvard (Cite Them Right), IEEE, Vancouver and Turabian, for ten source types: websites, books, journal articles, videos, podcasts, films, dissertations, newspaper articles, reports and conference papers. In-text citations are generated too — numbered [1] for IEEE and Vancouver, and a footnote form for Turabian.</p></details>
-    <details><summary>Is anything uploaded or stored?</summary><p>Almost nothing. Citations are formatted by JavaScript in your browser. The only exceptions are the DOI, ISBN and title lookups, which send just that identifier to Crossref or OpenLibrary to fetch the details, and your reference list, which is saved in this browser's localStorage so it survives a refresh — it is never sent to any server.</p></details>
+    <details><summary>Is anything uploaded or stored?</summary><p>Almost nothing. Citations are formatted by JavaScript in your browser. The only exceptions are the DOI, ISBN and title lookups, which send just that identifier to Crossref or OpenLibrary to fetch the details, and your reference list, which is saved in this browser's localStorage so it survives a refresh — it is processed locally in your browser.</p></details>
     <details><summary>How do I cite a source with no author?</summary><p>Leave the author fields empty. Every style moves the title to the front of the citation in that case, and this tool does that automatically.</p></details>
     <details><summary>What if there is no date?</summary><p>Leave the date empty. APA shows (n.d.) for no date, MLA leaves the date out, Chicago uses your access date for web pages instead, and Harvard shows (no date) — the tool follows each style's rule.</p></details>
     <details><summary>Should I double-check the result?</summary><p>Yes — always compare against your institution's guide before submitting graded work. This tool covers standard sources; unusual cases (edited books, sources with many authors, archival material) have extra rules.</p></details>

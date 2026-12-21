@@ -137,7 +137,7 @@
   "name": "Is my HTML uploaded anywhere?",
   "acceptedAnswer": {
    "@type": "Answer",
-   "text": "No. This tool runs entirely in your browser using JavaScript. Your code is never uploaded, stored or sent anywhere — everything stays on this device."
+   "text": "No. This tool runs entirely in your browser using JavaScript. Your code is processed locally in your browser — everything stays on this device."
   }
  },
  {
@@ -201,10 +201,10 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../developer-tools/">Developer Tools</a> <span class="sep">›</span> <span aria-current="page">HTML Formatter</span></nav>
   <h1>HTML Formatter</h1>
   <p class="lede">Paste messy or minified HTML and get clean, indented markup back — one element per line, nested tags lined up, void elements handled. Code inside script, style and pre blocks is left exactly as it is.</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your code and data never leave this device</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
   <section class="tool-section">
     <h2>How do I format HTML online for free?</h2>
-    <p>Paste your HTML here: this free online HTML formatter adds clean indentation, one element per line, so nested markup is easy to read — with 2 or 4 spaces of indent, your choice. Script, style, pre and textarea blocks are copied through unchanged, and nothing is uploaded: the formatting runs in your browser.</p>
+    <p>Paste your HTML here: this free online HTML formatter adds clean indentation, one element per line, so nested markup is easy to read — with 2 or 4 spaces of indent, your choice. Script, style, pre and textarea blocks are copied through unchanged, and processing happens locally in your browser: the formatting runs in your browser.</p>
   </section>
   <section class="workspace card">
     <div class="options-bar">
@@ -286,7 +286,7 @@
     <details><summary>What happens to script and style blocks?</summary><p>They are copied through unchanged, along with pre and textarea blocks. Their contents are never reflowed, because changing whitespace inside code can break it.</p></details>
     <details><summary>Can it fix broken HTML?</summary><p>No. It indents the tags as written, so a missing closing tag shows up as a section indented one level too deep. That makes the problem easier to spot, but you still have to fix the markup yourself.</p></details>
     <details><summary>Why are some elements not indented further?</summary><p>Void elements such as img, br, input and meta never have children, so they do not increase the depth. Comments and the doctype stay at the depth where they appear.</p></details>
-    <details><summary>Is my HTML uploaded anywhere?</summary><p>No. This tool runs entirely in your browser using JavaScript. Your code is never uploaded, stored or sent anywhere — everything stays on this device.</p></details>
+    <details><summary>Is my HTML uploaded anywhere?</summary><p>No. This tool runs entirely in your browser using JavaScript. Your code is processed locally in your browser — everything stays on this device.</p></details>
     <details><summary>Can I beautify minified HTML here?</summary><p>Yes — paste the minified HTML and the formatter spreads it out with clean indentation, one element per line, so you can read and edit it again. The formatting changes only whitespace, so the page looks and behaves exactly as it did.</p></details>
     <details><summary>What indent size should I use — 2 or 4 spaces?</summary><p>Either works: 2 spaces keeps deeply nested markup compact, while 4 spaces makes the structure easier to scan. Pick the one your project already uses, so the formatted code matches the rest of your files.</p></details>
     <details><summary>What is the difference between formatting and minifying HTML?</summary><p>Formatting adds indentation so code is easy to read; minifying strips whitespace so the file is as small as possible for production. They are opposites: format when you want to read or edit code, minify when you want to ship it.</p></details>

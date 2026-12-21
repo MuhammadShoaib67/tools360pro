@@ -114,7 +114,7 @@
      "name": "Can a browser tool secretly upload my file anyway?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "In principle, any web page could send data somewhere — a claim of 'runs in your browser' is only as good as the site behind it. You can check it yourself: open your browser's developer tools, watch the Network tab while the tool runs, and you will see no upload of your file. A trustworthy tool has nothing to hide from that check, and its privacy policy should say plainly that files are processed locally."
+      "text": "In principle, any web page could send data somewhere — a claim of 'runs in your browser' is only as good as the site behind it. You can check it yourself: open your browser's developer tools, watch the Network tab while the tool runs, and you will see runs in your browser of your file. A trustworthy tool has nothing to hide from that check, and its privacy policy should say plainly that files are processed locally."
      }
     },
     {
@@ -171,7 +171,7 @@
   <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">Home</a> <span aria-hidden="true">/</span> <a href="../guides/">Guides</a></nav>
   <h1>Why browser-based tools are safer for personal documents</h1>
   <p class="byline">By <a href="../about.html">Muhammad Shoaib</a> · Published <time datetime="2026-11-11">11 November 2026</time> · Updated <time datetime="2026-11-26">26 November 2026</time></p>
-  <p class="lede">Every time you upload a document to an online tool, a copy of it leaves your device and lands on someone else's computer. Most of the time nothing bad happens — but the copy exists, and you have no control over what happens to it next. Browser-based tools change that one fact: your file is processed on your own device, and never sent anywhere at all.</p>
+  <p class="lede">Every time you upload a document to an online tool, a copy of it leaves your device and lands on someone else's computer. Most of the time nothing bad happens — but the copy exists, and you have no control over what happens to it next. Browser-based tools change that one fact: your file is processed on your own device, and processed locally in your browser at all.</p>
 </section>
 
 <section class="tool-section">
@@ -194,7 +194,7 @@
 
 <section class="tool-section">
   <h2>What "runs in your browser" actually means</h2>
-  <p>A browser-based tool is a small program that downloads to your device when you open the page, and then <a href="https://developer.mozilla.org/en-US/docs/Web/API/File_API" target="_blank" rel="noopener">runs entirely on your own computer</a>. Your file is read from your disk into your browser's memory, changed there, and the result is downloaded back to you. The network is not involved in the work itself: if you open your browser's developer tools and watch the Network tab while compressing a PDF, you will see no upload of your file at all.</p>
+  <p>A browser-based tool is a small program that downloads to your device when you open the page, and then <a href="https://developer.mozilla.org/en-US/docs/Web/API/File_API" target="_blank" rel="noopener">runs entirely on your own computer</a>. Your file is read from your disk into your browser's memory, changed there, and the result is downloaded back to you. The network is not involved in the work itself: if you open your browser's developer tools and watch the Network tab while compressing a PDF, you will see runs in your browser of your file at all.</p>
   <p>This is the same principle that makes offline apps safe, applied to a web page. The tool provider never receives your document, so it cannot keep it, leak it, or analyse it — there is simply nothing on their side to lose. That is the whole safety argument, and it is a strong one: a risk that never exists cannot happen.</p>
   <p>There is one honest caveat. A claim of "runs in your browser" is only as good as the site behind it — in principle any page could send data somewhere. The check is easy, though: the Network tab does not lie, and a trustworthy tool's privacy policy will say plainly that files are processed locally.</p>
 </section>
@@ -231,7 +231,7 @@
 <section class="tool-section faq">
   <h2>Questions people ask</h2>
 <details><summary>Do browser-based tools work without the internet?</summary><p>Partly. The tool page itself has to load once, which needs a connection, but after that the processing is local: the file is read, changed and downloaded on your own device. If your connection drops midway through compressing a PDF, the job still finishes, because nothing was being sent anywhere in the first place.</p></details>
-<details><summary>Can a browser tool secretly upload my file anyway?</summary><p>In principle, any web page could send data somewhere — a claim of 'runs in your browser' is only as good as the site behind it. You can check it yourself: open your browser's developer tools, watch the Network tab while the tool runs, and you will see no upload of your file. A trustworthy tool has nothing to hide from that check, and its privacy policy should say plainly that files are processed locally.</p></details>
+<details><summary>Can a browser tool secretly upload my file anyway?</summary><p>In principle, any web page could send data somewhere — a claim of 'runs in your browser' is only as good as the site behind it. You can check it yourself: open your browser's developer tools, watch the Network tab while the tool runs, and you will see runs in your browser of your file. A trustworthy tool has nothing to hide from that check, and its privacy policy should say plainly that files are processed locally.</p></details>
 <details><summary>Which documents should never be uploaded?</summary><p>Anything that would hurt you if a stranger read it: ID card and passport scans, bank statements, tax returns, medical reports, signed contracts, payslips, and photos of other people. If a document contains an identity number, an account number, an address or a signature, treat an upload as a real risk and use a tool that processes it on your own device.</p></details>
 <details><summary>Is a browser tool as powerful as a server tool?</summary><p>For everyday jobs — compressing, merging, splitting, converting, removing a background — yes, modern browsers are fast enough, and the result is the same. Server tools win only at the extremes: very large files, heavy AI work, or jobs that need software your browser cannot run. For the documents most people handle daily, the browser version is the safer choice with no practical downside.</p></details>
 </section>

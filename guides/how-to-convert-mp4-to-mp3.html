@@ -106,7 +106,7 @@
      "name": "Is my video uploaded to a server when I convert it?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Your browser reads the file, extracts its sound and builds the MP3 on your own device. The file never leaves your computer or phone, and nothing is stored anywhere."
+      "text": "No. Your browser reads the file, extracts its sound and builds the MP3 on your own device. The file is processed locally in your browser, and the tool stores no copy."
      }
     },
     {
@@ -180,7 +180,7 @@
   <p><a href="https://en.wikipedia.org/wiki/MP4_file_format" target="_blank" rel="noopener">MP4</a> is a container: one file holding a video track, an audio track and sometimes subtitles, all packaged together. The video track is usually more than 90% of the file's size. <a href="https://en.wikipedia.org/wiki/MP3" target="_blank" rel="noopener">MP3</a> is the opposite — a single audio track and nothing else, in a format every phone, car stereo, music app and smart speaker on earth can play. Converting MP4 to MP3 means opening the container, taking out the audio track, and saving it on its own. The picture is thrown away, which is exactly the point: a one-hour lecture that was a 500 MB video becomes a 50–60 MB audio file you can carry anywhere.</p>
   <h3>The sound is re-encoded, not copied</h3>
   <p>Our converter does not just lift the audio out unchanged — your browser decodes the sound and encodes it again as MP3 at the bitrate you choose. That re-encoding always loses a tiny amount of detail, because MP3 compression works by discarding sounds the human ear barely notices. In practice the loss is so small that most people cannot hear it, especially at 192 or 320 kbps. The honest trade is this: you give up the picture and a whisper of audio detail, and in return you get a file ten times smaller that plays on anything.</p>
-  <p>Because the whole job happens in your browser tab, the file is never uploaded to any server. That matters for private recordings — an interview, a family video, a voice memo — because the audio never leaves your device at any point in the process.</p>
+  <p>Because the whole job happens in your browser tab, the file is processed locally to any server. That matters for private recordings — an interview, a family video, a voice memo — because the audio is processed locally in your browser at any point in the process.</p>
 </section>
 
 <section class="tool-section">
@@ -234,7 +234,7 @@
 
 <section class="tool-section faq">
   <h2>Questions people ask</h2>
-<details><summary>Is my video uploaded to a server when I convert it?</summary><p>No. Your browser reads the file, extracts its sound and builds the MP3 on your own device. The file never leaves your computer or phone, and nothing is stored anywhere.</p></details>
+<details><summary>Is my video uploaded to a server when I convert it?</summary><p>No. Your browser reads the file, extracts its sound and builds the MP3 on your own device. The file is processed locally in your browser, and the tool stores no copy.</p></details>
 <details><summary>Which bitrate should I choose?</summary><p>128 kbps is plenty for speech, lectures and voice notes. 192 kbps is a good all-round choice for most videos. 320 kbps keeps the most detail for music — but it cannot add quality the original file never had.</p></details>
 <details><summary>Will the MP3 sound as good as the video?</summary><p>Very close. The sound is re-encoded, which always loses a tiny amount of detail — pick 320 kbps to keep the loss smallest. The picture is discarded, of course: an MP3 carries sound only.</p></details>
 <details><summary>Can I convert MOV files to MP3 too?</summary><p>Yes — MOV videos from phones and cameras convert the same way as MP4. Drop the file on the page, pick a bitrate and download the MP3. WebM videos and audio files in M4A, MP3, WAV and OGG work too.</p></details>

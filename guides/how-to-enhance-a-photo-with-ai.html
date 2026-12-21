@@ -106,7 +106,7 @@
      "name": "Is my photo uploaded to a server when I enhance it?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. The AI model runs entirely in your browser, on your own device. Your photo is never uploaded anywhere, which is why this tool is safe for private pictures like family photos and personal documents."
+      "text": "No. The AI model runs entirely in your browser, on your own device. Your photo is processed locally in your browser, which is why this tool is safe for private pictures like family photos and personal documents."
      }
     },
     {
@@ -180,7 +180,7 @@
   <p>Most enhancer sites used to do two simple things: raise the contrast and <a href="https://en.wikipedia.org/wiki/Unsharp_masking" target="_blank" rel="noopener">add a sharpening filter</a>. That makes a photo look punchier at first glance, but it cannot recover anything — it only exaggerates the pixels that are already there, which is why over-sharpened photos develop harsh edges and noise. A real AI enhancer works differently. It runs a neural network — <a href="https://arxiv.org/abs/1809.00219" target="_blank" rel="noopener">ours uses the well-known ESRGAN model</a> — that was trained on millions of photos and learned what edges, textures, hair, fabric and text usually look like. As it passes over your photo patch by patch, it rebuilds plausible fine detail instead of only stretching what is there. The result looks sharper because detail was reconstructed, not because a filter was turned up.</p>
   <h3>Colour, contrast and sharpness in one pass</h3>
   <p>After the detail pass, the photo gets a gentle polish: a touch more colour, contrast and sharpness, so the picture looks alive without looking artificial. This is the part that fixes the most common complaint about phone photos — they come out a little flat, a little grey, a little lifeless. The polish is deliberately light. A heavy-handed edit makes skin look plastic and skies look painted, and an enhancer that respects the original photo is worth more than one that turns every picture into a poster. The honest way to judge the result is to compare it with the original side by side: the enhanced version should look like the same photo, taken with a better camera, on a better day.</p>
-  <p>Because the whole job happens in your browser tab, the file is never uploaded to any server. That matters for private pictures — family photos, identity documents, a product shot before a listing goes live — because the image never leaves your device at any point in the process.</p>
+  <p>Because the whole job happens in your browser tab, the file is processed locally to any server. That matters for private pictures — family photos, identity documents, a product shot before a listing goes live — because the image is processed locally in your browser at any point in the process.</p>
 </section>
 
 <section class="tool-section">
@@ -231,7 +231,7 @@
 
 <section class="tool-section faq">
   <h2>Questions people ask</h2>
-<details><summary>Is my photo uploaded to a server when I enhance it?</summary><p>No. The AI model runs entirely in your browser, on your own device. Your photo is never uploaded anywhere, which is why this tool is safe for private pictures like family photos and personal documents.</p></details>
+<details><summary>Is my photo uploaded to a server when I enhance it?</summary><p>No. The AI model runs entirely in your browser, on your own device. Your photo is processed locally in your browser, which is why this tool is safe for private pictures like family photos and personal documents.</p></details>
 <details><summary>Will enhancing fix a very blurry photo?</summary><p>It will improve it, but not transform it. AI rebuilds detail that is almost there — a slight camera shake, a missed focus, a compressed upload. A photo that is heavily blurred has lost the detail entirely, and no enhancer can invent what the camera never captured.</p></details>
 <details><summary>Should I choose the same size or 2x?</summary><p>Choose the same size when the photo is already big enough and just looks dull or soft — a profile picture or a product shot, for example. Choose 2x when the photo is also too small: an old thumbnail, a low-resolution image from a chat app, or a picture that has to fill a bigger frame.</p></details>
 <details><summary>What is the difference between enhancing and upscaling a photo?</summary><p>Enhancing makes a photo better: the AI rebuilds fine detail and polishes colour, contrast and sharpness, and it can keep the photo at its original size. Upscaling makes a photo bigger — 2x or 4x — and its whole point is size. If a photo needs both, enhance it first so the upscaler starts from a sharper picture.</p></details>

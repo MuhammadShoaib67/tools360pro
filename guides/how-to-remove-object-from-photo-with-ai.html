@@ -106,7 +106,7 @@
      "name": "Is my photo uploaded to a server when I remove an object?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. The AI model is served with this website and runs entirely in your browser, on your own device. Your photo is never uploaded anywhere, so private pictures stay private."
+      "text": "No. The AI model is served with this website and runs entirely in your browser, on your own device. Your photo is processed locally in your browser, so private pictures stay private."
      }
     },
     {
@@ -188,7 +188,7 @@
   <p><a href="https://en.wikipedia.org/wiki/Inpainting" target="_blank" rel="noopener">The technique is called inpainting</a>, and the honest version of it is simple: the AI has no idea what was behind the object you removed. It guesses — and it guesses from the pixels around the hole. <a href="https://openaccess.thecvf.com/content/ICCV2023/html/Sargsyan_MI-GAN_A_Simple_Baseline_for_Image_Inpainting_on_Mobile_Devices_ICCV_2023_paper.html" target="_blank" rel="noopener">Our tool runs a compact inpainting model called MI-GAN</a>, shipped with this website, which studies the surrounding texture — the grain of a wall, the pattern of grass, the gradient of a sky — and rebuilds what plausibly belongs there, then blends the patch into your photo at full resolution. The repair is blended into your original photo, so everything you did not paint keeps its original resolution and detail.</p>
   <h3>Why simple backgrounds vanish and busy ones fight back</h3>
   <p>That guessing game is exactly why some removals look perfect and others do not. A stranger against a plain sky is an easy guess: the model has plenty of matching sky pixels to learn from, and the fill is invisible. A handbag on a patterned rug, or a sign across a face, forces the model to invent detail it cannot see. The result is still often good enough for a social post, but the busier the background, the more closely you should look at the repair before you trust it. Very large objects over busy, detailed backgrounds are the hardest job in photo editing for any AI, free or paid.</p>
-  <p>Because the whole job happens in your browser tab, the file is never uploaded to any server. That matters because the photos people clean up are usually personal — family pictures, holiday shots, a product photo before a listing goes live — and almost every other object remover asks you to upload them to a company server first.</p>
+  <p>Because the whole job happens in your browser tab, the file is processed locally to any server. That matters because the photos people clean up are usually personal — family pictures, holiday shots, a product photo before a listing goes live — and almost every other object remover asks you to upload them to a company server first.</p>
 </section>
 
 <section class="tool-section">
@@ -237,7 +237,7 @@
 
 <section class="tool-section faq">
   <h2>Questions people ask</h2>
-<details><summary>Is my photo uploaded to a server when I remove an object?</summary><p>No. The AI model is served with this website and runs entirely in your browser, on your own device. Your photo is never uploaded anywhere, so private pictures stay private.</p></details>
+<details><summary>Is my photo uploaded to a server when I remove an object?</summary><p>No. The AI model is served with this website and runs entirely in your browser, on your own device. Your photo is processed locally in your browser, so private pictures stay private.</p></details>
 <details><summary>What kinds of objects can I remove?</summary><p>It works best on small to medium objects against fairly simple backgrounds — a stranger at the edge of a photo, a bin, a power line, a date stamp or text. Large objects against busy, detailed backgrounds are harder for any AI and results vary.</p></details>
 <details><summary>Why does the first removal take longer?</summary><p>On first use the AI model (about 28 MB) and its engine download to your device. Your browser caches them afterwards, so the next removals start much faster.</p></details>
 <details><summary>What should I do if the first result looks wrong?</summary><p>Paint over the rough patch and run it again — a second pass often blends better than the first. You can also undo and try a different brush size, since a brush that is too big or too small is the most common cause of a messy fill.</p></details>

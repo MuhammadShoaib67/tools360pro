@@ -116,7 +116,7 @@
      "name": "Are my photos uploaded to a server?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. The AI model runs entirely in your browser, on your own device. Your photo is never uploaded, stored or sent anywhere — only the AI model itself is downloaded, the first time you use the tool."
+      "text": "No. The AI model runs entirely in your browser, on your own device. Your photo is processed locally in your browser — only the AI model itself is downloaded, the first time you use the tool."
      }
     },
     {
@@ -196,7 +196,7 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../ai-tools/">AI Tools</a> <span class="sep">›</span> <span aria-current="page">Background Remover</span></nav>
   <h1>Background Remover</h1>
   <p class="lede">Remove a photo's background with AI — and keep your photo on your device. The AI model runs entirely in your browser, cutting out people, products and pets in seconds and giving you a transparent PNG, ready for designs, listings and profiles.</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your files and text never leave this device</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally; the AI model may download first</p>
 
   <section class="workspace card">
     <div class="dropzone" id="dz" role="button" tabindex="0" aria-label="Add an image">
@@ -221,7 +221,7 @@
     <div id="progress-wrap" class="hidden" style="margin-top:14px">
       <p id="progress-label" style="margin:0 0 6px;font-weight:600">Starting…</p>
       <div class="progress-wrap"><div class="progress-bar" id="progress-bar"></div></div>
-      <p style="margin:6px 0 0;color:var(--muted);font-size:.9rem">First time only: the AI model (about 40 MB) downloads to your device. Your photo itself is never uploaded.</p>
+      <p style="margin:6px 0 0;color:var(--muted);font-size:.9rem">First time only: the AI model (about 40 MB) downloads to your device. Your photo itself is processed locally.</p>
     </div>
 
     <div class="result-panel hidden" id="result">
@@ -278,11 +278,11 @@
 <section class="tool-section">
     <h2>Photos that cut out cleanly — and ones that fight back</h2>
     <p>The model does its best work when the subject stands out: a person against a plain wall, a product on a table, a dog on grass. Sharp focus helps — a blurry subject blurs the boundary the model has to find. Good light matters too; a photo taken in dim light hides the edges in shadow. If the subject and the background share a colour — a white shirt against a white wall, dark hair against a dark sofa — expect softer edges, because even a good model has to guess where one ends and the other begins.</p>
-    <p>A few habits improve most results. Fill the frame with the subject rather than cropping a tiny figure out of a wide shot. Keep the whole subject in the picture — a cut-off hand or ear cannot be restored. And if the edges come out slightly soft, placing the result on a background colour instead of transparency usually hides the fringe completely. To remove background from image free, with no account and no upload, a decent starting photo matters more than any setting.</p>
+    <p>A few habits improve most results. Fill the frame with the subject rather than cropping a tiny figure out of a wide shot. Keep the whole subject in the picture — a cut-off hand or ear cannot be restored. And if the edges come out slightly soft, placing the result on a background colour instead of transparency usually hides the fringe completely. To remove background from image free, with no account and runs in your browser, a decent starting photo matters more than any setting.</p>
   </section>
   <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
-    <details><summary>Are my photos uploaded to a server?</summary><p>No. The AI model runs entirely in your browser, on your own device. Your photo is never uploaded, stored or sent anywhere — only the AI model itself is downloaded, the first time you use the tool.</p></details>
+    <details><summary>Are my photos uploaded to a server?</summary><p>No. The AI model runs entirely in your browser, on your own device. Your photo is processed locally in your browser — only the AI model itself is downloaded, the first time you use the tool.</p></details>
     <details><summary>Why does the first removal take longer?</summary><p>The first time, your browser downloads the AI model (about 40 MB). After that it is cached on your device, so later removals start much faster. The removal itself usually takes a few seconds, depending on your device.</p></details>
     <details><summary>What kind of photos work best?</summary><p>Photos with one clear subject — a person, a product, a pet or a car — work best, especially when the subject stands out from the background. Very busy scenes, or hair against a similar-coloured background, can leave softer edges.</p></details>
     <details><summary>What do I get when I download?</summary><p>A PNG at the same size as your original photo. With the transparent background selected, the PNG has a real transparent background. If you pick a colour, the subject is placed on that colour instead.</p></details>

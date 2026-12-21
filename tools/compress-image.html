@@ -105,7 +105,7 @@
      "name": "Is my image uploaded to a server?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Compression happens in your browser on a canvas element. Your image never leaves your device."
+      "text": "No. Compression happens in your browser on a canvas element. Your image is processed locally in your browser."
      }
     },
     {
@@ -184,8 +184,8 @@
 <main class="container tool-page">
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../image-tools/">Image Tools</a> <span class="sep">›</span> <span aria-current="page">Compress Image</span></nav>
   <h1>Compress Image</h1>
-  <p class="lede">Shrink the file size of JPG, PNG and WebP images while keeping them looking sharp. The free compressor runs in your browser with a live before-and-after preview, so you can balance size against quality before you download — no sign-up and no uploads.</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your files never leave this device</p>
+  <p class="lede">Shrink the file size of JPG, PNG and WebP images while keeping them looking sharp. The free compressor runs in your browser with a live before-and-after preview, so you can balance size against quality before you download — no sign-up and runs in your browser.</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
 
   <section class="workspace card">
     <div class="dropzone" id="dz" role="button" tabindex="0" aria-label="Add an image">
@@ -243,7 +243,7 @@
 
   <section class="tool-section">
     <h2>Related tools</h2>
-    <div id="related-tools" class="tool-grid"><a class="tool-card" href="resize-image.html" data-cat="image"><span class="tool-icon" data-icon="resize-image"></span><span class="tool-card-body"><span class="tool-name">Resize Image</span><span class="tool-desc">Change image dimensions by pixels or percentage.</span></span></a><a class="tool-card" href="convert-image.html" data-cat="image"><span class="tool-icon" data-icon="convert-image"></span><span class="tool-card-body"><span class="tool-name">Convert Image</span><span class="tool-desc">Convert images between JPG, PNG and WebP formats.</span></span></a><a class="tool-card" href="heic-to-jpg.html" data-cat="image"><span class="tool-icon" data-icon="heic-to-jpg"></span><span class="tool-card-body"><span class="tool-name">HEIC to JPG Converter</span><span class="tool-desc">Convert iPhone HEIC photos to JPG or PNG, no uploads.</span></span></a><a class="tool-card" href="crop-image.html" data-cat="image"><span class="tool-icon" data-icon="crop-image"></span><span class="tool-card-body"><span class="tool-name">Crop Image</span><span class="tool-desc">Crop images with a visual box and aspect presets.</span></span></a></div>
+    <div id="related-tools" class="tool-grid"><a class="tool-card" href="resize-image.html" data-cat="image"><span class="tool-icon" data-icon="resize-image"></span><span class="tool-card-body"><span class="tool-name">Resize Image</span><span class="tool-desc">Change image dimensions by pixels or percentage.</span></span></a><a class="tool-card" href="convert-image.html" data-cat="image"><span class="tool-icon" data-icon="convert-image"></span><span class="tool-card-body"><span class="tool-name">Convert Image</span><span class="tool-desc">Convert images between JPG, PNG and WebP formats.</span></span></a><a class="tool-card" href="heic-to-jpg.html" data-cat="image"><span class="tool-icon" data-icon="heic-to-jpg"></span><span class="tool-card-body"><span class="tool-name">HEIC to JPG Converter</span><span class="tool-desc">Convert iPhone HEIC photos to JPG or PNG, runs in your browser.</span></span></a><a class="tool-card" href="crop-image.html" data-cat="image"><span class="tool-icon" data-icon="crop-image"></span><span class="tool-card-body"><span class="tool-name">Crop Image</span><span class="tool-desc">Crop images with a visual box and aspect presets.</span></span></a></div>
   </section>
 
   <section class="tool-section">
@@ -277,7 +277,7 @@
   </section>
   <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
-    <details><summary>Is my image uploaded to a server?</summary><p>No. Compression happens in your browser on a canvas element. Your image never leaves your device.</p></details>
+    <details><summary>Is my image uploaded to a server?</summary><p>No. Compression happens in your browser on a canvas element. Your image is processed locally in your browser.</p></details>
     <details><summary>Why did my PNG get bigger when saved as JPEG, or smaller as WebP?</summary><p>Formats compress differently. PNG is lossless and large for photos; JPEG and WebP discard some detail to save space. WebP typically produces the smallest files at the same visual quality. Flat graphics with few colours often compress best as PNG.</p></details>
     <details><summary>What quality setting should I use?</summary><p>For photographs, 75–85% is nearly indistinguishable from the original at a fraction of the size. For screenshots with crisp text, prefer PNG or a higher quality setting.</p></details>
     <details><summary>Does compressing change the image dimensions?</summary><p>Only if you set a maximum dimension. Otherwise the pixel size stays exactly the same — only the file gets smaller.</p></details>

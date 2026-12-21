@@ -108,7 +108,7 @@
      "name": "Are my images uploaded to a server?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. The OCR engine (Tesseract) runs entirely in your browser. Your image never leaves your device — only the OCR engine and the language data you choose are downloaded, the first time you use them."
+      "text": "No. The OCR engine (Tesseract) runs entirely in your browser. Your image is processed locally in your browser — only the OCR engine and the language data you choose are downloaded, the first time you use them."
      }
     },
     {
@@ -187,8 +187,8 @@
 <main class="container tool-page">
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../ai-tools/">AI Tools</a> <span class="sep">›</span> <span aria-current="page">Image to Text Converter (OCR)</span></nav>
   <h1>Image to Text Converter (OCR)</h1>
-  <p class="lede">Pull the words out of photos, screenshots and scanned pages. This free OCR tool recognises text in seven languages, including English and Urdu, and everything runs in your browser — the image itself is never uploaded.</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your files and text never leave this device</p>
+  <p class="lede">Pull the words out of photos, screenshots and scanned pages. This free OCR tool recognises text in seven languages, including English and Urdu, and everything runs in your browser — the image itself is processed locally.</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
 
   <section class="workspace card">
     <div class="dropzone" id="dz" role="button" tabindex="0" aria-label="Add an image">
@@ -223,7 +223,7 @@
     <div id="progress-wrap" class="hidden" style="margin-top:14px">
       <p id="progress-label" style="margin:0 0 6px;font-weight:600">Starting…</p>
       <div class="progress-wrap"><div class="progress-bar" id="progress-bar"></div></div>
-      <p style="margin:6px 0 0;color:var(--muted);font-size:.9rem">First time only: the OCR engine and language data download to your device. Your image itself is never uploaded.</p>
+      <p style="margin:6px 0 0;color:var(--muted);font-size:.9rem">First time only: the OCR engine and language data download to your device. Your image itself is processed locally.</p>
     </div>
 
     <div class="result-panel hidden" id="result">
@@ -255,13 +255,13 @@
   <section class="tool-section">
     <h2>Getting the best results from OCR</h2>
     <p>OCR works best on clear, printed text: a straight-on photo or scan, evenly lit, with the words in sharp focus. If you are photographing a page, fill the frame with the text, avoid shadows and glare, and keep the page flat. Choosing the correct language matters just as much — the engine reads far more accurately when it knows which script and dictionary to expect, which is why Urdu, Hindi and Arabic are separate choices rather than one setting.</p>
-    <p>Common uses include turning a scanned letter into an editable document, copying text from a screenshot or a photo of a noticeboard, digitising old printed records, and grabbing the words from a meme or poster so you can quote or translate them. Because everything runs on your device, even sensitive documents — ID cards, bank letters, medical reports — never leave your hands.</p>
+    <p>Common uses include turning a scanned letter into an editable document, copying text from a screenshot or a photo of a noticeboard, digitising old printed records, and grabbing the words from a meme or poster so you can quote or translate them. Because everything runs on your device, even sensitive documents — ID cards, bank letters, medical reports — are processed locally in your browser.</p>
       <p>Two tools that pair well with this one: <a href="ai-transcriber.html">AI Audio Transcriber</a> turns audio and video recordings into written text, and <a href="text-cleaner.html">Text Cleaner</a> removes duplicate lines, extra spaces and stray formatting.</p>
   </section>
   <section class="tool-section">
     <h2>What is OCR, in plain terms</h2>
     <p>OCR — optical character recognition — is software that looks at a picture of words and works out which letters they are. It finds the shapes of characters, compares them against the alphabet of the language you selected, and assembles them into text you can copy, search and edit. It is the same idea behind scanning a printed page into a document, except here the whole engine runs in your browser: this image to text converter free of uploads and accounts downloads the OCR engine and the language data to your device the first time, then reads every image locally.</p>
-    <p>That local processing is what makes it safe for sensitive material. ID cards, bank letters, medical reports and legal notices never leave your hands, because there is no server involved at all. The trade-off is speed on the very first use — the engine and language data take a moment to download — after which extractions start quickly from the cache.</p>
+    <p>That local processing is what makes it safe for sensitive material. ID cards, bank letters, medical reports and legal notices are processed locally in your browser, because there is no server involved at all. The trade-off is speed on the very first use — the engine and language data take a moment to download — after which extractions start quickly from the cache.</p>
   </section>
 <section class="tool-section">
     <h2>Seven languages — and why picking the right one matters</h2>
@@ -275,7 +275,7 @@
   </section>
   <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
-    <details><summary>Are my images uploaded to a server?</summary><p>No. The OCR engine (Tesseract) runs entirely in your browser. Your image never leaves your device — only the OCR engine and the language data you choose are downloaded, the first time you use them.</p></details>
+    <details><summary>Are my images uploaded to a server?</summary><p>No. The OCR engine (Tesseract) runs entirely in your browser. Your image is processed locally in your browser — only the OCR engine and the language data you choose are downloaded, the first time you use them.</p></details>
     <details><summary>Which languages are supported?</summary><p>English, Urdu, Hindi, Arabic, French, Spanish and German. Pick the language of the text in your image before extracting — the right language makes a big difference to accuracy.</p></details>
     <details><summary>How accurate is the result?</summary><p>Clear printed text from a sharp photo or scan is usually read very accurately. Blurry photos, low light, decorative fonts and handwriting are harder — handwriting in particular often gives poor results.</p></details>
     <details><summary>Can I extract text from a PDF?</summary><p>Not directly — this tool reads images. Convert the PDF pages to images first with the PDF to Image tool, then run each image through here.</p></details>

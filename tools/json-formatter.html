@@ -105,7 +105,7 @@
      "name": "Is my JSON data uploaded to a server?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. This tool runs entirely in your browser using JavaScript. Your code and data are never uploaded, stored, or sent anywhere — everything stays on this device."
+      "text": "No. This tool runs entirely in your browser using JavaScript. Your code and data are processed locally in your browser — everything stays on this device."
      }
     },
     {
@@ -200,11 +200,11 @@
 <main class="container tool-page">
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../developer-tools/">Developer Tools</a> <span class="sep">›</span> <span aria-current="page">JSON Formatter &amp; Validator</span></nav>
   <h1>JSON Formatter &amp; Validator</h1>
-  <p class="lede">Pretty-print, validate and minify JSON instantly with clear error locations. Paste messy JSON and get clean, readable output with the exact line and position of any error — all processed locally in your browser, never uploaded.</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your code and data never leave this device</p>
+  <p class="lede">Pretty-print, validate and minify JSON instantly with clear error locations. Paste messy JSON and get clean, readable output with the exact line and position of any error — all processed locally in your browser, processed locally.</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
   <section class="tool-section">
     <h2>What does a JSON formatter do?</h2>
-    <p>A JSON formatter takes messy, single-line JSON and pretty-prints it with indentation, so you can actually read it. This free online JSON formatter also validates your JSON, shows errors with the exact line and column, and can minify it back down for production. Everything runs in your browser — your data is never uploaded.</p>
+    <p>A JSON formatter takes messy, single-line JSON and pretty-prints it with indentation, so you can actually read it. This free online JSON formatter also validates your JSON, shows errors with the exact line and column, and can minify it back down for production. Everything runs in your browser — your data is processed locally.</p>
   </section>
   <section class="workspace card">
     <div class="options-bar">
@@ -286,7 +286,7 @@
   </section>
   <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
-    <details><summary>Is my JSON data uploaded to a server?</summary><p>No. This tool runs entirely in your browser using JavaScript. Your code and data are never uploaded, stored, or sent anywhere — everything stays on this device.</p></details>
+    <details><summary>Is my JSON data uploaded to a server?</summary><p>No. This tool runs entirely in your browser using JavaScript. Your code and data are processed locally in your browser — everything stays on this device.</p></details>
     <details><summary>What does Validate only do?</summary><p>Validate only checks whether your input is valid JSON without reformatting it. If valid, it shows the character count, the top-level type (object, array, string, number, boolean, or null), and for objects or arrays, how many keys or items it contains.</p></details>
     <details><summary>How are error line and column numbers found?</summary><p>When the browser reports a position (for example “position 42”), the tool counts the characters before that point in your input to calculate the exact line and column, so you can jump straight to the problem.</p></details>
     <details><summary>What is the difference between Format and Minify?</summary><p>Format adds line breaks and indentation to make JSON readable. Minify removes all unnecessary whitespace to produce the smallest possible single-line output, which is useful for APIs and config files.</p></details>

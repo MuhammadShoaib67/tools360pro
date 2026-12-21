@@ -99,7 +99,7 @@
    "mainEntity": [
     { "@type": "Question", "name": "How are the groups shuffled?", "acceptedAnswer": { "@type": "Answer", "text": "With the Fisher-Yates shuffle, the standard unbiased shuffling algorithm, driven by your browser's cryptographic random number generator. Every ordering of the names is equally likely — no name is favoured." } },
     { "@type": "Question", "name": "Are the groups balanced?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. After shuffling, names are dealt one by one into the groups, like dealing cards, so group sizes differ by at most one person. A class of 23 split into 5 groups gives groups of 5, 5, 5, 4 and 4." } },
-    { "@type": "Question", "name": "Do the names leave my browser?", "acceptedAnswer": { "@type": "Answer", "text": "No. The names are stored only in your own browser (localStorage) so the list is still there when you come back. Nothing is uploaded to any server, and clearing the saved list removes them completely." } },
+    { "@type": "Question", "name": "Do the names leave my browser?", "acceptedAnswer": { "@type": "Answer", "text": "No. The names are stored only in your own browser (localStorage) so the list is still there when you come back. Processing happens locally in your browser to any server, and clearing the saved list removes them completely." } },
     { "@type": "Question", "name": "What is project mode?", "acceptedAnswer": { "@type": "Answer", "text": "A full-screen view with large group cards, made for showing on a projector or whiteboard so the whole class can find their group from their seats. Press Escape or Close to return to the normal view." } },
     { "@type": "Question", "name": "How many names can I add?", "acceptedAnswer": { "@type": "Answer", "text": "There is no fixed limit in the tool. The list is stored in your browser, so very long lists of thousands of names depend on your browser's storage, but any normal class, team or workshop list works fine." } },
     { "@type": "Question", "name": "Can I make groups of a fixed size instead of a fixed number?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — pick the group-size mode and choose how many people go in each group, for example groups of 4. The generator makes as many groups as the list needs, and the groups stay balanced." } },
@@ -142,16 +142,16 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../generators/">Generators</a> <span class="sep">›</span> <span aria-current="page">Random Group Generator</span></nav>
   <h1>Random Group Generator</h1>
   <p class="lede">Put your class into fair random groups in one click. Paste the names, choose how many groups you want or how big each group should be, and the generator shuffles everyone into balanced groups — no name is ever sent anywhere, because everything runs in your browser.</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your files and text never leave this device</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
   <section class="tool-section">
     <h2>How do I split a class into random groups?</h2>
-    <p>Paste the names, one per line, and choose how many groups you want — or how big each group should be. This free online random group generator shuffles everyone with a Fisher-Yates shuffle and deals them into balanced groups, so no group is much bigger than the others. Names never leave your browser.</p>
+    <p>Paste the names, one per line, and choose how many groups you want — or how big each group should be. This free online random group generator shuffles everyone with a Fisher-Yates shuffle and deals them into balanced groups, so no group is much bigger than the others. Names are processed locally in your browser.</p>
   </section>
 
   <section class="workspace card">
     <div class="field"><label for="g-names">Names — one per line</label>
       <textarea class="textarea" id="g-names" rows="8" placeholder="Ayesha&#10;Bilal&#10;Fatima&#10;Hassan&#10;…"></textarea>
-      <p style="margin:6px 0 0;color:var(--muted)"><span id="name-count">0 names</span> · Your list is saved in this browser only — names never leave this device. <button class="btn btn-ghost" id="clear-saved" type="button" style="padding:2px 8px;font-size:.85rem">Clear saved list</button></p>
+      <p style="margin:6px 0 0;color:var(--muted)"><span id="name-count">0 names</span> · Your list is saved in this browser only — names are processed locally in your browser. <button class="btn btn-ghost" id="clear-saved" type="button" style="padding:2px 8px;font-size:.85rem">Clear saved list</button></p>
     </div>
 
     <div class="options-bar">
@@ -210,7 +210,7 @@
   <section class="tool-section">
     <h2>How the shuffle stays fair</h2>
     <p>The generator uses the Fisher-Yates shuffle, the standard algorithm for an unbiased shuffle, driven by your browser's cryptographic random number generator — the same source of randomness used for security features. Every possible ordering of the names is equally likely, so no student is more likely to land in any particular group. After the shuffle, names are dealt one by one into the groups, like dealing cards, which is what keeps the sizes balanced: a class of 23 split into 5 groups gives groups of 5, 5, 5, 4 and 4, never a group of 8 and a group of 2.</p>
-    <p>Privacy matters here more than with most tools, because a class list is children's names. The list is stored only in your own browser, in localStorage, so it is still there when you come back tomorrow — and it is never sent to any server, because there is no server involved at all. Press "Clear saved list" and the names are gone from the browser completely. Project mode is designed for the classroom display: large cards, high contrast, readable from the back row, so students can find their group without crowding around the teacher's desk.</p>
+    <p>Privacy matters here more than with most tools, because a class list is children's names. The list is stored only in your own browser, in localStorage, so it is still there when you come back tomorrow — and it is processed locally in your browser, because there is no server involved at all. Press "Clear saved list" and the names are gone from the browser completely. Project mode is designed for the classroom display: large cards, high contrast, readable from the back row, so students can find their group without crowding around the teacher's desk.</p>
   </section>
   <section class="tool-section">
     <h2>Two ways to group: by group count or by group size</h2>
@@ -221,7 +221,7 @@
     <h2>Frequently asked questions</h2>
     <details><summary>How are the groups shuffled?</summary><p>With the Fisher-Yates shuffle, the standard unbiased shuffling algorithm, driven by your browser's cryptographic random number generator. Every ordering of the names is equally likely — no name is favoured.</p></details>
     <details><summary>Are the groups balanced?</summary><p>Yes. After shuffling, names are dealt one by one into the groups, like dealing cards, so group sizes differ by at most one person. A class of 23 split into 5 groups gives groups of 5, 5, 5, 4 and 4.</p></details>
-    <details><summary>Do the names leave my browser?</summary><p>No. The names are stored only in your own browser (localStorage) so the list is still there when you come back. Nothing is uploaded to any server, and clearing the saved list removes them completely.</p></details>
+    <details><summary>Do the names leave my browser?</summary><p>No. The names are stored only in your own browser (localStorage) so the list is still there when you come back. Processing happens locally in your browser to any server, and clearing the saved list removes them completely.</p></details>
     <details><summary>What is project mode?</summary><p>A full-screen view with large group cards, made for showing on a projector or whiteboard so the whole class can find their group from their seats. Press Escape or Close to return to the normal view.</p></details>
     <details><summary>How many names can I add?</summary><p>There is no fixed limit in the tool. The list is stored in your browser, so very long lists of thousands of names depend on your browser's storage, but any normal class, team or workshop list works fine.</p></details>
     <details><summary>Can I make groups of a fixed size instead of a fixed number?</summary><p>Yes — pick the group-size mode and choose how many people go in each group, for example groups of 4. The generator makes as many groups as the list needs, and the groups stay balanced.</p></details>

@@ -130,7 +130,7 @@
   "name": "Is my audio uploaded when I trim it online?",
   "acceptedAnswer": {
    "@type": "Answer",
-   "text": "Not with this trimmer. Your file is decoded, trimmed and encoded entirely in your browser — it never leaves your device, and nothing about it is stored or sent anywhere."
+   "text": "Not with this trimmer. Your file is decoded, trimmed and encoded entirely in your browser — it is processed locally in your browser, and nothing about it is stored or sent anywhere."
   }
  }
 ]
@@ -171,7 +171,7 @@
   <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">Home</a> <span aria-hidden="true">/</span> <a href="../guides/">Guides</a></nav>
   <h1>How to Trim an Audio File Online Free</h1>
   <p class="byline">By <a href="../about.html">Muhammad Shoaib</a> · Published <time datetime="2026-11-18">18 November 2026</time> · Updated <time datetime="2026-11-26">26 November 2026</time></p>
-  <p class="lede">Trimming an audio file means keeping only the part you want: the chorus of a song, the quote from an interview, the voice note without the silence at the start. This guide shows you how to do it free in your browser with the <a href="../tools/audio-trimmer.html">Audio Trimmer</a> — no sign-up, no app to install, and your file never leaves your device.</p>
+  <p class="lede">Trimming an audio file means keeping only the part you want: the chorus of a song, the quote from an interview, the voice note without the silence at the start. This guide shows you how to do it free in your browser with the <a href="../tools/audio-trimmer.html">Audio Trimmer</a> — no sign-up, no app to install, and your file is processed locally in your browser.</p>
 </section>
 
 <section class="tool-section">
@@ -183,7 +183,7 @@
 <section class="tool-section">
   <h2>How to trim an audio file in four steps</h2>
   <ol class="steps">
-    <li><strong>Open the Audio Trimmer and drop in your file.</strong> Open the <a href="../tools/audio-trimmer.html">Audio Trimmer</a> and drag an MP3, WAV, OGG or M4A file onto the dropzone, or click it to browse. The file is decoded in your browser — it is never uploaded anywhere.</li>
+    <li><strong>Open the Audio Trimmer and drop in your file.</strong> Open the <a href="../tools/audio-trimmer.html">Audio Trimmer</a> and drag an MP3, WAV, OGG or M4A file onto the dropzone, or click it to browse. The file is decoded in your browser — it is processed locally in your browser.</li>
     <li><strong>Look at the waveform.</strong> The trimmer draws the shape of your audio: tall spikes are the loud parts, flat stretches are silence or quiet room noise. The long flat line at the start of a voice note is the pause before the speaker began; the tail at the end is the recording running on after they finished.</li>
     <li><strong>Pick your start and end points.</strong> Drag the sliders, or type exact seconds into the number fields — they take values to a tenth of a second, so you can land a cut on a word or a beat. The green region on the waveform is the part you will keep.</li>
     <li><strong>Preview, then download.</strong> Click Play Selection to hear exactly what the download will contain, or click anywhere on the waveform to play from that point. When it sounds right, click Download Trimmed WAV — the clip downloads with &ldquo;-trimmed&rdquo; added to its name. <a href="https://en.wikipedia.org/wiki/WAV" target="_blank" rel="noopener">WAV is an uncompressed format</a>, so the trimmed clip keeps the original quality exactly.</li>
@@ -207,7 +207,7 @@
 <section class="tool-section">
   <h2>Why the download is a WAV file</h2>
   <h3>Browsers cannot encode MP3</h3>
-  <p>Browsers can decode many audio formats, but they cannot encode MP3 — there is no MP3 encoder built into any browser. A trimmer that promised an MP3 download would have to ship a large encoder library or send your file to a server to be encoded there, and neither fits a tool that promises your files never leave your device. So the trimmer exports WAV: uncompressed 16-bit PCM audio, the format every audio app, editor, video editor and media player has opened for decades.</p>
+  <p>Browsers can decode many audio formats, but they cannot encode MP3 — there is no MP3 encoder built into any browser. A trimmer that promised an MP3 download would have to ship a large encoder library or send your file to a server to be encoded there, and neither fits a tool that promises your files are processed locally in your browser. So the trimmer exports WAV: uncompressed 16-bit PCM audio, the format every audio app, editor, video editor and media player has opened for decades.</p>
   <h3>The trade-off: bigger files</h3>
   <p>The trade-off is size. WAV stores every sample, so a trimmed clip is bigger than the same audio as an MP3 — roughly 10 MB per minute of stereo audio at CD quality (44.1 kHz). The trimmer shows the estimated size before you download, so you know what to expect. If you need the smaller MP3 afterwards, any audio app can convert the WAV: open it, export or save as MP3, and the trimmed clip is ready to share anywhere.</p>
 </section>
@@ -237,7 +237,7 @@
     <details><summary>What audio formats can I trim online?</summary><p>Any format your browser can play and decode: MP3, WAV, OGG, M4A/AAC and FLAC in most browsers. If a file will not load, the browser cannot decode that format — try opening it in another browser, or convert it to WAV first in any audio app.</p></details>
     <details><summary>Why does the trimmer download a WAV file?</summary><p>Browsers can decode many audio formats but cannot encode MP3 — there is no MP3 encoder built into the browser. The trimmer exports uncompressed WAV instead, which every audio app, editor and player opens. If you need MP3, convert the WAV afterwards in any audio app.</p></details>
     <details><summary>How big is a trimmed WAV file?</summary><p>WAV is uncompressed, so it is bigger than MP3: roughly 10 MB per minute of stereo audio at CD quality (44.1 kHz). The trimmer shows the estimated size before you download, so there are no surprises.</p></details>
-    <details><summary>Is my audio uploaded when I trim it online?</summary><p>Not with this trimmer. Your file is decoded, trimmed and encoded entirely in your browser — it never leaves your device, and nothing about it is stored or sent anywhere.</p></details>
+    <details><summary>Is my audio uploaded when I trim it online?</summary><p>Not with this trimmer. Your file is decoded, trimmed and encoded entirely in your browser — it is processed locally in your browser, and nothing about it is stored or sent anywhere.</p></details>
 </section>
 
 </main>

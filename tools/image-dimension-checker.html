@@ -105,7 +105,7 @@
   "name": "Are my images uploaded to a server?",
   "acceptedAnswer": {
    "@type": "Answer",
-   "text": "No. The image is read in your browser to measure it. Nothing is uploaded, stored or changed."
+   "text": "No. The image is read in your browser to measure it. Processing happens locally in your browser, stored or changed."
   }
  },
  {
@@ -209,10 +209,10 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../image-tools/">Image Tools</a> <span class="sep">›</span> <span aria-current="page">Image Dimension Checker</span></nav>
   <h1>Image Dimension Checker</h1>
   <p class="lede">Find out exactly how big an image is — its width and height in pixels, its megapixels, its aspect ratio and its file size — in one second, without opening an editor or uploading anything.</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your files never leave this device</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
   <section class="tool-section">
     <h2>How do I check an image's dimensions?</h2>
-    <p>Drop your image here: this free online tool checks image dimensions at once — width and height in pixels, megapixels, aspect ratio, orientation, and the file size and format. It is read-only, so nothing about your image is changed, and nothing is uploaded.</p>
+    <p>Drop your image here: this free online tool checks image dimensions at once — width and height in pixels, megapixels, aspect ratio, orientation, and the file size and format. It is read-only, so nothing about your image is changed, and processing happens locally in your browser.</p>
   </section>
 
   <section class="workspace card">
@@ -225,7 +225,7 @@
     <p class="error-text hidden" id="err"></p>
 
     <div id="editor" class="hidden">
-      <p style="margin:0;color:var(--muted)">No settings to choose — drop an image and its details appear below. Nothing is uploaded and nothing is changed.</p>
+      <p style="margin:0;color:var(--muted)">No settings to choose — drop an image and its details appear below. Processing happens locally in your browser and nothing is changed.</p>
 
 
 
@@ -291,7 +291,7 @@
   </section>
   <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
-    <details><summary>Are my images uploaded to a server?</summary><p>No. The image is read in your browser to measure it. Nothing is uploaded, stored or changed.</p></details>
+    <details><summary>Are my images uploaded to a server?</summary><p>No. The image is read in your browser to measure it. Processing happens locally in your browser, stored or changed.</p></details>
     <details><summary>What is the difference between dimensions and file size?</summary><p>Dimensions are the image's size in pixels (width × height). File size is how much storage the file takes (KB or MB). Two images with the same dimensions can have very different file sizes, depending on detail and format.</p></details>
     <details><summary>How many megapixels do I need for printing?</summary><p>For a sharp print at 300 dpi, you need 300 pixels per inch of printed size — 1200 × 1800 for a 4 × 6 inch print (2.2 MP), 2400 × 3000 for 8 × 10 (7.2 MP). Fewer pixels still print, just softer.</p></details>
     <details><summary>Why does my phone photo say a different size than expected?</summary><p>Phones often save photos larger than the screen shows, and some save a smaller preview alongside the full image. This tool measures the actual file you drop in, so the numbers are the file's real dimensions.</p></details>

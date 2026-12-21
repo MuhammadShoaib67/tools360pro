@@ -105,7 +105,7 @@
      "name": "Is my data uploaded or stored?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. UUIDs are generated locally in your browser with the Web Crypto API. Nothing is uploaded, logged, or stored on any server."
+      "text": "No. UUIDs are generated locally in your browser with the Web Crypto API. Processing happens locally in your browser, logged, or stored on any server."
      }
     },
     {
@@ -200,12 +200,12 @@
 <main class="container tool-page">
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../developer-tools/">Developer Tools</a> <span class="sep">›</span> <span aria-current="page">UUID Generator</span></nav>
   <h1>UUID Generator</h1>
-  <p class="lede">Generate cryptographically random UUID v4 values — one at a time or in bulk up to 100, with uppercase and hyphen options. Built on the Web Crypto API for strong randomness; nothing is uploaded or stored.</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your code and data never leave this device</p>
+  <p class="lede">Generate cryptographically random UUID v4 values — one at a time or in bulk up to 100, with uppercase and hyphen options. Built on the Web Crypto API for strong randomness; processing happens locally in your browser or stored.</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
 
   <section class="tool-section">
     <h2>What does a UUID generator do?</h2>
-    <p>A UUID generator creates Universally Unique Identifiers — random 128-bit values that work as database keys, session IDs and file names without any central counter. This uuid generator free online makes version 4 UUIDs with your browser's Web Crypto API, one at a time or in bulk up to 100, and nothing is uploaded or stored.</p>
+    <p>A UUID generator creates Universally Unique Identifiers — random 128-bit values that work as database keys, session IDs and file names without any central counter. This uuid generator free online makes version 4 UUIDs with your browser's Web Crypto API, one at a time or in bulk up to 100, and processing happens locally in your browser or stored.</p>
   </section>
 
   <section class="workspace card">
@@ -271,7 +271,7 @@
   <section class="tool-section">
     <h2>Unique IDs for databases, sessions and files</h2>
     <p>A UUID generator v4 creates random 128-bit identifiers — the standard choice for database primary keys, session IDs, transaction IDs and file names where a central counter is not practical. Generate one at a time or in bulk up to 100, with uppercase and hyphen options to match the format your system expects.</p>
-    <p>Each UUID is generated with your browser's Web Crypto API, so the randomness is strong and nothing is uploaded or logged. No sign-up — copy one, or download the whole list.</p>
+    <p>Each UUID is generated with your browser's Web Crypto API, so the randomness is strong and processing happens locally in your browser or logged. No sign-up — copy one, or download the whole list.</p>
   </section>
   <section class="tool-section">
     <h2>What a UUID is</h2>
@@ -295,7 +295,7 @@
   </section>
   <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
-    <details><summary>Is my data uploaded or stored?</summary><p>No. UUIDs are generated locally in your browser with the Web Crypto API. Nothing is uploaded, logged, or stored on any server.</p></details>
+    <details><summary>Is my data uploaded or stored?</summary><p>No. UUIDs are generated locally in your browser with the Web Crypto API. Processing happens locally in your browser, logged, or stored on any server.</p></details>
     <details><summary>What is a UUID v4?</summary><p>A UUID (Universally Unique Identifier) is a 128-bit identifier. Version 4 UUIDs are generated from random numbers, with the version and variant bits set so the pattern is <code>xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx</code> where y is 8, 9, a, or b.</p></details>
     <details><summary>Can two generated UUIDs ever be the same?</summary><p>In practice, no. With 122 random bits, the chance of a collision is astronomically small — you would need to generate billions of UUIDs before a duplicate becomes likely.</p></details>
     <details><summary>What happens if I turn Hyphens off?</summary><p>The hyphens are stripped for display, giving a 32-character hex string. The underlying UUID value is the same; some systems prefer the compact form.</p></details>

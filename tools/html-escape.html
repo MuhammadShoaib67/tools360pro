@@ -137,7 +137,7 @@
   "name": "Is my text uploaded anywhere?",
   "acceptedAnswer": {
    "@type": "Answer",
-   "text": "No. This tool runs entirely in your browser using JavaScript. Your text is never uploaded, stored or sent anywhere — everything stays on this device."
+   "text": "No. This tool runs entirely in your browser using JavaScript. Your text is processed locally in your browser — everything stays on this device."
   }
  },
  {
@@ -201,10 +201,10 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../text-tools/">Text Tools</a> <span class="sep">›</span> <span aria-current="page">HTML Escape and Unescape</span></nav>
   <h1>HTML Escape and Unescape</h1>
   <p class="lede">Turn HTML into safe entities for display — or turn entities back into markup. Escape and unescape in both directions, with the five core entities handled correctly.</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your code and data never leave this device</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
   <section class="tool-section">
     <h2>How do I escape HTML entities online?</h2>
-    <p>Paste your code here: this free online HTML entities encoder turns markup into safe entities for display — or decodes entities back to code. Escaping converts the five characters that have special meaning in HTML, and unescaping uses your browser's own decoder, so named and numeric entities all decode. Nothing is uploaded.</p>
+    <p>Paste your code here: this free online HTML entities encoder turns markup into safe entities for display — or decodes entities back to code. Escaping converts the five characters that have special meaning in HTML, and unescaping uses your browser's own decoder, so named and numeric entities all decode. Processing happens locally in your browser.</p>
   </section>
   <section class="workspace card">
     <div class="options-bar">
@@ -270,7 +270,7 @@
     <details><summary>Why is the ampersand escaped first?</summary><p>Because every entity starts with an ampersand. Escape it last and the other entities get escaped again, turning lt into amp lt, which displays as text instead of a less-than sign.</p></details>
     <details><summary>Can I unescape entities this tool did not write?</summary><p>Yes. Unescaping uses the browser decoder, so named entities like copy and numeric references like 169 are all decoded correctly.</p></details>
     <details><summary>Is escaping enough to make user input safe on my website?</summary><p>It is the essential first layer, but a real website also needs server-side handling. Escaping stops markup from breaking your page; it is not a complete security solution on its own.</p></details>
-    <details><summary>Is my text uploaded anywhere?</summary><p>No. This tool runs entirely in your browser using JavaScript. Your text is never uploaded, stored or sent anywhere — everything stays on this device.</p></details>
+    <details><summary>Is my text uploaded anywhere?</summary><p>No. This tool runs entirely in your browser using JavaScript. Your text is processed locally in your browser — everything stays on this device.</p></details>
     <details><summary>What is the difference between escaping HTML and encoding a URL?</summary><p>Escaping is for text inside a web page: it turns characters such as the less-than sign into entities so the browser displays them as text instead of reading them as markup. URL encoding is for characters inside a web address, where spaces and special characters must be written in a different form so the link still works. They solve different problems and are not interchangeable.</p></details>
     <details><summary>Does escaping change how my text looks?</summary><p>No. An entity displays as exactly the character it stands for — the browser renders it the same way. Escaping only changes the source code, so the text is safe to place inside HTML markup.</p></details>
     <details><summary>When should I escape HTML?</summary><p>Whenever you want to show markup as text: code samples in a blog post or documentation, maths expressions with less-than signs, or quoted HTML in a tutorial. Escaping keeps the browser from reading your example as real markup — but on its own it is not a complete security solution for user input on a website.</p></details>

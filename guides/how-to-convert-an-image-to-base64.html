@@ -191,7 +191,7 @@
 <section class="tool-section">
   <h2>How to convert an image to Base64</h2>
   <ol class="steps">
-    <li><strong>In your browser — fastest.</strong> Use the <a href="../tools/image-to-base64-converter.html">Image to Base64 Converter</a>: drop the image in and copy the data URI or the raw Base64 string. Nothing is uploaded, and you can download the text as a .txt file.</li>
+    <li><strong>In your browser — fastest.</strong> Use the <a href="../tools/image-to-base64-converter.html">Image to Base64 Converter</a>: drop the image in and copy the data URI or the raw Base64 string. Processing happens locally in your browser, and you can download the text as a .txt file.</li>
     <li><strong>From the command line.</strong> On a Mac or Linux, run <code>base64 -i image.png -o image.txt</code>. On Windows, run <code>certutil -encode image.png image.txt</code> — certutil adds header and footer lines you need to delete, and its output is wrapped, so strip the line breaks if you need a single string.</li>
     <li><strong>In Python.</strong> Three lines do it: <code>import base64</code>, read the file as bytes, then <code>base64.b64encode(data).decode()</code>. Add the <code>data:image/png;base64,</code> prefix yourself if you need a data URI.</li>
     <li><strong>Paste it where it belongs.</strong> For HTML, put the data URI in <code>&lt;img src="..."&gt;</code>; for CSS, in <code>url("...")</code>; for JSON, as a string value. Test the page after pasting — a truncated string shows as a broken image with no error message.</li>

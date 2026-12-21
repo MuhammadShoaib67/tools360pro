@@ -130,7 +130,7 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../developer-tools/">Developer Tools</a> <span class="sep">›</span> <span aria-current="page">Hash Generator</span></nav>
   <h1>Hash Generator</h1>
   <p class="lede">Fingerprint any text or file with MD5, SHA-1, SHA-256 and SHA-512.</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your files and text never leave this device</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
   <section class="tool-section">
     <h2>What is a hash generator?</h2>
     <p>A hash generator turns any text or file into a fixed-length fingerprint — a string of characters that changes completely if even one byte of the input changes. This free online hash generator calculates MD5, SHA-1, SHA-256 and SHA-512 hashes in your browser, so you can verify a download's checksum without uploading the file anywhere.</p>
@@ -141,7 +141,7 @@
     <div class="dropzone" id="drop" style="margin-top:12px">
       <input type="file" id="file-input" aria-label="Choose a file to upload" hidden>
       <svg class="dz-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>
-      <p><b>…or drop a file here</b> to hash the file instead (read locally, never uploaded).</p>
+      <p><b>…or drop a file here</b> to hash the file instead (read locally, processed locally).</p>
     </div>
     <p id="src-label" style="margin:12px 0 0;color:var(--muted)">Hashing: the text above</p>
     <table class="hash-table" id="out"></table>
@@ -164,7 +164,7 @@
   <section class="tool-section">
     <h2>Checksums: how downloads prove they are genuine</h2>
     <p>Every serious software download page shows a long string of hex characters next to the file — its SHA-256 hash. Feed the file you downloaded into a hash tool and compare: identical string, and the file is bit-for-bit the one the publisher released; a single changed byte anywhere produces a completely different hash. It is the simplest integrity check in computing, used for operating systems, installers, firmware and backups.</p>
-    <p>The four algorithms here cover the common cases: MD5 and SHA-1 still appear on older download pages (fine for spotting corruption, not for proving authenticity), while SHA-256 and SHA-512 are the modern standards. Everything runs in your browser using its built-in cryptography for the SHA family, so even a private file can be hashed safely — it never leaves your device.</p>
+    <p>The four algorithms here cover the common cases: MD5 and SHA-1 still appear on older download pages (fine for spotting corruption, not for proving authenticity), while SHA-256 and SHA-512 are the modern standards. Everything runs in your browser using its built-in cryptography for the SHA family, so even a private file can be hashed safely — it is processed locally in your browser.</p>
       <p>Visitors often continue with <a href="base64.html">Base64 Encoder/Decoder</a>, which encodes and decodes Base64 text, or <a href="uuid-generator.html">UUID Generator</a>, which generates random UUIDs in bulk.</p>
   </section>
   <section class="tool-section">

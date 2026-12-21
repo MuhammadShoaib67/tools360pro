@@ -106,7 +106,7 @@
   "name": "Is my image uploaded anywhere?",
   "acceptedAnswer": {
    "@type": "Answer",
-   "text": "No. The scan runs entirely in your browser. Your image is drawn onto a canvas and decoded locally — it is never sent to a server, stored, or shared."
+   "text": "No. The scan runs entirely in your browser. Your image is drawn onto a canvas and decoded locally — it is processed locally in your browser, stored, or shared."
   }
  },
  {
@@ -201,9 +201,9 @@
 <main class="container tool-page">
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../generators/">Generators</a> <span class="sep">›</span> <span aria-current="page">QR Code Scanner</span></nav>
   <h1>QR Code Scanner</h1>
-  <p class="lede">Got a QR code in a screenshot, a photo or a downloaded image? Upload it here and this scanner reads the link, text or contact details hidden inside it. It works on any image file, runs entirely in your browser, and your image is never uploaded to a server.</p>
+  <p class="lede">Got a QR code in a screenshot, a photo or a downloaded image? Upload it here and this scanner reads the link, text or contact details hidden inside it. It works on any image file, runs entirely in your browser, and your image is processed locally in your browser.</p>
   <p class="page-updated">Last updated: 15 December 2026</p>
-<p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your inputs never leave this device</p>
+<p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
   <section class="tool-section">
     <h2>How do I scan a QR code from an image?</h2>
     <p>Upload a screenshot, photo or downloaded image containing a QR code: this free online QR code scanner reads it in your browser and shows the link, text, Wi-Fi details or contact inside, with buttons to copy the text or open the link. No camera is needed — the code comes from an image file you already have.</p>
@@ -250,7 +250,7 @@
   </section>
   <section class="tool-section">
     <h2>How QR code scanning works in your browser</h2>
-    <p>A QR code is a grid of black and white squares that encodes text. This scanner draws your image onto a canvas, reads the pixels, and hands them to a decoder library called jsQR, which finds the three square markers in the corners of the code, works out the grid, and reads the data — all in JavaScript, on your device. Nothing is uploaded: the image never leaves the page.</p>
+    <p>A QR code is a grid of black and white squares that encodes text. This scanner draws your image onto a canvas, reads the pixels, and hands them to a decoder library called jsQR, which finds the three square markers in the corners of the code, works out the grid, and reads the data — all in JavaScript, on your device. Processing happens locally in your browser: the image never leaves the page.</p>
     <p>The decoder handles the most common QR code contents: web links, plain text, email addresses, phone numbers, Wi-Fi network details, and contact cards. If the decoded text is a web address, an Open link button appears so you can visit it directly. If it is anything else, you can copy the text with one click.</p>
   </section>
   <section class="tool-section">
@@ -266,7 +266,7 @@
   <section class="tool-section">
     <h2>Screenshot, photo or download: scan a QR code without a camera</h2>
     <p>Scan QR code from image is the whole job here: drop in a screenshot of a code on your screen, a photo of a code on a poster, or an image you downloaded, and the jsQR decoder reads it on your device — PNG, JPG, WebP or any common image format. The result appears at once, with Copy text and Open link buttons, so a link opens in one tap and a Wi-Fi code shows its details.</p>
-    <p>One honest limit: camera scanning is not included. If your code is on paper, take a photo of it first, then upload the photo — the scanner reads the photo exactly as it reads a screenshot. Because decoding happens in your browser, the image is never uploaded, and nothing about the code leaves your device.</p>
+    <p>One honest limit: camera scanning is not included. If your code is on paper, take a photo of it first, then upload the photo — the scanner reads the photo exactly as it reads a screenshot. Because decoding happens in your browser, the image is processed locally, and nothing about the code leaves your device.</p>
   </section>
   
 <section class="tool-section">
@@ -278,7 +278,7 @@
   <h2>Scan a QR code from an image in four steps</h2>
   <ol class="steps">
     <li><strong>Get the code into an image file.</strong> If the code is on a screen, take a screenshot. If it is on paper, take a photo. If someone sent it to you, save the picture to your device.</li>
-    <li><strong>Upload the image.</strong> Open the <a href="qr-code-scanner.html">QR Code Scanner</a> and choose the image file. The scan starts automatically and runs entirely in your browser — the image is never uploaded.</li>
+    <li><strong>Upload the image.</strong> Open the <a href="qr-code-scanner.html">QR Code Scanner</a> and choose the image file. The scan starts automatically and runs entirely in your browser — the image is processed locally.</li>
     <li><strong>Read the decoded content.</strong> If a QR code is found, its content appears below the preview: a link, some text, a Wi-Fi password, or contact details.</li>
     <li><strong>Copy it or open the link.</strong> Click Copy text to copy the decoded content, or Open link if the code contains a web address — after checking that the address is the site you expect.</li>
   </ol>
@@ -293,11 +293,11 @@
 <section class="tool-section">
   <h2>Other ways to scan a QR code</h2>
   <p>On a phone, the camera app is the fastest option for printed codes: point it at the code and a link appears. Google Lens and similar tools can also read codes from photos already on the phone. On a desktop, browser extensions exist, but they need installing and often ask for broad permissions.</p>
-  <p>For a one-off scan of an image, a browser scanner is the simplest route — no app, no install, no permissions, and the image never leaves your device. That last point matters for codes that might contain private information, like a Wi-Fi password or a personal link.</p>
+  <p>For a one-off scan of an image, a browser scanner is the simplest route — no app, no install, no permissions, and the image is processed locally in your browser. That last point matters for codes that might contain private information, like a Wi-Fi password or a personal link.</p>
 </section>
 <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
-    <details><summary>Is my image uploaded anywhere?</summary><p>No. The scan runs entirely in your browser. Your image is drawn onto a canvas and decoded locally — it is never sent to a server, stored, or shared.</p></details>
+    <details><summary>Is my image uploaded anywhere?</summary><p>No. The scan runs entirely in your browser. Your image is drawn onto a canvas and decoded locally — it is processed locally in your browser, stored, or shared.</p></details>
     <details><summary>Can I scan a QR code with my camera?</summary><p>Not with this tool — it reads QR codes from image files you upload. If your code is on paper or a screen, take a photo or screenshot of it first, then upload that image here.</p></details>
     <details><summary>What if the scanner finds no QR code?</summary><p>The image may be too blurry, too small, tilted, or partly covered. Crop it so the code is large and centred, straighten it, and try again. Very damaged codes, especially with a missing corner marker, cannot be read.</p></details>
     <details><summary>What kinds of content can a QR code hold?</summary><p>Web links, plain text, email addresses, phone numbers, Wi-Fi network details and contact cards are the most common. This scanner shows you the decoded text either way, so you can read it before deciding what to do with it.</p></details>

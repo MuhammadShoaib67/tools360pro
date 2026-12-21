@@ -138,7 +138,7 @@
      "name": "Are my images uploaded to a server?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. The GIF is encoded on a canvas in your browser. Nothing leaves your device, and nothing is stored or sent anywhere. That matters when the frames are personal photos — with an upload-based maker you would be trusting a stranger's server with them."
+      "text": "No. The GIF is encoded on a canvas in your browser. Nothing leaves your device, and the tool stores no copy. That matters when the frames are personal photos — with an upload-based maker you would be trusting a stranger's server with them."
      }
     }
    ]
@@ -190,7 +190,7 @@
 <section class="tool-section">
   <h2>Make a GIF from images in four steps</h2>
   <ol class="steps">
-    <li><strong>Drop two or more images onto the maker.</strong> Use the <a href="../tools/gif-maker.html">GIF Maker</a> — it takes JPG, PNG, WebP, GIF, BMP, AVIF and SVG frames, and each one becomes one frame of the animation. Everything is encoded in your browser, so your photos never leave your device.</li>
+    <li><strong>Drop two or more images onto the maker.</strong> Use the <a href="../tools/gif-maker.html">GIF Maker</a> — it takes JPG, PNG, WebP, GIF, BMP, AVIF and SVG frames, and each one becomes one frame of the animation. Everything is encoded in your browser, so your photos are processed locally in your browser.</li>
     <li><strong>Drag the frames into playback order.</strong> The frames play from top to bottom, so the top frame plays first. A before-and-after needs exactly two frames in the right order; a short slideshow needs them in the order the story runs.</li>
     <li><strong>Set the frame delay, the width and the looping.</strong> The delay is 500 ms per frame by default, which suits a small slideshow. The output width is 480 px by default, and 800 px at most. Choose whether the GIF loops forever or plays once.</li>
     <li><strong>Press Create GIF, watch the preview, then download.</strong> Your originals stay untouched. If the motion feels wrong, change the delay and encode again — it takes seconds.</li>
@@ -243,7 +243,7 @@
 <details><summary>Can I make a GIF from a video?</summary><p>Not with this tool — it builds GIFs from still images only. A video has to be turned into still frames first, for example by saving screenshots at the moments you want, and those frames can then be used as the GIF's images. If you only need a few seconds of motion, a dozen well-chosen frames is usually enough.</p></details>
 <details><summary>Why do transparent areas turn white in my GIF?</summary><p>Every frame is drawn onto a white background before encoding, so transparent parts of PNG or WebP images become white. That keeps the GIF small and playable in every app. If a frame has a transparent background and you want it to blend with a dark page, flatten it onto a dark background in an image editor first.</p></details>
 <details><summary>How do I keep the GIF file small?</summary><p>Two things matter most: fewer frames and a smaller width. A GIF stores every frame as a full picture, so 10 frames is much lighter than 50 frames doing the same job, and a longer delay does not shrink the file at all. Keep the width at the 480-pixel default for chats and social posts, and drop middle frames that add little motion. If the result is still too big, lower the width to 320 pixels or remove a few frames and encode again.</p></details>
-<details><summary>Are my images uploaded to a server?</summary><p>No. The GIF is encoded on a canvas in your browser. Nothing leaves your device, and nothing is stored or sent anywhere. That matters when the frames are personal photos — with an upload-based maker you would be trusting a stranger's server with them.</p></details>
+<details><summary>Are my images uploaded to a server?</summary><p>No. The GIF is encoded on a canvas in your browser. Nothing leaves your device, and the tool stores no copy. That matters when the frames are personal photos — with an upload-based maker you would be trusting a stranger's server with them.</p></details>
 </section>
 
 </main>

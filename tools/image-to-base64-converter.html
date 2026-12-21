@@ -106,7 +106,7 @@
   "name": "Are my images uploaded to a server?",
   "acceptedAnswer": {
    "@type": "Answer",
-   "text": "No. The conversion runs in your browser with the FileReader API. Your images never leave your device."
+   "text": "No. The conversion runs in your browser with the FileReader API. Your images are processed locally in your browser."
   }
  },
  {
@@ -209,9 +209,9 @@
 <main class="container tool-page">
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../image-tools/">Image Tools</a> <span class="sep">›</span> <span aria-current="page">Image to Base64 Converter</span></nav>
   <h1>Image to Base64 Converter</h1>
-  <p class="lede">Turn an image into Base64 text you can paste straight into HTML, CSS or JSON. Get the full data URI or just the Base64 string, copy it with one click, or download it as a text file — your image never leaves your device.</p>
+  <p class="lede">Turn an image into Base64 text you can paste straight into HTML, CSS or JSON. Get the full data URI or just the Base64 string, copy it with one click, or download it as a text file — your image is processed locally in your browser.</p>
   <p class="page-updated">Last updated: 21 December 2026</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your files never leave this device</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
   <section class="tool-section">
     <h2>How do I convert an image to Base64?</h2>
     <p>Drop an image here: this free online image to Base64 converter turns it into Base64 text in your browser — a full data URI, or Base64 only, your choice. Copy the result to the clipboard or download it as a .txt file, with nothing uploaded.</p>
@@ -315,7 +315,7 @@
   <section class="tool-section">
   <h2>How to convert an image to Base64</h2>
   <ol class="steps">
-    <li><strong>In your browser — fastest.</strong> Use the <a href="../tools/image-to-base64-converter.html">Image to Base64 Converter</a>: drop the image in and copy the data URI or the raw Base64 string. Nothing is uploaded, and you can download the text as a .txt file.</li>
+    <li><strong>In your browser — fastest.</strong> Use the <a href="../tools/image-to-base64-converter.html">Image to Base64 Converter</a>: drop the image in and copy the data URI or the raw Base64 string. Processing happens locally in your browser, and you can download the text as a .txt file.</li>
     <li><strong>From the command line.</strong> On a Mac or Linux, run <code>base64 -i image.png -o image.txt</code>. On Windows, run <code>certutil -encode image.png image.txt</code> — certutil adds header and footer lines you need to delete, and its output is wrapped, so strip the line breaks if you need a single string.</li>
     <li><strong>In Python.</strong> Three lines do it: <code>import base64</code>, read the file as bytes, then <code>base64.b64encode(data).decode()</code>. Add the <code>data:image/png;base64,</code> prefix yourself if you need a data URI.</li>
     <li><strong>Paste it where it belongs.</strong> For HTML, put the data URI in <code>&lt;img src="..."&gt;</code>; for CSS, in <code>url("...")</code>; for JSON, as a string value. Test the page after pasting — a truncated string shows as a broken image with no error message.</li>
@@ -328,7 +328,7 @@
 </section>
   <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
-    <details><summary>Are my images uploaded to a server?</summary><p>No. The conversion runs in your browser with the FileReader API. Your images never leave your device.</p></details>
+    <details><summary>Are my images uploaded to a server?</summary><p>No. The conversion runs in your browser with the FileReader API. Your images are processed locally in your browser.</p></details>
     <details><summary>Why is the Base64 text larger than my image?</summary><p>Base64 represents every 3 bytes of image data as 4 text characters, so the output is about 33% larger than the original file. That is inherent to the encoding, not a flaw in this tool.</p></details>
     <details><summary>What is the difference between a data URI and raw Base64?</summary><p>A data URI is the full string starting with data:image/png;base64, — it tells the browser the format, so it works directly in HTML and CSS. Raw Base64 is only the encoded characters, which is what APIs and JSON usually expect.</p></details>
     <details><summary>Can I convert a large image?</summary><p>Yes, but the output is very long — a 1 MB image becomes about 1.4 million characters. Browsers handle it, but pasting that much text is unwieldy. Compress the image first if you plan to embed it.</p></details>

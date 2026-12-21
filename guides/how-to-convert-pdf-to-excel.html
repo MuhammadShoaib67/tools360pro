@@ -130,7 +130,7 @@
      "name": "Is it safe to convert a PDF with bank details online?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "It depends on where the file goes. Our PDF to Excel tool runs entirely in your browser — the file is never uploaded, so your bank statement never leaves your device. Many other online converters do upload your file to their server, so before you use one, check whether it says so and whether it deletes the file afterwards. As a rule, never upload statements, invoices or anything with account numbers to a converter you have not checked."
+      "text": "It depends on where the file goes. Our PDF to Excel tool runs entirely in your browser — the file is processed locally, so your bank statement is processed locally in your browser. Many other online converters do upload your file to their server, so before you use one, check whether it says so and whether it deletes the file afterwards. As a rule, never upload statements, invoices or anything with account numbers to a converter you have not checked."
      }
     }
    ]
@@ -188,7 +188,7 @@
   <h2>Convert a PDF table to Excel in four steps</h2>
   <ol class="steps">
     <li><strong>Confirm the PDF has a text layer.</strong> Do the selection test above. If you can copy the table text, you are good to go.</li>
-    <li><strong>Drop the PDF into the converter.</strong> Use the <a href="../tools/pdf-to-excel.html">PDF to Excel Converter</a> — it reads the PDF's text layer and detects the tables, entirely in your browser. Nothing is uploaded, which matters when the file is a bank statement or an invoice list.</li>
+    <li><strong>Drop the PDF into the converter.</strong> Use the <a href="../tools/pdf-to-excel.html">PDF to Excel Converter</a> — it reads the PDF's text layer and detects the tables, entirely in your browser. Processing happens locally in your browser, which matters when the file is a bank statement or an invoice list.</li>
     <li><strong>Fix the cells in the preview editor.</strong> Every detected table opens for editing before you download. Check that numbers landed in the right columns, merge or split cells where the detector guessed wrong, and fix any value that wrapped onto two lines. The download contains exactly what you see in the preview.</li>
     <li><strong>Download the .xlsx file and check the totals.</strong> Each table becomes its own sheet. Before you trust the spreadsheet, add up one column and compare it with the total printed on the PDF — if they match, the conversion is sound.</li>
   </ol>
@@ -235,7 +235,7 @@
 <details><summary>Can I convert a scanned PDF to Excel?</summary><p>Not with this tool. A scanned PDF is a photograph of a table: it has no text layer, so there are no characters for a converter to read. Converting a scan needs OCR (optical character recognition), which reads the letters out of the image first. Our PDF to Excel tool does not do OCR, and any tool that claims to convert scans without it is not being honest. The fastest fix is usually to ask whoever sent the PDF for the original spreadsheet or CSV file.</p></details>
 <details><summary>Will the formatting stay the same in Excel?</summary><p>No — and that is normal. A PDF-to-Excel converter recovers the data (the values and their rows and columns), not the look. Colours, fonts, borders and logos from the PDF do not carry over, and each table becomes its own sheet in the .xlsx file. You get a clean, working spreadsheet and re-apply formatting in Excel, which takes a few minutes but gives you a file you can actually sort, filter and calculate with.</p></details>
 <details><summary>Why are some numbers stored as text after conversion?</summary><p>Because the PDF stores them as characters, and anything that is not a plain digit — a currency symbol, a thousands separator, a space, a trailing minus sign, a footnote marker — makes Excel treat the cell as text. In Excel, select the column and use Data &gt; Text to Columns, or the VALUE function in a helper column, to turn them back into real numbers. Always check the column totals against the PDF before you trust the spreadsheet.</p></details>
-<details><summary>Is it safe to convert a PDF with bank details online?</summary><p>It depends on where the file goes. Our PDF to Excel tool runs entirely in your browser — the file is never uploaded, so your bank statement never leaves your device. Many other online converters do upload your file to their server, so before you use one, check whether it says so and whether it deletes the file afterwards. As a rule, never upload statements, invoices or anything with account numbers to a converter you have not checked.</p></details>
+<details><summary>Is it safe to convert a PDF with bank details online?</summary><p>It depends on where the file goes. Our PDF to Excel tool runs entirely in your browser — the file is processed locally, so your bank statement is processed locally in your browser. Many other online converters do upload your file to their server, so before you use one, check whether it says so and whether it deletes the file afterwards. As a rule, never upload statements, invoices or anything with account numbers to a converter you have not checked.</p></details>
 </section>
 
 </main>

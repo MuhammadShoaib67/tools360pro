@@ -106,7 +106,7 @@
      "name": "Is my image uploaded to a server when I upscale it?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. The AI model runs entirely in your browser, on your own device. Your image is never uploaded anywhere, which is why this tool is safe for private pictures — and there is no queue, no watermark and no sign-up."
+      "text": "No. The AI model runs entirely in your browser, on your own device. Your image is processed locally in your browser, which is why this tool is safe for private pictures — and there is no queue, no watermark and no sign-up."
      }
     },
     {
@@ -180,7 +180,7 @@
   <p>Ordinary resizing uses interpolation: it averages nearby pixels to guess what the new ones in between should be. The result is a bigger picture, but a softer one — edges smear, textures wash out, and text goes fuzzy, because no new information was ever added. An AI upscaler works differently. It runs a neural network — <a href="https://arxiv.org/abs/1809.00219" target="_blank" rel="noopener">ours uses the well-known ESRGAN model</a> — trained on millions of photos, which has learned what edges, textures, hair, fabric and text usually look like. As it enlarges your image, it rebuilds plausible fine detail instead of only stretching what is there. The result is a bigger picture that stays recognisably sharp, because the detail was predicted, not averaged.</p>
   <h3>What 2x and 4x mean in real pixels</h3>
   <p>The numbers describe each side of the image, not the total size. 2x doubles the width and the height, so <a href="https://en.wikipedia.org/wiki/4K_resolution" target="_blank" rel="noopener">a 1920x1080 photo becomes 3840x2160 — full 4K resolution</a> — and the total number of pixels quadruples. 4x quadruples each side, so the same photo would become 7680x4320, with sixteen times the pixels of the original. That is also why the file gets much bigger: more pixels means more data, and a 4x result saved as PNG can be many megabytes. The practical point is simple — pick the scale that matches where the image is going, not the biggest number available, because a bigger file is only useful if something actually needs those pixels.</p>
-  <p>Because the whole job happens in your browser tab, the file is never uploaded to any server. That matters for private pictures — an old family photo, a product shot before a listing goes live — because the image never leaves your device at any point in the process, and there is no queue, no watermark and no sign-up.</p>
+  <p>Because the whole job happens in your browser tab, the file is processed locally to any server. That matters for private pictures — an old family photo, a product shot before a listing goes live — because the image is processed locally in your browser at any point in the process, and there is no queue, no watermark and no sign-up.</p>
 </section>
 
 <section class="tool-section">
@@ -234,7 +234,7 @@
 
 <section class="tool-section faq">
   <h2>Questions people ask</h2>
-<details><summary>Is my image uploaded to a server when I upscale it?</summary><p>No. The AI model runs entirely in your browser, on your own device. Your image is never uploaded anywhere, which is why this tool is safe for private pictures — and there is no queue, no watermark and no sign-up.</p></details>
+<details><summary>Is my image uploaded to a server when I upscale it?</summary><p>No. The AI model runs entirely in your browser, on your own device. Your image is processed locally in your browser, which is why this tool is safe for private pictures — and there is no queue, no watermark and no sign-up.</p></details>
 <details><summary>Will upscaling make a blurry photo sharp?</summary><p>It will make it sharper, but it cannot work miracles. The AI rebuilds plausible detail as it enlarges, so a slightly soft or small photo improves a lot. A severely blurred or tiny photo will improve, but it will not become perfect — the camera never captured the missing detail.</p></details>
 <details><summary>Should I pick 2x or 4x?</summary><p>Choose 2x for most jobs: it doubles the width and height, so a 1920x1080 photo becomes 3840x2160, full 4K resolution, and it runs noticeably faster. Choose 4x only for genuinely small sources — an old thumbnail, a low-resolution marketplace photo, a small screenshot — because it runs the AI twice and takes much longer, especially on a phone.</p></details>
 <details><summary>How large an image can I upscale, and which formats work?</summary><p>You can open JPG, PNG and WebP images, and download the result as PNG for the best quality or JPG for a smaller file. There is no fixed size limit, but images up to about 2000x2000 pixels work best — very large photos are processed in patches and take a while, and low-memory phones may struggle.</p></details>

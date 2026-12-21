@@ -137,7 +137,7 @@
   "name": "Is my stylesheet uploaded anywhere?",
   "acceptedAnswer": {
    "@type": "Answer",
-   "text": "No. This tool runs entirely in your browser using JavaScript. Your code is never uploaded, stored or sent anywhere — everything stays on this device."
+   "text": "No. This tool runs entirely in your browser using JavaScript. Your code is processed locally in your browser — everything stays on this device."
   }
  },
  {
@@ -201,7 +201,7 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../developer-tools/">Developer Tools</a> <span class="sep">›</span> <span aria-current="page">CSS Minifier</span></nav>
   <h1>CSS Minifier</h1>
   <p class="lede">Paste a stylesheet and get a minified version in one click — comments and unneeded whitespace removed, strings left untouched. See exactly how many bytes you saved, then copy or download the result.</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your code and data never leave this device</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
   <section class="tool-section">
     <h2>How do I minify CSS online for free?</h2>
     <p>Paste your stylesheet here: this free online CSS minifier strips comments and unneeded whitespace, drops the last semicolon of each rule, and shows the before and after sizes so you can see exactly how much smaller the file got. Quoted strings, calc() spacing and media queries are protected, so the minified CSS means exactly what the original meant.</p>
@@ -280,7 +280,7 @@
     <details><summary>Does this tool change my selectors or values?</summary><p>No. It never renames classes, reorders rules, merges selectors or shortens colour values. It only removes comments, whitespace and the final semicolon before a closing brace.</p></details>
     <details><summary>How is minifying different from gzip compression?</summary><p>Minifying shrinks the file itself by removing characters. Gzip compresses the file while it travels from the server to the browser. They work together: a minified file compresses even smaller, so production sites use both.</p></details>
     <details><summary>Can I minify CSS that uses variables and calc?</summary><p>Yes. Custom properties, var references and calc expressions are left intact, including the spaces inside calc that the syntax requires.</p></details>
-    <details><summary>Is my stylesheet uploaded anywhere?</summary><p>No. This tool runs entirely in your browser using JavaScript. Your code is never uploaded, stored or sent anywhere — everything stays on this device.</p></details>
+    <details><summary>Is my stylesheet uploaded anywhere?</summary><p>No. This tool runs entirely in your browser using JavaScript. Your code is processed locally in your browser — everything stays on this device.</p></details>
     <details><summary>How much smaller will my CSS get?</summary><p>A typical hand-written stylesheet shrinks by 20 to 40 percent when minified, depending on how generously it was commented and spaced. The tool shows the exact before and after sizes for your file, so you see the real saving, not a guess.</p></details>
     <details><summary>Can I minify more than one stylesheet at once?</summary><p>One at a time: paste a stylesheet, copy the minified result, then paste the next. Each run shows its own before and after sizes, so you can track the saving file by file.</p></details>
     <details><summary>Can I get my original CSS back after minifying?</summary><p>No — minifying is one-way: the comments and formatting are removed, not hidden. Keep the original file for editing and minify a copy for production, so you always have a readable version to work from.</p></details>

@@ -137,7 +137,7 @@
      "name": "Is my amount uploaded or stored?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Your amount is never sent anywhere — it is only used in calculations on this page. Only the public exchange-rate data is downloaded, and a copy of the rates (not your inputs) is cached in your browser for offline use."
+      "text": "Your amount is processed locally in your browser — it is only used in calculations on this page. Only the public exchange-rate data is downloaded, and a copy of the rates (not your inputs) is cached in your browser for offline use."
      }
     },
     {
@@ -201,7 +201,7 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../converters/">Converters</a> <span class="sep">›</span> <span aria-current="page">Currency Converter</span></nav>
   <h1>Currency Converter</h1>
   <p class="lede">Convert between world currencies with live exchange rates — USD to PKR, euros to dollars, pounds to dollars and more. Rates come from ExchangeRate-API, and the converter runs in your browser with no sign-up.</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — nothing is uploaded</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — live rates are fetched, amounts convert locally</p>
   <section class="tool-section">
     <h2>How do I convert one currency to another?</h2>
     <p>To convert one currency to another, pick the two currencies and enter the amount: this free online currency converter with live exchange rates shows the converted value instantly, using rates from ExchangeRate-API. USD to PKR, euros to dollars, pounds to dollars — any pair of world currencies, with no sign-up.</p>
@@ -274,7 +274,7 @@
     <details><summary>Why might the rate I get at a bank or money changer differ?</summary><p>This converter uses mid-market style reference rates. Banks, card networks and money changers add their own margins and fees, so the amount you actually receive or pay will usually differ slightly.</p></details>
     <details><summary>What happens if I am offline?</summary><p>The last successfully fetched rates are saved in your browser. If a new fetch fails and saved rates exist, the converter keeps working with those cached rates and tells you when they were saved.</p></details>
     <details><summary>How is a conversion between two non-USD currencies calculated?</summary><p>Both rates are quoted against the US dollar, so the tool divides your amount by the “from” rate and multiplies by the “to” rate: amount ÷ rate(from) × rate(to).</p></details>
-    <details><summary>Is my amount uploaded or stored?</summary><p>Your amount is never sent anywhere — it is only used in calculations on this page. Only the public exchange-rate data is downloaded, and a copy of the rates (not your inputs) is cached in your browser for offline use.</p></details>
+    <details><summary>Is my amount uploaded or stored?</summary><p>Your amount is processed locally in your browser — it is only used in calculations on this page. Only the public exchange-rate data is downloaded, and a copy of the rates (not your inputs) is cached in your browser for offline use.</p></details>
     <details><summary>How do I convert USD to PKR?</summary><p>Select USD as the 'from' currency and PKR as the 'to' currency, enter the amount, and the converter shows the result at the live exchange rate from ExchangeRate-API. The rate updates each time you convert, so it reflects the current market rate.</p></details>
     <details><summary>How do I convert euros to dollars?</summary><p>Pick EUR as the 'from' currency and USD as the 'to' currency, enter the amount in euros, and the result appears at the live rate. Swap the pair to convert dollars back to euros.</p></details>
     <details><summary>How often do the exchange rates update?</summary><p>The rates are fetched live from ExchangeRate-API every time you convert, so each conversion uses a fresh rate. Exchange rates move through the day, so converting again later may give a slightly different result.</p></details>

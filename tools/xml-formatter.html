@@ -137,7 +137,7 @@
   "name": "Is my XML uploaded anywhere?",
   "acceptedAnswer": {
    "@type": "Answer",
-   "text": "No. This tool runs entirely in your browser using JavaScript. Your data is never uploaded, stored or sent anywhere — everything stays on this device."
+   "text": "No. This tool runs entirely in your browser using JavaScript. Your data is processed locally in your browser — everything stays on this device."
   }
  },
  {
@@ -201,10 +201,10 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../developer-tools/">Developer Tools</a> <span class="sep">›</span> <span aria-current="page">XML Formatter &amp; Validator</span></nav>
   <h1>XML Formatter &amp; Validator</h1>
   <p class="lede">Paste XML and get clean, indented markup back — and a straight answer about whether it is valid. Invalid documents get the parser error shown plainly instead of a silent bad result.</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your code and data never leave this device</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
   <section class="tool-section">
     <h2>How do I format XML online for free?</h2>
-    <p>Paste your XML here: this free online XML formatter adds clean indentation with 2 or 4 spaces, and checks the document is well-formed in the same pass — if something is wrong, the error message names the problem and the line. Comments, CDATA sections and the XML declaration are kept, and nothing is uploaded.</p>
+    <p>Paste your XML here: this free online XML formatter adds clean indentation with 2 or 4 spaces, and checks the document is well-formed in the same pass — if something is wrong, the error message names the problem and the line. Comments, CDATA sections and the XML declaration are kept, and processing happens locally in your browser.</p>
   </section>
   <section class="workspace card">
     <div class="options-bar">
@@ -286,7 +286,7 @@
     <details><summary>Why does my XML fail with a parser error?</summary><p>The usual causes are an unclosed tag, mismatched tag case, an unescaped ampersand or angle bracket in text, or more than one root element. The error message names the problem and usually the line, so fix that spot and try again.</p></details>
     <details><summary>Are comments and CDATA sections kept?</summary><p>Yes. Comments are preserved in place, CDATA sections are kept intact, and the XML declaration at the top of the file is carried over to the formatted output.</p></details>
     <details><summary>Does it check against a schema or DTD?</summary><p>No. This tool checks that the document is well-formed XML, not that it matches a particular schema, DTD or expected structure. Schema validation needs a dedicated validator.</p></details>
-    <details><summary>Is my XML uploaded anywhere?</summary><p>No. This tool runs entirely in your browser using JavaScript. Your data is never uploaded, stored or sent anywhere — everything stays on this device.</p></details>
+    <details><summary>Is my XML uploaded anywhere?</summary><p>No. This tool runs entirely in your browser using JavaScript. Your data is processed locally in your browser — everything stays on this device.</p></details>
     <details><summary>What is the difference between well-formed and valid XML?</summary><p>Well-formed XML is correctly structured: every opening tag has a matching closing tag, elements nest properly, and there is one root element. Valid XML goes further — it also follows the rules of a schema or DTD. This tool checks well-formedness; checking against a schema needs a dedicated validator.</p></details>
     <details><summary>Can I format XML with 2-space or 4-space indent?</summary><p>Yes — choose 2 or 4 spaces. Two spaces keeps deeply nested documents compact, while 4 spaces makes the structure easier to scan. Pick the one your project already uses so the formatted XML matches the rest of your files.</p></details>
     <details><summary>Does the formatter keep the XML declaration?</summary><p>Yes — the declaration at the top of the document is carried through formatting unchanged, along with comments and CDATA sections. The formatted document is the same document, just indented.</p></details>

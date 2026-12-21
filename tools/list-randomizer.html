@@ -137,7 +137,7 @@
      "name": "Is my list uploaded anywhere?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Your list is shuffled and picked entirely in your browser. Nothing is uploaded, logged or stored — the list disappears when you leave the page."
+      "text": "No. Your list is shuffled and picked entirely in your browser. Processing happens locally in your browser, logged or stored — the list disappears when you leave the page."
      }
     },
     {
@@ -201,10 +201,10 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../generators/">Generators</a> <span class="sep">›</span> <span aria-current="page">List Randomizer</span></nav>
   <h1>List Randomizer</h1>
   <p class="lede">Shuffle any list or pick random winners fairly with secure browser randomness. Paste one item per line, shuffle the whole list or draw a single winner — free, with no sign-up and nothing uploaded.</p>
-  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — nothing is uploaded</p>
+  <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — processed locally on your device</p>
   <section class="tool-section">
     <h2>What does a list randomizer do?</h2>
-    <p>A list randomizer takes the items you paste — one per line — and shuffles them into a new random order, or picks random winners from them. This free online list randomizer does both, using your browser's cryptographic randomness, so every shuffle is genuinely fair. Nothing is uploaded: your list never leaves your device.</p>
+    <p>A list randomizer takes the items you paste — one per line — and shuffles them into a new random order, or picks random winners from them. This free online list randomizer does both, using your browser's cryptographic randomness, so every shuffle is genuinely fair. Processing happens locally in your browser: your list is processed locally in your browser.</p>
   </section>
   <section class="workspace card">
     <div class="field">
@@ -249,7 +249,7 @@
   <section class="tool-section">
     <h2>Fair picks, without the arguments</h2>
     <p>A list randomizer shuffles any list — names, teams, tasks, giveaway entries — using secure browser randomness, so every item has a genuinely equal chance of landing on top. Paste one item per line, shuffle the whole list, or pick a single random winner.</p>
-    <p>It is the same idea as drawing names from a hat, minus the hat and the suspicion. No sign-up, no upload: your list never leaves your browser.</p>
+    <p>It is the same idea as drawing names from a hat, minus the hat and the suspicion. No sign-up, runs in your browser: your list is processed locally in your browser.</p>
   </section>
   <section class="tool-section">
     <h2>Why this shuffle is fair</h2>
@@ -259,7 +259,7 @@
   <section class="tool-section">
     <h2>Good draws start with a clean list</h2>
     <p>The tool reads one item per line and ignores blank lines, so pasting from a spreadsheet or a chat message usually works as-is. Duplicates, however, are kept as separate entries: if the same name appears on two lines, it counts twice and could win as either entry. That is sometimes exactly what you want — extra entries as extra chances — but for a one-person-one-entry draw, remove duplicate lines first. The live item count above the buttons shows how many entries the tool sees, which is the number that matters.</p>
-    <p>Once you have a result, copy it exactly as shown or download it as a .txt file for your records. The numbering toggle adds line numbers like “1. item” to the output, which is handy for announcing a running order or a ranked draw — turn it off first if you want plain items only. Nothing is uploaded or saved: the list lives only in this tab, and leaving the page clears it. For anything that needs a paper trail, download the result before you go.</p>
+    <p>Once you have a result, copy it exactly as shown or download it as a .txt file for your records. The numbering toggle adds line numbers like “1. item” to the output, which is handy for announcing a running order or a ranked draw — turn it off first if you want plain items only. Processing happens locally in your browser or saved: the list lives only in this tab, and leaving the page clears it. For anything that needs a paper trail, download the result before you go.</p>
   </section>
   <section class="tool-section">
     <h2>Shuffling a list vs picking winners</h2>
@@ -272,7 +272,7 @@
     <details><summary>Can the same item win twice when I pick winners?</summary><p>No. Winners are picked without replacement: the list is shuffled and the first N items are taken, so each entry can only be picked once in a single draw.</p></details>
     <details><summary>What happens to duplicate lines and blank lines?</summary><p>Blank lines are ignored. Duplicates are kept as separate entries — if the same name appears on two lines, it counts as two entries and could appear twice in a shuffled list or win as either entry. Remove duplicate lines first if you want each item to count only once.</p></details>
     <details><summary>What does Copy copy — with or without the numbers?</summary><p>Copy copies exactly what is displayed in the result box, including the line numbers when numbering is switched on. Turn numbering off before copying if you want the plain items only.</p></details>
-    <details><summary>Is my list uploaded anywhere?</summary><p>No. Your list is shuffled and picked entirely in your browser. Nothing is uploaded, logged or stored — the list disappears when you leave the page.</p></details>
+    <details><summary>Is my list uploaded anywhere?</summary><p>No. Your list is shuffled and picked entirely in your browser. Processing happens locally in your browser, logged or stored — the list disappears when you leave the page.</p></details>
     <details><summary>How do I shuffle names for a giveaway?</summary><p>Paste the names one per line, then use Shuffle to randomise the whole list or Pick winners to draw one or more names. Every name has an equal chance, and the same name cannot be drawn twice in one pick. Copy or download the result to keep a record of the draw.</p></details>
     <details><summary>Is the shuffle really random?</summary><p>Yes. The shuffle uses your browser's cryptographic randomness (crypto.getRandomValues), not the weaker Math.random that many simple tools rely on. Every ordering of your list is equally likely, and the shuffle runs entirely on your device.</p></details>
     <details><summary>Can I pick more than one winner?</summary><p>Yes — choose how many winners to draw and the picker draws that many different names, without replacement, so no name wins twice. If you need the full randomised order instead, use Shuffle and take names from the top of the shuffled list.</p></details>
