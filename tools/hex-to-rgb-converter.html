@@ -59,6 +59,7 @@
    "applicationCategory": "UtilitiesApplication",
    "operatingSystem": "Any",
    "browserRequirements": "Requires a modern web browser with JavaScript enabled",
+   "dateModified": "2026-12-21",
    "author": {"@id": "https://tools360pro.com/#author"},
    "offers": {
     "@type": "Offer",
@@ -204,6 +205,7 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../developer-tools/">Developer Tools</a> <span class="sep">›</span> <span aria-current="page">HEX to RGB Converter</span></nav>
   <h1>HEX to RGB Converter</h1>
   <p class="lede">Convert colours between HEX, RGB and HSL instantly: type a hex code, adjust the RGB sliders, or pick a colour, and see all three formats with a live preview swatch.</p>
+  <p class="page-updated">Last updated: 21 December 2026</p>
   <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your code and data never leave this device</p>
   <section class="tool-section">
     <h2>How do I convert HEX to RGB?</h2>
@@ -280,6 +282,39 @@
     <p>An rgb to hex converter free is the same page run backwards: type or adjust the three RGB numbers — red, green and blue, each from 0 to 255 — and the HEX code appears alongside the HSL values. Each number becomes one pair of hex digits, so rgb(255, 87, 51) is #FF5733, and the live preview shows the colour as you change it.</p>
     <p>Convert 3 digit hex to rgb without expanding it first: #09F is read as #0099FF automatically, each digit doubled, which is the shorthand every stylesheet accepts. A hex to hsl converter online free is included too — the HSL values appear with the RGB ones, so lightening or darkening the colour is one number away. Preset colour chips and a colour picker make starting from a colour, rather than a code, just as quick.</p>
   </section>
+  <section class="tool-section">
+  <h2>HEX and RGB: the same colour, two notations</h2>
+  <h3>Two digits per channel</h3>
+  <p><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value" target="_blank" rel="noopener">A HEX code is a colour written in base 16: two digits for red, two for green, two for blue</a>. In #FF5733, the red channel is FF, the green channel is 57 and the blue channel is 33. <a href="https://www.w3.org/TR/css-color-4/" target="_blank" rel="noopener">RGB writes the same three channels in base 10, each from 0 to 255</a>: rgb(255, 87, 51). Both notations describe the same 16.7 million colours, and every HEX code has exactly one RGB equivalent.</p>
+  <h3>Different tools prefer different forms</h3>
+  <p>The two notations exist because different tools prefer different forms. Design tools and brand guidelines use HEX because it is compact — six characters, easy to copy. Code often needs RGB, because CSS functions like rgba() take RGB numbers plus an alpha value, and canvas and image processing work in RGB natively.</p>
+</section>
+  <section class="tool-section">
+  <h2>Converting by hand</h2>
+  <h3>Split into pairs, convert each one</h3>
+  <p>Split the HEX code into three pairs, one per channel, and convert each pair from base 16 to decimal. Each pair is the first digit times 16 plus the second digit, where A is 10, B is 11, C is 12, D is 13, E is 14 and F is 15. So 57 becomes 5 times 16 plus 7, which is 87. And 33 becomes 3 times 16 plus 3, which is 51. FF is 15 times 16 plus 15, which is 255.</p>
+  <h3>Three-digit HEX: double each digit</h3>
+  <p>Three-digit HEX is a shorthand: double each digit. #F53 expands to #FF5533 — red FF, green 55, blue 33. It only works when each pair has two identical digits. To go the other way, divide each RGB number by 16: the quotient is the first hex digit and the remainder is the second. For 87: 87 divided by 16 is 5 remainder 7, so the pair is 57.</p>
+</section>
+  <section class="tool-section">
+  <h2>Convert HEX to RGB in four steps</h2>
+  <ol class="steps">
+    <li><strong>Enter your HEX code.</strong> Open the <a href="../tools/hex-to-rgb-converter.html">HEX to RGB Converter</a> and type the code, with or without the hash sign, in 3-digit or 6-digit form. The conversion happens as you type.</li>
+    <li><strong>Read the RGB values.</strong> Three numbers from 0 to 255, one per channel. The converter also shows the HSL values — hue, saturation and lightness — which are useful when you want to adjust the colour rather than just convert it.</li>
+    <li><strong>Copy the format you need.</strong> Use the copy buttons for the exact format: rgb(255, 87, 51) for CSS, the HEX code for a design tool, or hsl(11, 100%, 60%) for a lightness adjustment.</li>
+    <li><strong>Check the colour on the swatch.</strong> The preview shows the actual colour. If it looks nothing like what you expected, the code was probably mistyped — a single wrong digit can turn a warm orange into a muddy green.</li>
+  </ol>
+</section>
+  <section class="tool-section">
+  <h2>Where each format is used</h2>
+  <p>HEX is the default in CSS, design tools and brand guidelines, because it is short and unambiguous. RGB is used where transparency or maths is involved: rgba() for semi-transparent colours, canvas drawing, and image processing. HSL is the format for adjustments — making a colour lighter or darker, or desaturating it, is a one-number change in HSL and a three-number calculation in RGB.</p>
+  <p>Most modern CSS accepts all three, so the choice is usually about what the next person reading the code will find clearest. Brand colours are almost always written in HEX; computed colours are usually RGB or HSL.</p>
+</section>
+  <section class="tool-section">
+  <h2>Other ways to convert</h2>
+  <p>Your browser's DevTools can do it: click a colour swatch in the Styles panel and it cycles through HEX, RGB and HSL. Design tools like Figma and Sketch show all three formats in the colour picker. And a quick web search for a code like #FF5733 to RGB returns the answer directly.</p>
+  <p>The converter is fastest when you are converting several colours at once, or when you want the HSL values and a preview swatch alongside the RGB numbers.</p>
+</section>
   <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
     <details><summary>What is the difference between HEX and RGB?</summary><p>None in meaning: HEX is RGB written in hexadecimal. The code #FF0000 and the value rgb(255, 0, 0) describe exactly the same red.</p></details>

@@ -59,6 +59,7 @@
    "applicationCategory": "UtilitiesApplication",
    "operatingSystem": "Any",
    "browserRequirements": "Requires a modern web browser with JavaScript enabled",
+   "dateModified": "2026-12-21",
    "author": {"@id": "https://tools360pro.com/#author"},
    "offers": {
     "@type": "Offer",
@@ -204,6 +205,7 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../developer-tools/">Developer Tools</a> <span class="sep">›</span> <span aria-current="page">SEO Draft Checker</span></nav>
   <h1>SEO Draft Checker</h1>
   <p class="lede">Paste a page draft and get an honest basic SEO check: title and description length, exactly one H1, keyword placement, word count and readability, each with a clear pass or fix.</p>
+  <p class="page-updated">Last updated: 21 December 2026</p>
   <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your code and data never leave this device</p>
   <section class="tool-section">
     <h2>How do I check a page draft for basic SEO?</h2>
@@ -282,6 +284,38 @@
     <p>The checklist covers the basics every page needs: is the title the right length, is the meta description the right length, is there exactly one H1, and does the primary keyword appear in the title, the description, the H1 and the body? Word count and readability — measured by average sentence length — complete the picture, so a draft that is too thin or too hard to read is flagged before it goes live.</p>
     <p>Each check passes, warns or fails, and a summary shows how many passed, how many need attention and how many failed — fix the failures first, then the warnings, and check again; the summary updates every time. What it deliberately does not do is just as important: it does not crawl anything, fetch a URL or see your published page, and it does not check indexing, backlinks, page speed or image alt text. For those, use Google Search Console and PageSpeed Insights — this tool is the floor, not the ceiling.</p>
   </section>
+  <section class="tool-section">
+  <h2>The five things every page needs</h2>
+  <h3>Title, description, one H1</h3>
+  <p><a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" target="_blank" rel="noopener">A unique title of around 60 characters, with the primary keyword near the front</a>. A unique meta description of 150 to 160 characters that sells the click. Exactly one H1 that matches the title's topic. The keyword in the title, the H1 and the early body text. And enough content to answer the query — thin pages rarely rank for anything competitive.</p>
+  <h3>Five minutes catches most mistakes</h3>
+  <p>Those five checks take five minutes and catch the majority of on-page mistakes: the page with no title at all, the description copied from another page, the draft with three H1s, the article that never mentions its own keyword. They are the floor, not the ceiling — but a page that fails them is not ready to publish.</p>
+</section>
+  <section class="tool-section">
+  <h2>What a basic check does not cover</h2>
+  <h3>It cannot judge the writing</h3>
+  <p>A checklist cannot judge whether the writing is good, whether the page matches what the searcher actually wants, or whether the page is technically sound. Crawlability, page speed, mobile rendering, internal links and backlinks all sit outside a basic on-page check, and any one of them can hold a page back even when the title and H1 are perfect.</p>
+  <h3>A sanity check, not an audit</h3>
+  <p>Think of this as a pre-publish sanity check, not an audit. It confirms the page is not making avoidable mistakes. The deeper checks — Search Console data, speed tests, a full crawl — come after publishing, and they answer different questions.</p>
+</section>
+  <section class="tool-section">
+  <h2>Run the basic SEO check in five steps</h2>
+  <ol class="steps">
+    <li><strong>Paste your draft into the checker.</strong> Open the <a href="../tools/seo-draft-checker.html">SEO Draft Checker</a> and paste your title, meta description, headings and body text, plus your target keyword. The checker runs the whole list at once and shows a pass or fail for each item.</li>
+    <li><strong>Fix the title and description lengths.</strong> A title over 60 characters or a description outside 150 to 160 characters needs a rewrite, not a trim — cutting words off the end usually removes the benefit. Rewrite the sentence to fit the space.</li>
+    <li><strong>Check the H1.</strong> Exactly one H1 per page. If there are two, demote the second to an H2. If there are none, add one that states the page's topic in the words a searcher would use.</li>
+    <li><strong>Check keyword placement.</strong> The keyword should appear in the title, the description, the H1 and the body. If it is missing from the body entirely, the page probably does not answer the query it is targeting — that is a content problem, not a keyword problem.</li>
+    <li><strong>Check the word count and readability.</strong> Thin content rarely ranks for competitive queries, and long unbroken paragraphs with no headings make a page hard to scan. Break the text into sections with descriptive H2s, and keep sentences short enough to read at a glance.</li>
+  </ol>
+</section>
+  <section class="tool-section">
+  <h2>After the basic check: the next five checks</h2>
+  <p>Once the basics pass, check the page on a phone — most search traffic is mobile, and a page that is hard to use on a small screen loses readers no matter how good the title is. <a href="https://developers.google.com/speed/docs/insights/v5/about" target="_blank" rel="noopener">Check the page speed with PageSpeed Insights</a>. Check that the page is linked from somewhere sensible on your site, and that it links out to related pages. Check that images have alt text. And confirm the page returns a 200 status and is listed in your sitemap.</p>
+</section>
+  <section class="tool-section">
+  <h2>Tools for a deeper check</h2>
+  <p>Google Search Console shows whether the page is indexed and which queries bring it traffic. PageSpeed Insights scores speed and gives fixes. Screaming Frog's free tier crawls up to 500 URLs and finds broken links, duplicate titles and missing descriptions across a whole site. And your browser's own DevTools show the mobile view, console errors and the rendered page exactly as a visitor sees it.</p>
+</section>
   <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
     <details><summary>Is this a full SEO audit?</summary><p>No. It checks a pasted draft against a basic on-page checklist. A full audit needs the live page, its links, its speed and its indexing data, which only tools like Search Console can see.</p></details>

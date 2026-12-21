@@ -56,6 +56,7 @@
    "applicationCategory": "UtilitiesApplication",
    "operatingSystem": "Any",
    "browserRequirements": "Requires a modern web browser with JavaScript enabled",
+   "dateModified": "2026-12-21",
    "author": {"@id": "https://tools360pro.com/#author"},
    "offers": {
     "@type": "Offer",
@@ -201,6 +202,7 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../developer-tools/">Developer Tools</a> <span class="sep">›</span> <span aria-current="page">Robots.txt Generator</span></nav>
   <h1>Robots.txt Generator</h1>
   <p class="lede">Build a correct robots.txt file in a minute: pick the user-agent, add allow and disallow rules, include your sitemap URL, then copy the file or download it. It runs entirely in your browser.</p>
+  <p class="page-updated">Last updated: 21 December 2026</p>
   <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your code and data never leave this device</p>
   <section class="tool-section">
     <h2>How do I create a robots.txt file?</h2>
@@ -276,6 +278,39 @@
     <p>To create a robots.txt file online free, start with the user-agent the rules apply to — a star means every crawler — then add Disallow lines for the paths search engines should skip, such as admin pages or internal search results, and Allow lines for the exceptions. The sitemap line at the end points crawlers to your sitemap, so they find your pages faster; it is the one line almost every robots.txt file should have.</p>
     <p>One rule of thumb before you publish: a robots.txt file tells well-behaved crawlers where not to go, but it is not access control — anyone can read the file and visit a disallowed path anyway, so never use it to hide private content. Keep the file simple, test it after uploading (this tool builds the file; it does not check a live one), and remember that a single wrong Disallow can hide your whole site from search, so read the file once before it goes live.</p>
   </section>
+  <section class="tool-section">
+  <h2>What a robots.txt file actually does</h2>
+  <h3>Crawlers check it before they start</h3>
+  <p>Search engines send crawlers to visit your pages, and before a crawler starts work it checks for a file called robots.txt at the root of your domain. The file is a set of plain-text instructions: which parts of the site the crawler may visit, which parts it should skip, and where your sitemap lives. It is a polite request, not a lock — well-behaved crawlers like Googlebot follow it, but nothing forces a bad bot to obey.</p>
+  <h3>What it does not do</h3>
+  <p>Two things robots.txt does not do are worth knowing before you write one. First, it does not hide a page from search results: <a href="https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt" target="_blank" rel="noopener">if other pages link to a blocked URL, Google may still list it, usually without a description</a>. To remove a page from results you need a noindex tag, not a robots.txt rule. Second, <a href="https://www.rfc-editor.org/rfc/rfc9309" target="_blank" rel="noopener">it does not protect private content</a> — anyone can open your robots.txt file and read it, so never use it to hide sensitive URLs. Passwords protect private pages; robots.txt only manages crawling.</p>
+</section>
+  <section class="tool-section">
+  <h2>The rules most websites need</h2>
+  <h3>Allow all, block a few, point to the sitemap</h3>
+  <p>Most sites need only three things in robots.txt: allow everything by default, block the handful of areas that waste crawl time, and point to the sitemap. A typical file looks like this: User-agent: * on the first line, then Disallow lines for the admin area, the login page, the cart and internal search results, and finally a Sitemap line with the full sitemap URL. That is the whole file for most small sites.</p>
+  <h3>Wildcards work — with two details to get right</h3>
+  <p>Two details are easy to get wrong. Wildcards work in Google's reading of robots.txt — an asterisk matches any sequence of characters, and a dollar sign marks the end of a URL — but not every crawler supports them, so keep your rules simple enough that a basic crawler still reads them correctly. And crawl-delay, a line that asks crawlers to wait between requests, is ignored by Google entirely, so do not rely on it to protect a slow server.</p>
+</section>
+  <section class="tool-section">
+  <h2>Create your robots.txt file in four steps</h2>
+  <ol class="steps">
+    <li><strong>Decide what to block.</strong> Admin areas, login and account pages, carts and checkout, internal search result pages, and any staging or test area. Do not block your CSS, JavaScript or image files — Google needs them to render your pages properly, and blocking them can hurt how your pages are understood.</li>
+    <li><strong>Write the rules.</strong> The quickest way is a browser tool: open the <a href="../tools/robots-txt-generator.html">Robots.txt Generator</a>, add your allow and disallow rules, paste your sitemap URL, and copy or download the finished file. A plain text editor works too — one rule per line, no formatting, saved as robots.txt.</li>
+    <li><strong>Upload it to your website root.</strong> The file must live at https://example.com/robots.txt — a copy in a subfolder is ignored, and each subdomain needs its own file. Upload it with your hosting file manager or FTP. WordPress users can use an SEO plugin with a robots.txt editor, or upload the file manually.</li>
+    <li><strong>Test it before you trust it.</strong> Open the URL in a browser and confirm the file loads. Then check it in Google Search Console: the robots.txt Tester shows whether a given URL is blocked, and URL Inspection confirms Google can fetch the file. Re-check after every change — a typo here can block the whole site.</li>
+  </ol>
+</section>
+  <section class="tool-section">
+  <h2>Mistakes that hide your site from Google</h2>
+  <p>The classic disaster is a single line: Disallow: / blocks the entire site. It is usually a leftover from a staging site that went live with its test robots.txt still in place. If your pages suddenly drop out of search results, check robots.txt first — it takes ten seconds and it is the most common cause of a sudden disappearance.</p>
+  <p>The other common mistakes are subtler. Blocking CSS and JavaScript files stops Google rendering pages properly. Using robots.txt to hide private pages gives a false sense of security, since the file itself is public. And assuming every bot obeys the rules is wishful thinking: scrapers and malicious bots ignore robots.txt, so anything genuinely private needs a password, not a Disallow line.</p>
+</section>
+  <section class="tool-section">
+  <h2>Other ways to create a robots.txt file</h2>
+  <p>If you run WordPress, SEO plugins like Yoast and Rank Math include a robots.txt editor in their settings, which is the easiest route on that platform. Shopify, Wix and Squarespace generate a robots.txt file automatically, with limited options to edit it. And for a static or hand-built site, a text editor plus your hosting file manager is all you need.</p>
+  <p>Whichever route you take, the file itself is identical: plain text, at the root, with one rule per line. The browser generator is the fastest option when you want a correct file without installing a plugin or learning the syntax.</p>
+</section>
   <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
     <details><summary>Where does robots.txt go?</summary><p>At the root of your domain, so it is reachable at example.com/robots.txt. A copy in a subfolder does nothing: crawlers only check the root.</p></details>

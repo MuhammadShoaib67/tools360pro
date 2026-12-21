@@ -56,6 +56,7 @@
    "applicationCategory": "UtilitiesApplication",
    "operatingSystem": "Any",
    "browserRequirements": "Requires a modern web browser with JavaScript enabled",
+   "dateModified": "2026-12-21",
    "author": {"@id": "https://tools360pro.com/#author"},
    "offers": {
     "@type": "Offer",
@@ -201,6 +202,7 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../developer-tools/">Developer Tools</a> <span class="sep">›</span> <span aria-current="page">Schema Markup Generator</span></nav>
   <h1>Schema Markup Generator</h1>
   <p class="lede">Build valid JSON-LD schema markup without writing code: pick a type, fill in the fields, and get clean, validated JSON ready to paste into your page. Test the output in Google's Rich Results Test before publishing.</p>
+  <p class="page-updated">Last updated: 21 December 2026</p>
   <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your code and data never leave this device</p>
   <section class="tool-section">
     <h2>How do I add schema markup to my website?</h2>
@@ -327,6 +329,40 @@
     <p>A json-ld schema generator free online should give you markup you can paste without fear: this one builds validated JSON for five types, with a script tag ready to copy. A local business schema generator free is the most practical of them — name, address, phone and opening hours in a form search engines understand — and a faq schema generator free online covers the questions-and-answers type, though Google now limits FAQ rich results to government and health sites.</p>
     <p>Schema markup does not improve rankings directly; it helps search engines understand the page, which can earn richer results where Google still shows them. Paste the script tag into the page it describes, then check it with Google's Rich Results Test — this tool generates the markup, it does not validate a live page. Five types are covered here: Article, FAQPage, LocalBusiness, Product and BreadcrumbList.</p>
   </section>
+  <section class="tool-section">
+  <h2>What schema markup is (and what it is not)</h2>
+  <h3>Structured data in a shared vocabulary</h3>
+  <p>Schema markup is structured data: extra information about your page, written in <a href="https://schema.org/" target="_blank" rel="noopener">a shared vocabulary from schema.org that search engines understand</a>. The most common way to add it is JSON-LD, a block of code inside a script tag that sits in your page but is invisible to visitors. Your readers never see it; Google reads it every time it crawls the page.</p>
+  <h3>Not a ranking factor — rich results instead</h3>
+  <p>It is worth being clear about what schema does not do. It is not a ranking factor — Google has said so plainly. Its value is rich results: when your markup is valid, Google may show your listing with stars, prices, FAQ dropdowns or other extras that take up more space and earn more clicks. Valid markup is a requirement for rich results, not a guarantee: Google decides when to show them, and it can take days or weeks after crawling.</p>
+</section>
+  <section class="tool-section">
+  <h2>The five schema types most sites should know</h2>
+  <h3>Article, FAQPage and the rest</h3>
+  <p>Article covers blog posts and news pages, with a headline, author and publish date. FAQPage covers a visible list of questions and answers — and the answers in the markup must match the text on the page exactly, or Google can treat it as a violation. LocalBusiness carries a business name, address, opening hours and phone number. Product carries a price, availability and review summary. BreadcrumbList describes the navigation trail, which Google may show in place of the plain URL.</p>
+  <h3>Several types on one page at once</h3>
+  <p>One page can carry several types at once. A product page might have Product, BreadcrumbList and FAQPage together. Keep each block accurate to what the page actually contains, and either use a single script tag with a @graph array or separate script tags — both are valid.</p>
+</section>
+  <section class="tool-section">
+  <h2>Add schema markup in five steps</h2>
+  <ol class="steps">
+    <li><strong>Pick the type that matches your page.</strong> Match the real content: Article for a blog post, Product for a product page, FAQPage for a page with a visible FAQ section. Do not add Product schema to a blog post or FAQPage markup for questions that are not on the page — mismatched markup is a policy violation.</li>
+    <li><strong>Fill in the required fields.</strong> Each type has fields Google requires and fields it recommends. Use real values: the actual headline, the real price, the real publish date in YYYY-MM-DD format. Guessed or placeholder values are worse than no markup at all.</li>
+    <li><strong>Generate and copy the JSON-LD.</strong> The <a href="../tools/schema-markup-generator.html">Schema Markup Generator</a> builds the code from a form and checks the JSON syntax before showing it, so a missing comma cannot break your page. Copy the finished block, script tags included.</li>
+    <li><strong>Paste it into your page.</strong> The script tag goes inside the head section or just before the closing body tag — both work. On WordPress, use your SEO plugin's schema settings or a code-snippets plugin. On a static site, paste it directly into the HTML file.</li>
+    <li><strong>Test before you publish.</strong> Run the page URL, or the code itself, through Google's Rich Results Test. Fix every error it reports; warnings are less serious but worth fixing where you can. Re-test after any edit — a change to the page content may mean the markup no longer matches.</li>
+  </ol>
+</section>
+  <section class="tool-section">
+  <h2>Common schema mistakes</h2>
+  <p>The most common mistake is markup that does not match the visible page — FAQPage entries for questions that are not on the page, or ratings that no visitor can see. Google treats that as misleading structured data and can remove your rich results. Fake reviews and ratings are worse: they are against policy and can cost you the feature entirely.</p>
+  <p>Stale data is the quieter problem. A price that changed months ago, an event date that has passed, an article date that was never updated — all of them make your markup wrong, and Google notices. And if two plugins both add schema to the same page, you can end up with duplicate or conflicting blocks; pick one source and switch the other off.</p>
+</section>
+  <section class="tool-section">
+  <h2>Other ways to add schema</h2>
+  <p>WordPress SEO plugins generate basic schema automatically — Article for posts, BreadcrumbList for navigation — and that covers most sites. Shopify themes include Product schema out of the box. For full control, hand-writing the JSON-LD is always an option, and the schema.org documentation lists every type and field.</p>
+  <p>The generator route suits static sites and one-off pages, where installing a plugin is overkill and hand-writing JSON by hand is error-prone. Either way, the Rich Results Test is the final step — never publish untested markup.</p>
+</section>
   <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
     <details><summary>Does schema markup improve rankings?</summary><p>Not directly: schema is not a ranking factor. It can earn rich results such as star ratings, prices or breadcrumbs in search listings, and those often get more clicks, which is the real benefit.</p></details>

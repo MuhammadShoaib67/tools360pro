@@ -39,3 +39,13 @@ source_path,target_url,status_code
 /tools/image-resizer.html,https://tools360pro.com/tools/resize-image.html,301
 /tools/color-palette-generator.html,https://tools360pro.com/tools/color-palette.html,301
 /tools/colour-palette-generator.html,https://tools360pro.com/tools/color-palette.html,301
+/guides/how-to-add-schema-markup-to-a-website.html,https://tools360pro.com/tools/schema-markup-generator.html,301
+/guides/how-to-check-a-page-for-basic-seo.html,https://tools360pro.com/tools/seo-draft-checker.html,301
+/guides/how-to-convert-an-image-to-base64.html,https://tools360pro.com/tools/image-to-base64-converter.html,301
+/guides/how-to-convert-csv-to-json.html,https://tools360pro.com/tools/csv-json.html,301
+/guides/how-to-convert-hex-to-rgb.html,https://tools360pro.com/tools/hex-to-rgb-converter.html,301
+/guides/how-to-convert-html-to-markdown.html,https://tools360pro.com/tools/html-to-markdown.html,301
+/guides/how-to-convert-json-to-csv.html,https://tools360pro.com/tools/json-csv.html,301
+/guides/how-to-convert-markdown-to-html.html,https://tools360pro.com/tools/markdown-to-html.html,301
+/guides/how-to-create-a-robots-txt-file.html,https://tools360pro.com/tools/robots-txt-generator.html,301
+/guides/how-to-create-a-url-slug.html,https://tools360pro.com/tools/slug-generator.html,301

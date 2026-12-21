@@ -56,6 +56,7 @@
    "applicationCategory": "UtilitiesApplication",
    "operatingSystem": "Any",
    "browserRequirements": "Requires a modern web browser with JavaScript enabled",
+   "dateModified": "2026-12-21",
    "author": {"@id": "https://tools360pro.com/#author"},
    "offers": {
     "@type": "Offer",
@@ -201,6 +202,7 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../developer-tools/">Developer Tools</a> <span class="sep">›</span> <span aria-current="page">JSON to CSV Converter</span></nav>
   <h1>JSON to CSV Converter</h1>
   <p class="lede">Paste a JSON array of objects and get a CSV file back — headers from the object keys, one row per object, fields quoted properly. Open the result in Excel or Google Sheets, or import it anywhere CSV is accepted.</p>
+  <p class="page-updated">Last updated: 21 December 2026</p>
   <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your code and data never leave this device</p>
   <section class="tool-section">
     <h2>How do I convert JSON to CSV for free?</h2>
@@ -274,6 +276,40 @@
     <p>A JSON array to CSV free conversion starts with the headers: they are the union of every key across all the objects, in the order each key first appears. An object missing a key gets an empty cell in that column, so every row has the same shape even when the objects differ. A single object works too — it becomes a one-row table.</p>
     <p>Nested objects and arrays are not expanded into extra columns: they stay as JSON text inside their cell, so the data is preserved even though it is not flattened. Fields containing commas, quotes or line breaks are quoted, with quotes doubled, the way spreadsheets expect — so the downloaded CSV opens cleanly in Excel or Google Sheets.</p>
   </section>
+  <section class="tool-section">
+  <h2>JSON is a table in disguise</h2>
+  <h3>Each object is a row, each key a column</h3>
+  <p><a href="https://www.rfc-editor.org/rfc/rfc8259" target="_blank" rel="noopener">A JSON array of objects is already a table</a>: each object is a row, and its keys are the columns. Converting to CSV makes that structure visible to tools that never learned JSON — spreadsheets, databases, data-analysis tools, and colleagues who work in Excel. The conversion itself is mechanical: collect every key into a header row, then write one CSV row per object.</p>
+  <h3>Headers in first-appearance order, empty cells</h3>
+  <p>Headers are collected in the order they first appear, and every object contributes its keys — so if the third object has a key the first two lack, it still gets a column. Rows that do not have a value for a column get an empty cell. The result is a rectangular table, which is what spreadsheets expect. A single object on its own becomes a one-row table.</p>
+</section>
+  <section class="tool-section">
+  <h2>The quoting rules that matter</h2>
+  <h3>Commas, quotes and line breaks get wrapped</h3>
+  <p>CSV looks simple until a value contains a comma. The standard rules handle it: <a href="https://www.rfc-editor.org/rfc/rfc4180" target="_blank" rel="noopener">any field containing a comma, a quote or a line break is wrapped in double quotes, and a quote inside a field is doubled</a>. A product named <code>Chair, wooden</code> therefore arrives in one cell, not split across two — and a spreadsheet reading the file will put it back together correctly.</p>
+  <h3>Never convert by hand with find-and-replace</h3>
+  <p>These rules are why you should never convert by hand with find-and-replace. A naive join with commas breaks the moment a value contains one, and the break is silent — the file looks fine until someone sorts it and finds half a product name in the wrong column. A converter that quotes properly is the difference between data and a mess.</p>
+</section>
+  <section class="tool-section">
+  <h2>Nested data and the flattening problem</h2>
+  <p>JSON allows nesting; CSV does not. An object inside an object, or an array inside a value, has no natural home in a flat table. The honest options are two: flatten the nested value into a JSON string inside one cell, preserving the data in readable form, or expand it into extra columns, which needs a decision about how deep to go.</p>
+  <p>This converter takes the first option: nested objects and arrays become their JSON text in a single cell. The data is preserved and still readable, but it is not split into columns. If you need one column per nested field — a <code>details.size</code> column, say — flatten the JSON first, in code or with a dedicated tool, and then convert.</p>
+</section>
+  <section class="tool-section">
+  <h2>Convert JSON to CSV in the browser</h2>
+  <ol class="steps">
+    <li>Open the <a href="../tools/json-csv.html">JSON to CSV Converter</a> and paste a JSON array of objects into the Input box.</li>
+    <li>Click Convert to CSV. The first row of the output is the header row, built from the object keys.</li>
+    <li>Check the row and column count in the success message — it should match what you expect from the data.</li>
+    <li>Click Copy output or Download to save the CSV file.</li>
+    <li>Open the downloaded file in Excel, Google Sheets or any tool that reads CSV.</li>
+  </ol>
+</section>
+  <section class="tool-section">
+  <h2>Going the other way</h2>
+  <p>CSV to JSON is the reverse trip, and it has its own quirks: the first row becomes the field names, quoted fields need proper parsing, and every value comes out as a string because CSV carries no type information. Our <a href="../tools/csv-json.html">CSV to JSON Converter</a> handles that direction with the same care — quoted commas, doubled quotes and all.</p>
+  <p>Round-tripping is possible but lossy in one direction: JSON to CSV and back gives you strings where numbers and booleans used to be, and nested values stay flattened. Keep the original JSON if you need the types back.</p>
+</section>
   <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
     <details><summary>What if my objects have different keys?</summary><p>Headers are the union of all keys across all objects, in the order they first appear. An object missing a key gets an empty cell in that column, so every row stays aligned.</p></details>

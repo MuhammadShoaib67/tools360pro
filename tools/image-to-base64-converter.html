@@ -56,6 +56,7 @@
    "applicationCategory": "UtilitiesApplication",
    "operatingSystem": "Any",
    "browserRequirements": "Requires a modern web browser with JavaScript enabled",
+   "dateModified": "2026-12-21",
    "author": {"@id": "https://tools360pro.com/#author"},
    "offers": {
     "@type": "Offer",
@@ -209,6 +210,7 @@
   <nav class="breadcrumb"><a href="../">Home</a> <span class="sep">›</span> <a href="../image-tools/">Image Tools</a> <span class="sep">›</span> <span aria-current="page">Image to Base64 Converter</span></nav>
   <h1>Image to Base64 Converter</h1>
   <p class="lede">Turn an image into Base64 text you can paste straight into HTML, CSS or JSON. Get the full data URI or just the Base64 string, copy it with one click, or download it as a text file — your image never leaves your device.</p>
+  <p class="page-updated">Last updated: 21 December 2026</p>
   <p class="privacy-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Runs in your browser — your files never leave this device</p>
   <section class="tool-section">
     <h2>How do I convert an image to Base64?</h2>
@@ -291,6 +293,39 @@
     <p>Convert image to Base64 data URI when the image needs to live inside the code: a data URI is the image, encoded as text, prefixed so a browser reads it as an image — paste it straight into HTML, CSS or JSON and the image travels with the file, with no separate image to host. The Base64 only option gives you the encoded text without the prefix, for APIs and tools that expect raw Base64.</p>
     <p>The converter takes JPG, PNG, WebP, GIF, BMP, AVIF and SVG, one image at a time, and encodes only — it does not turn Base64 text back into an image. One thing to know before you embed: Base64 text is about 33% larger than the image it came from, so it suits small images — icons, tiny logos, single images in a document — better than large photos.</p>
   </section>
+  <section class="tool-section">
+  <h2>What Base64 is</h2>
+  <h3>64 characters carry any bytes as text</h3>
+  <p>Base64 is an encoding, not a format. It takes any bytes — an image, a PDF, a sound — and represents them using 64 characters: A–Z, a–z, 0–9, plus and slash. The result is plain text, which means it can travel through any place text can go: an HTML file, a JSON message, an email, a database field.</p>
+  <h3>The cost: about 33% larger</h3>
+  <p>The cost is size: Base64 text is about 33% larger than the original file, because <a href="https://www.rfc-editor.org/rfc/rfc4648" target="_blank" rel="noopener">every three bytes become four characters</a>. A 100 KB image becomes about 133 KB of text. That is the trade-off you accept every time you encode an image — size for portability. It also means Base64 is a bad way to store large images; its strength is small ones, where the overhead hardly matters.</p>
+</section>
+  <section class="tool-section">
+  <h2>Data URIs: images as text</h2>
+  <p><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Data_URLs" target="_blank" rel="noopener">A data URI wraps Base64 in a prefix that tells the browser what it is</a>: <code>data:image/png;base64,iVBORw0KGgo…</code>. Pasted into an <code>&lt;img src&gt;</code> or a CSS <code>background</code>, it shows the image without any separate file — the page is self-contained. That is why data URIs appear in single-file HTML demos, email templates and icon systems.</p>
+  <p>The prefix matters: it must name the right format. A PNG encoded as <code>data:image/jpeg</code> will not display, and a browser gives no useful error — just a broken image. The converter on this site builds the prefix from the file you upload, so it is always correct; if you encode by hand, make sure the MIME type matches the image.</p>
+</section>
+  <section class="tool-section">
+  <h2>When to embed, when to link</h2>
+  <h3>Embed under about 10 KB, when self-contained</h3>
+  <p>Embed small images as Base64 when the page must be self-contained: a single-file HTML report, an email that must display without external requests, a tiny icon repeated on every page. Under about 10 KB, embedding usually wins — it saves a network request, and the 33% overhead is a few kilobytes at most.</p>
+  <h3>Link large images: cacheable and faster</h3>
+  <p>Link large images as files. A 500 KB photo embedded as Base64 becomes 670 KB of text inside your HTML — the page downloads slower, the browser cannot cache the image separately, and every page load re-downloads it. The rule of thumb: if the image is bigger than a few kilobytes and appears on more than one page, keep it as a file and link it.</p>
+</section>
+  <section class="tool-section">
+  <h2>How to convert an image to Base64</h2>
+  <ol class="steps">
+    <li><strong>In your browser — fastest.</strong> Use the <a href="../tools/image-to-base64-converter.html">Image to Base64 Converter</a>: drop the image in and copy the data URI or the raw Base64 string. Nothing is uploaded, and you can download the text as a .txt file.</li>
+    <li><strong>From the command line.</strong> On a Mac or Linux, run <code>base64 -i image.png -o image.txt</code>. On Windows, run <code>certutil -encode image.png image.txt</code> — certutil adds header and footer lines you need to delete, and its output is wrapped, so strip the line breaks if you need a single string.</li>
+    <li><strong>In Python.</strong> Three lines do it: <code>import base64</code>, read the file as bytes, then <code>base64.b64encode(data).decode()</code>. Add the <code>data:image/png;base64,</code> prefix yourself if you need a data URI.</li>
+    <li><strong>Paste it where it belongs.</strong> For HTML, put the data URI in <code>&lt;img src="..."&gt;</code>; for CSS, in <code>url("...")</code>; for JSON, as a string value. Test the page after pasting — a truncated string shows as a broken image with no error message.</li>
+  </ol>
+</section>
+  <section class="tool-section">
+  <h2>Size limits and caching</h2>
+  <p>Data URIs have practical limits. Some email clients cap how large a data URI can be; very long strings can make an HTML file unwieldy to edit, and some older tools truncate lines. As a rough guide, keep embedded images under 100 KB, and prefer small icons and logos — the things that benefit most from being self-contained.</p>
+  <p>Remember too that an embedded image is downloaded with every page load. A linked image is cached by the browser after the first visit; an embedded one is part of the page, so it is fetched again every time. For a logo on every page of a site, linking is almost always the better choice — embed it only when the page must stand alone.</p>
+</section>
   <section class="tool-section faq">
     <h2>Frequently asked questions</h2>
     <details><summary>Are my images uploaded to a server?</summary><p>No. The conversion runs in your browser with the FileReader API. Your images never leave your device.</p></details>
