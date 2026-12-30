@@ -799,4 +799,20 @@
     var mqSetW = mqTrack.children[0].offsetWidth;
     if (mqSetW > 0) mqTrack.style.animationDuration = Math.round(mqSetW / 50) + "s";
   }
+
+  /* ---------- Cookie consent ---------- */
+  try {
+    if (!localStorage.getItem("t360-cookie-consent")) {
+      var bar = document.createElement("div");
+      bar.setAttribute("role", "region");
+      bar.setAttribute("aria-label", "Cookie notice");
+      bar.style.cssText = "position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;padding:14px 16px;border:1px solid var(--border,#ddd);border-radius:12px;background:var(--surface,#fff);color:var(--text,#111);box-shadow:0 8px 30px rgba(0,0,0,.18);font-size:14px;line-height:1.5";
+      bar.innerHTML = 'We use cookies for analytics and advertising. See our <a href="' + BASE + 'privacy-policy.html">Privacy Policy</a>. <button type="button" id="t360-cookie-ok" style="margin-left:10px;padding:6px 14px;border:0;border-radius:8px;background:#111;color:#fff;cursor:pointer;font:inherit">OK</button>';
+      document.body.appendChild(bar);
+      document.getElementById("t360-cookie-ok").addEventListener("click", function () {
+        try { localStorage.setItem("t360-cookie-consent", "1"); } catch (e) {}
+        bar.remove();
+      });
+    }
+  } catch (e) {}
 })();
